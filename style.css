@@ -68,7 +68,76 @@ a:hover {
   display: none;
 }
 
-/* Header */
+/* Site brand header (top of page) */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.85rem 0 1.8rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: left;
+}
+
+.site-header .brand {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--legal-text);
+  text-decoration: none;
+}
+
+.site-header .brand:hover {
+  color: var(--legal-text);
+  text-decoration: none;
+}
+
+.site-header .brand img {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(21, 147, 94, 0.22);
+}
+
+.site-header .brand span {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--legal-text);
+  letter-spacing: 0;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 0.75rem;
+  border-radius: 8px;
+  color: #33443a;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  background: rgba(21, 147, 94, 0.09);
+  color: var(--legal-green-dark);
+  text-decoration: none;
+}
+
+/* Document header (page title card) */
 header {
   margin: 0 0 1.4rem;
   padding: 2rem 1.5rem;
@@ -347,6 +416,21 @@ footer .footer-links a:hover {
 
   section {
     padding: 1.35rem 1.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .site-nav {
+    justify-content: flex-start;
+  }
+
+  .site-nav a {
+    padding: 0 0.65rem;
   }
 }
 

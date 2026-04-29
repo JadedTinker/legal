@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — FoodTrace</title>
+    <link rel="icon" type="image/png" href="img/icon.png" />
     <link rel="stylesheet" href="style.css" />
     <script>
       (function () {
@@ -33,6 +34,20 @@
         <a href="?lang=fr">FR</a>
         <a href="?lang=es">ES</a>
       </nav>
+
+      <header class="site-header">
+        <a class="brand" id="site-brand" href="index.html" aria-label="FoodTrace home">
+          <img src="img/icon.png" alt="FoodTrace icon" />
+          <span>FoodTrace</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html#features" data-site-nav="features">Features</a>
+          <a href="index.html#legal" data-site-nav="legal">Legal</a>
+          <a href="privacy.html" data-site-nav="privacy">Privacy</a>
+          <a href="terms.html" data-site-nav="terms">Terms</a>
+          <a href="mailto:jadedtinker@proton.me" data-site-nav="contact">Contact</a>
+        </nav>
+      </header>
 
       <nav class="legal-doc-nav" id="legal-doc-nav" aria-label="Legal pages">
         <a href="index.html" data-legal-page="home">Home</a>
@@ -3721,6 +3736,33 @@
           var page = navLinks[k].dataset.legalPage;
           navLinks[k].textContent = labels[lang][page];
           navLinks[k].href = paths[page] + suffix;
+        }
+
+        var siteNavLabels = {
+          en: { features: "Features", legal: "Legal", privacy: "Privacy", terms: "Terms", contact: "Contact" },
+          pl: { features: "Funkcje", legal: "Dokumenty", privacy: "Prywatność", terms: "Warunki", contact: "Kontakt" },
+          de: { features: "Funktionen", legal: "Rechtliches", privacy: "Datenschutz", terms: "Bedingungen", contact: "Kontakt" },
+          fr: { features: "Fonctions", legal: "Légal", privacy: "Confidentialité", terms: "Conditions", contact: "Contact" },
+          es: { features: "Funciones", legal: "Legal", privacy: "Privacidad", terms: "Términos", contact: "Contacto" },
+        };
+        var siteNavPaths = {
+          features: { base: "index.html", hash: "#features" },
+          legal: { base: "index.html", hash: "#legal" },
+          privacy: { base: "privacy.html", hash: "" },
+          terms: { base: "terms.html", hash: "" },
+          contact: { base: "mailto:jadedtinker@proton.me", hash: "", skipLang: true },
+        };
+        var siteNavLinks = document.querySelectorAll("#site-nav a[data-site-nav]");
+        for (var n = 0; n < siteNavLinks.length; n++) {
+          var key = siteNavLinks[n].dataset.siteNav;
+          siteNavLinks[n].textContent = siteNavLabels[lang][key];
+          var spec = siteNavPaths[key];
+          siteNavLinks[n].href = spec.skipLang ? spec.base : spec.base + suffix + spec.hash;
+        }
+
+        var brand = document.getElementById("site-brand");
+        if (brand) {
+          brand.href = "index.html" + suffix;
         }
       })();
     </script>
