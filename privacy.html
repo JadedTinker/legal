@@ -62,7 +62,7 @@
           <p class="app-name">FoodTrace</p>
           <h1>Privacy Policy</h1>
           <p class="meta">
-            Effective Date: April 4, 2026 &nbsp;·&nbsp; Contact:
+            Effective Date: May 20, 2026 &nbsp;·&nbsp; Contact:
             <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
           </p>
         </header>
@@ -140,6 +140,14 @@
             <li>
               Daily activity tags: worked out, rest day, fasting, well-hydrated,
               social event
+            </li>
+            <li>
+              Custom symptom types (premium feature): user-defined symptom labels
+              with optional emoji and color
+            </li>
+            <li>
+              Medication and supplement logs (premium feature): name, dose, unit,
+              timing, and optional notes
             </li>
           </ul>
           <span class="sub-heading">c) Nutrition &amp; Usage Data</span>
@@ -341,6 +349,26 @@
             >
           </div>
           <div class="provider">
+            <span class="provider-name">OpenAI (United States)</span>
+            <p>
+              Photo Meal Logging (premium feature): when you use the camera to
+              identify a meal, a photo is sent to OpenAI's GPT-4o-mini vision
+              model to identify food items. Images are processed server-side and
+              are not stored beyond the single request. Only premium users who
+              actively use this feature have images transmitted to OpenAI. No
+              account data or health history is transmitted alongside images.
+            </p>
+            <span class="provider-policy"
+              >Privacy policy:
+              <a
+                href="https://openai.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >openai.com/privacy</a
+              ></span
+            >
+          </div>
+          <div class="provider">
             <span class="provider-name"
               >USDA FoodData Central (U.S. Government)</span
             >
@@ -400,11 +428,19 @@
               Cerebras AI cannot fulfill a request. The same data minimization
               applies.
             </li>
+            <li>
+              <strong>OpenAI (photo meal logging, United States):</strong> Used
+              exclusively for the Photo Meal Logging premium feature. A meal photo
+              is sent to GPT-4o-mini vision to identify food ingredients. No
+              account data or health history is transmitted. Images are processed
+              in a single server-side call and not retained.
+            </li>
           </ul>
           <p>
             AI features are used to assist with nutritional information lookup,
-            generate human-readable summaries of dietary patterns, and produce
-            elimination diet verdicts. No automated decisions with legal or
+            generate human-readable summaries of dietary patterns, produce
+            elimination diet verdicts, and identify food items in meal photos
+            (premium photo meal logging). No automated decisions with legal or
             significant personal effects are made based on your data (GDPR Art.
             22 does not apply).
           </p>
@@ -413,7 +449,7 @@
           <h2>7. International Data Transfers</h2>
           <p>
             Some service providers (Supabase, RevenueCat, Google, Meta,
-            Cerebras) are located in the United States. When we transfer
+            Cerebras, OpenAI) are located in the United States. When we transfer
             personal data outside the EEA, we rely on:
           </p>
           <ul>
@@ -749,7 +785,7 @@
           <p class="app-name">FoodTrace</p>
           <h1>Polityka Prywatności</h1>
           <p class="meta">
-            Data wejścia w życie: 4 kwietnia 2026 &nbsp;·&nbsp; Kontakt:
+            Data wejścia w życie: 20 maja 2026 &nbsp;·&nbsp; Kontakt:
             <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
           </p>
         </header>
@@ -838,6 +874,14 @@
             <li>
               Dzienne tagi aktywności: trening, dzień odpoczynku, post, dobre
               nawodnienie, wyjście towarzyskie
+            </li>
+            <li>
+              Własne typy objawów (funkcja premium): etykiety objawów zdefiniowane
+              przez użytkownika z opcjonalnym emoji i kolorem
+            </li>
+            <li>
+              Dzienniki leków i suplementów (funkcja premium): nazwa, dawka,
+              jednostka, czas podania i opcjonalne notatki
             </li>
           </ul>
           <span class="sub-heading">c) Dane żywieniowe i użytkowania</span>
@@ -1058,6 +1102,28 @@
             >
           </div>
           <div class="provider">
+            <span class="provider-name">OpenAI (Stany Zjednoczone)</span>
+            <p>
+              Rejestrowanie posiłków ze zdjęć (funkcja premium): gdy używasz
+              aparatu do identyfikacji posiłku, zdjęcie jest wysyłane do modelu
+              wizyjnego GPT-4o-mini firmy OpenAI w celu rozpoznania produktów
+              spożywczych. Obrazy są przetwarzane po stronie serwera i nie są
+              przechowywane po zakończeniu jednego żądania. Tylko użytkownicy
+              premium aktywnie korzystający z tej funkcji mają przesyłane obrazy
+              do OpenAI. Żadne dane konta ani dane zdrowotne nie są przekazywane
+              wraz ze zdjęciami.
+            </p>
+            <span class="provider-policy"
+              >Polityka prywatności:
+              <a
+                href="https://openai.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >openai.com/privacy</a
+              ></span
+            >
+          </div>
+          <div class="provider">
             <span class="provider-name">USDA FoodData Central (Rząd USA)</span>
             <p>
               Referencyjna baza danych żywieniowych. Przesyłane są wyłącznie
@@ -1117,6 +1183,15 @@
               tylko gdy Cerebras AI nie może obsłużyć żądania. Obowiązuje ta
               sama minimalizacja danych.
             </li>
+            <li>
+              <strong>OpenAI (rejestrowanie posiłków ze zdjęć, Stany
+              Zjednoczone):</strong> Używany wyłącznie do funkcji premium
+              rejestrowania posiłków ze zdjęć. Zdjęcie posiłku jest wysyłane do
+              GPT-4o-mini w celu identyfikacji składników spożywczych. Żadne
+              dane konta ani historia zdrowotna nie są przesyłane. Obrazy są
+              przetwarzane w jednym wywołaniu po stronie serwera i nie są
+              przechowywane.
+            </li>
           </ul>
           <p>
             Funkcje AI służą do wyszukiwania informacji żywieniowych,
@@ -1129,8 +1204,8 @@
         <section>
           <h2>7. Międzynarodowe Przekazywanie Danych</h2>
           <p>
-            Niektórzy usługodawcy (Supabase, RevenueCat, Google, Meta, Cerebras)
-            mają siedzibę w Stanach Zjednoczonych. Przy przekazywaniu danych
+            Niektórzy usługodawcy (Supabase, RevenueCat, Google, Meta, Cerebras,
+            OpenAI) mają siedzibę w Stanach Zjednoczonych. Przy przekazywaniu danych
             osobowych poza EOG opieramy się na:
           </p>
           <ul>
@@ -1480,7 +1555,7 @@
           <p class="app-name">FoodTrace</p>
           <h1>Datenschutzerklärung</h1>
           <p class="meta">
-            Datum des Inkrafttretens: 4. April 2026 &nbsp;·&nbsp; Kontakt:
+            Datum des Inkrafttretens: 20. Mai 2026 &nbsp;·&nbsp; Kontakt:
             <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
           </p>
         </header>
@@ -1564,6 +1639,16 @@
             <li>
               Tägliche Aktivitäts-Tags: Sport gemacht, Ruhetag, Fasten, gut
               hydratisiert, gesellschaftliches Ereignis
+            </li>
+            <li>
+              Benutzerdefinierte Symptomtypen (Premium-Funktion):
+              benutzerdefinierte Symptombezeichnungen mit optionalem Emoji und
+              Farbe
+            </li>
+            <li>
+              Medikamenten- und Nahrungsergänzungsmittelprotokolle
+              (Premium-Funktion): Name, Dosis, Einheit, Zeitpunkt und optionale
+              Notizen
             </li>
           </ul>
           <span class="sub-heading">c) Ernährungs- und Nutzungsdaten</span>
@@ -1785,6 +1870,28 @@
             >
           </div>
           <div class="provider">
+            <span class="provider-name">OpenAI (Vereinigte Staaten)</span>
+            <p>
+              Foto-Mahlzeitenprotokollierung (Premium-Funktion): Wenn Sie die
+              Kamera zur Identifizierung einer Mahlzeit verwenden, wird ein Foto
+              an das GPT-4o-mini-Bilderkennungsmodell von OpenAI gesendet, um
+              Lebensmittel zu identifizieren. Bilder werden serverseitig
+              verarbeitet und nicht über die einzelne Anfrage hinaus gespeichert.
+              Nur Premium-Nutzer, die diese Funktion aktiv nutzen, haben Bilder,
+              die an OpenAI übertragen werden. Es werden keine Konto- oder
+              Gesundheitsdaten zusammen mit Bildern übermittelt.
+            </p>
+            <span class="provider-policy"
+              >Datenschutzrichtlinie:
+              <a
+                href="https://openai.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >openai.com/privacy</a
+              ></span
+            >
+          </div>
+          <div class="provider">
             <span class="provider-name"
               >USDA FoodData Central (US-Regierung)</span
             >
@@ -1849,6 +1956,15 @@
               verwendet, wenn Cerebras AI eine Anfrage nicht erfüllen kann.
               Dieselbe Datenminimierung gilt.
             </li>
+            <li>
+              <strong>OpenAI (Foto-Mahlzeitenprotokollierung, Vereinigte
+              Staaten):</strong> Wird ausschließlich für die Premium-Funktion
+              Foto-Mahlzeitenprotokollierung verwendet. Ein Mahlzeitenfoto wird
+              zur Identifizierung von Lebensmittelzutaten an GPT-4o-mini-Vision
+              gesendet. Es werden keine Kontodaten oder Gesundheitsgeschichte
+              übermittelt. Bilder werden in einem einzigen serverseitigen Aufruf
+              verarbeitet und nicht gespeichert.
+            </li>
           </ul>
           <p>
             KI-Funktionen dienen zur Suche nach Nährwertinformationen, zur
@@ -1862,8 +1978,8 @@
         <section>
           <h2>7. Internationale Datenübermittlungen</h2>
           <p>
-            Einige Dienstanbieter (Supabase, RevenueCat, Google, Meta, Cerebras)
-            haben ihren Sitz in den Vereinigten Staaten. Bei der Übermittlung
+            Einige Dienstanbieter (Supabase, RevenueCat, Google, Meta, Cerebras,
+            OpenAI) haben ihren Sitz in den Vereinigten Staaten. Bei der Übermittlung
             personenbezogener Daten außerhalb des EWR stützen wir uns auf:
           </p>
           <ul>
@@ -2215,7 +2331,7 @@
           <p class="app-name">FoodTrace</p>
           <h1>Politique de Confidentialité</h1>
           <p class="meta">
-            Date d'entrée en vigueur : 4 avril 2026 &nbsp;·&nbsp; Contact :
+            Date d'entrée en vigueur : 20 mai 2026 &nbsp;·&nbsp; Contact :
             <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
           </p>
         </header>
@@ -2306,6 +2422,15 @@
             <li>
               Tags d'activité quotidiens : entraînement, jour de repos, jeûne,
               bien hydraté, événement social
+            </li>
+            <li>
+              Types de symptômes personnalisés (fonctionnalité premium) :
+              étiquettes de symptômes définies par l'utilisateur avec emoji et
+              couleur optionnels
+            </li>
+            <li>
+              Journaux de médicaments et de suppléments (fonctionnalité premium) :
+              nom, dose, unité, moment de prise et notes optionnelles
             </li>
           </ul>
           <span class="sub-heading"
@@ -2529,6 +2654,28 @@
             >
           </div>
           <div class="provider">
+            <span class="provider-name">OpenAI (États-Unis)</span>
+            <p>
+              Journalisation des repas par photo (fonctionnalité premium) :
+              lorsque vous utilisez l'appareil photo pour identifier un repas,
+              une photo est envoyée au modèle de vision GPT-4o-mini d'OpenAI pour
+              identifier les aliments. Les images sont traitées côté serveur et
+              ne sont pas conservées au-delà de la requête unique. Seuls les
+              utilisateurs premium qui utilisent activement cette fonctionnalité
+              ont des images transmises à OpenAI. Aucune donnée de compte ou de
+              santé n'est transmise avec les images.
+            </p>
+            <span class="provider-policy"
+              >Politique de confidentialité :
+              <a
+                href="https://openai.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >openai.com/privacy</a
+              ></span
+            >
+          </div>
+          <div class="provider">
             <span class="provider-name"
               >USDA FoodData Central (Gouvernement américain)</span
             >
@@ -2594,6 +2741,14 @@
               uniquement lorsque Cerebras AI ne peut pas satisfaire une requête.
               La même minimisation des données s'applique.
             </li>
+            <li>
+              <strong>OpenAI (journalisation des repas par photo, États-Unis) :</strong>
+              Utilisé exclusivement pour la fonctionnalité premium Journalisation
+              des repas par photo. Une photo de repas est envoyée à GPT-4o-mini
+              vision pour identifier les ingrédients alimentaires. Aucune donnée
+              de compte ou historique de santé n'est transmis. Les images sont
+              traitées dans un seul appel côté serveur et ne sont pas conservées.
+            </li>
           </ul>
           <p>
             Les fonctionnalités IA servent à la recherche d'informations
@@ -2607,8 +2762,8 @@
         <section>
           <h2>7. Transferts Internationaux de Données</h2>
           <p>
-            Certains prestataires (Supabase, RevenueCat, Google, Meta, Cerebras)
-            sont situés aux États-Unis. Lorsque nous transférons des données
+            Certains prestataires (Supabase, RevenueCat, Google, Meta, Cerebras,
+            OpenAI) sont situés aux États-Unis. Lorsque nous transférons des données
             personnelles hors de l'EEE, nous nous appuyons sur :
           </p>
           <ul>
@@ -2964,7 +3119,7 @@
           <p class="app-name">FoodTrace</p>
           <h1>Política de Privacidad</h1>
           <p class="meta">
-            Fecha de entrada en vigor: 4 de abril de 2026 &nbsp;·&nbsp;
+            Fecha de entrada en vigor: 20 de mayo de 2026 &nbsp;·&nbsp;
             Contacto:
             <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
           </p>
@@ -3057,6 +3212,14 @@
             <li>
               Etiquetas de actividad diaria: entrenó, día de descanso, ayuno,
               bien hidratado, evento social
+            </li>
+            <li>
+              Tipos de síntomas personalizados (función premium): etiquetas de
+              síntomas definidas por el usuario con emoji y color opcionales
+            </li>
+            <li>
+              Registros de medicamentos y suplementos (función premium): nombre,
+              dosis, unidad, momento de toma y notas opcionales
             </li>
           </ul>
           <span class="sub-heading">c) Datos nutricionales y de uso</span>
@@ -3280,6 +3443,27 @@
             >
           </div>
           <div class="provider">
+            <span class="provider-name">OpenAI (Estados Unidos)</span>
+            <p>
+              Registro fotográfico de comidas (función premium): cuando usa la
+              cámara para identificar una comida, se envía una foto al modelo de
+              visión GPT-4o-mini de OpenAI para identificar los alimentos. Las
+              imágenes se procesan en el servidor y no se almacenan más allá de
+              la solicitud única. Solo los usuarios premium que usan activamente
+              esta función tienen imágenes transmitidas a OpenAI. No se transmiten
+              datos de cuenta ni de salud junto con las imágenes.
+            </p>
+            <span class="provider-policy"
+              >Política de privacidad:
+              <a
+                href="https://openai.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >openai.com/privacy</a
+              ></span
+            >
+          </div>
+          <div class="provider">
             <span class="provider-name"
               >USDA FoodData Central (Gobierno de EE.UU.)</span
             >
@@ -3344,6 +3528,15 @@
               únicamente cuando Cerebras AI no puede satisfacer una solicitud.
               Se aplica la misma minimización de datos.
             </li>
+            <li>
+              <strong>OpenAI (registro fotográfico de comidas, Estados
+              Unidos):</strong> Se usa exclusivamente para la función premium de
+              registro fotográfico de comidas. Se envía una foto de la comida a
+              GPT-4o-mini vision para identificar los ingredientes alimentarios.
+              No se transmiten datos de cuenta ni historial de salud. Las imágenes
+              se procesan en una única llamada del lado del servidor y no se
+              retienen.
+            </li>
           </ul>
           <p>
             Las funciones de IA se usan para la búsqueda de información
@@ -3358,7 +3551,7 @@
           <h2>7. Transferencias Internacionales de Datos</h2>
           <p>
             Algunos proveedores de servicios (Supabase, RevenueCat, Google,
-            Meta, Cerebras) están ubicados en los Estados Unidos. Cuando
+            Meta, Cerebras, OpenAI) están ubicados en los Estados Unidos. Cuando
             transferimos datos personales fuera del EEE, nos basamos en:
           </p>
           <ul>
