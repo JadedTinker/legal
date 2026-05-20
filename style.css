@@ -31,14 +31,15 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background:
-    radial-gradient(circle at top right, rgba(221, 247, 232, 0.86), transparent 34rem),
-    linear-gradient(180deg, #fbfff7 0%, var(--legal-bg) 44rem),
-    var(--legal-bg);
+  background: radial-gradient(
+      circle at top right,
+      rgba(221, 247, 232, 0.86),
+      transparent 34rem
+    ),
+    linear-gradient(180deg, #fbfff7 0%, var(--legal-bg) 44rem), var(--legal-bg);
   color: var(--legal-text);
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
-    sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
   line-height: 1.68;
 }
 
@@ -143,8 +144,11 @@ header {
   padding: 2rem 1.5rem;
   border: 1px solid var(--legal-border);
   border-radius: 8px;
-  background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(223, 248, 233, 0.86)),
+  background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.96),
+      rgba(223, 248, 233, 0.86)
+    ),
     var(--legal-panel);
   box-shadow: var(--legal-shadow);
   text-align: left;
@@ -347,10 +351,7 @@ footer .footer-links a:hover {
   font-size: 0.8rem;
   font-weight: 850;
   text-decoration: none;
-  transition:
-    background-color 0.15s,
-    border-color 0.15s,
-    color 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .lang-switcher a:hover,

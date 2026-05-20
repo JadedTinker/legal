@@ -1,271 +1,1516 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — FoodTrace</title>
-  <link rel="icon" type="image/png" href="img/icon.png" />
-  <link rel="stylesheet" href="style.css" />
-  <script>
-    (function () {
-      var supported = ['en', 'pl', 'de', 'fr', 'es'];
-      var param = new URLSearchParams(location.search).get('lang');
-      var nav = ((navigator.language || navigator.userLanguage || '')).split('-')[0].toLowerCase();
-      var lang = supported.indexOf(param) !== -1 ? param
-               : supported.indexOf(nav)   !== -1 ? nav
-               : 'en';
-      window.SITE_LANG = lang;
-      document.documentElement.lang = lang;
-    }());
-  </script>
-</head>
-<body>
-  <div class="container">
-
-    <!-- Language switcher -->
-    <nav class="lang-switcher" id="lang-switcher">
-      <a href="?lang=en">EN</a>
-      <a href="?lang=pl">PL</a>
-      <a href="?lang=de">DE</a>
-      <a href="?lang=fr">FR</a>
-      <a href="?lang=es">ES</a>
-    </nav>
-
-    <header class="site-header">
-      <a class="brand" id="site-brand" href="index.html" aria-label="FoodTrace home">
-        <img src="img/icon.png" alt="FoodTrace icon" />
-        <span>FoodTrace</span>
-      </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="index.html#features" data-site-nav="features">Features</a>
-        <a href="index.html#legal" data-site-nav="legal">Legal</a>
-        <a href="privacy.html" data-site-nav="privacy">Privacy</a>
-        <a href="terms.html" data-site-nav="terms">Terms</a>
-        <a href="mailto:jadedtinker@proton.me" data-site-nav="contact">Contact</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service — FoodTrace</title>
+    <link rel="icon" type="image/png" href="img/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        var supported = ["en", "pl", "de", "fr", "es"];
+        var param = new URLSearchParams(location.search).get("lang");
+        var nav = (navigator.language || navigator.userLanguage || "")
+          .split("-")[0]
+          .toLowerCase();
+        var lang =
+          supported.indexOf(param) !== -1
+            ? param
+            : supported.indexOf(nav) !== -1
+            ? nav
+            : "en";
+        window.SITE_LANG = lang;
+        document.documentElement.lang = lang;
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Language switcher -->
+      <nav class="lang-switcher" id="lang-switcher">
+        <a href="?lang=en">EN</a>
+        <a href="?lang=pl">PL</a>
+        <a href="?lang=de">DE</a>
+        <a href="?lang=fr">FR</a>
+        <a href="?lang=es">ES</a>
       </nav>
-    </header>
 
-    <nav class="legal-doc-nav" id="legal-doc-nav" aria-label="Legal pages">
-      <a href="index.html" data-legal-page="home">Home</a>
-      <a href="privacy.html" data-legal-page="privacy">Privacy</a>
-      <a href="terms.html" data-legal-page="terms" aria-current="page">Terms</a>
-      <a href="delete-account.html" data-legal-page="delete">Delete account</a>
-    </nav>
-
-    <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
-    <div class="lang-block" data-lang="en">
-      <header>
-        <p class="app-name">FoodTrace</p>
-        <h1>Terms of Service</h1>
-        <p class="meta">Effective Date: May 20, 2026 &nbsp;·&nbsp; Contact: <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></p>
+      <header class="site-header">
+        <a
+          class="brand"
+          id="site-brand"
+          href="index.html"
+          aria-label="FoodTrace home"
+        >
+          <img src="img/icon.png" alt="FoodTrace icon" />
+          <span>FoodTrace</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html#features" data-site-nav="features">Features</a>
+          <a href="index.html#legal" data-site-nav="legal">Legal</a>
+          <a href="privacy.html" data-site-nav="privacy">Privacy</a>
+          <a href="terms.html" data-site-nav="terms">Terms</a>
+          <a href="mailto:jadedtinker@proton.me" data-site-nav="contact"
+            >Contact</a
+          >
+        </nav>
       </header>
-      <nav class="breadcrumb"><a href="index.html">Legal</a> › Terms of Service</nav>
-      <p style="font-size:0.9375rem;color:var(--text-muted);margin-bottom:1.5rem;">Please read these Terms of Service carefully before using FoodTrace. By downloading or using the app, you agree to be bound by these terms. If you do not agree, do not use the app.</p>
-      <section><h2>1. Acceptance of Terms</h2><p>These Terms of Service ("Terms") govern your use of FoodTrace ("the App"), operated by Jaded Tinker ("we", "us", "our"). By accessing or using the App, you agree to these Terms and our <a href="privacy.html">Privacy Policy</a>. These Terms constitute a legally binding agreement between you and Jaded Tinker.</p></section>
-      <section><h2>2. Eligibility</h2><p>You must be at least 13 years old to use this App. By using the App, you represent and warrant that you meet this age requirement. If you are under 18, you represent that a parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p></section>
-      <section><h2>3. App Description and Medical Disclaimer</h2>
-        <p>FoodTrace is a personal nutrition and ingredient tracking tool designed to help you log meals, track ingredients, and monitor self-reported wellness indicators.</p>
-        <div class="disclaimer"><span class="disclaimer-title">IMPORTANT MEDICAL DISCLAIMER</span><p>FoodTrace is NOT a medical device and does NOT provide medical advice, diagnosis, or treatment. The nutrition data, calorie estimates, and wellness insights provided are for informational and personal tracking purposes only. Always consult a qualified healthcare professional before making decisions about your diet, health, or treatment. Do not disregard professional medical advice or delay seeking it because of something you read in this App.</p></div>
-        <p>Nutritional data provided by USDA FoodData Central, Open Food Facts, and AI services (Cerebras AI, Mistral AI) may not be accurate for your specific products or preparation methods. Always verify nutritional information independently when accuracy is critical.</p>
-      </section>
-      <section><h2>4. Account and Cloud Sync</h2><p>Cloud sync is an optional feature. When you create an account, you are responsible for maintaining the confidentiality of your login credentials. You are responsible for all activity that occurs under your account. You may sign in using email/password, Google Sign-In, or Facebook Sign-In.</p><p>Notify us immediately at <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> if you suspect unauthorized access to your account.</p></section>
-      <section><h2>5. Subscriptions and In-App Purchases</h2><p>FoodTrace offers a premium subscription ("FoodTrace Premium") that removes advertisements and unlocks additional features. Subscriptions are managed through the respective app store (Apple App Store or Google Play) and processed by RevenueCat Inc.</p><p>Subscription terms, pricing, and billing cycles are displayed at the point of purchase. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period through your platform's account settings. We do not control and are not responsible for the billing and payment processing of the app stores.</p><p>Refunds are subject to the refund policies of Apple App Store or Google Play, as applicable.</p></section>
-      <section><h2>6. Acceptable Use</h2><p>You agree not to:</p><ul><li>Use the App for any unlawful purpose</li><li>Attempt to reverse-engineer, decompile, or extract source code from the App</li><li>Use automated means to scrape, crawl, or extract data from the App</li><li>Interfere with the App's infrastructure or security features</li><li>Use the App to spread false health or nutritional information</li></ul></section>
-      <section><h2>7. Third-Party Services</h2><p>The App integrates third-party services including Supabase, RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook Sign-In), Cerebras AI, Mistral AI, OpenAI (photo meal logging), USDA FoodData Central, and Open Food Facts. Your use of these services is subject to their respective terms and privacy policies. We are not responsible for the practices of third-party service providers.</p></section>
-      <section><h2>8. Intellectual Property</h2><p>All content, features, and functionality of FoodTrace — including the software, text, graphics, logos, and designs — are owned by Jaded Tinker and are protected by copyright, trademark, and other intellectual property laws. You are granted a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes in accordance with these Terms.</p><p>Your data (the ingredient entries, health records, and other content you enter) remains your own. You grant us a limited license to process and store it solely to provide the App's functionality.</p></section>
-      <section><h2>9. Disclaimers and Limitation of Liability</h2><p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p><p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, JADED TINKER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF DATA, LOSS OF PROFITS, OR HARM TO HEALTH ARISING FROM YOUR USE OF OR INABILITY TO USE THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>Our total liability to you for any claim arising under these Terms shall not exceed the amount you paid us in the 12 months preceding the claim, or €50 / $50, whichever is greater.</p></section>
-      <section><h2>10. Indemnification</h2><p>You agree to indemnify and hold harmless Jaded Tinker from any claims, damages, losses, and expenses (including reasonable legal fees) arising from your use of the App, violation of these Terms, or infringement of any third-party rights.</p></section>
-      <section><h2>11. Termination</h2><p>We may suspend or terminate your access to the App at any time, with or without cause, and with or without notice. You may stop using the App at any time by uninstalling it. If cloud sync is enabled, you may request deletion of your account data by contacting <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.</p><p>Sections 3, 8, 9, 10, and 13 survive termination of these Terms.</p></section>
-      <section><h2>12. Changes to Terms</h2><p>We may update these Terms from time to time. We will notify you of material changes by updating the Effective Date above and, where feasible, by in-app notification. Continued use of the App after changes constitutes your acceptance of the updated Terms.</p></section>
-      <section><h2>13. Governing Law and Dispute Resolution</h2><p>These Terms are governed by the laws of the jurisdiction in which Jaded Tinker is registered, without regard to conflict of law principles. For EU consumers, mandatory consumer protection rights under your local law are not affected by these Terms.</p><p>Any disputes shall first be attempted to be resolved informally by contacting <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. If informal resolution fails, disputes shall be subject to the exclusive jurisdiction of the courts of Jaded Tinker's registered jurisdiction, except where applicable law requires otherwise.</p></section>
-      <section><h2>14. Contact</h2><p>Questions about these Terms? Contact us at:</p><p><strong>Jaded Tinker — <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></strong></p></section>
-      <footer><p>© 2026 Jaded Tinker. All rights reserved.</p><div class="footer-links"><a href="index.html">Legal Home</a><a href="privacy.html">Privacy Policy</a><a href="mailto:jadedtinker@proton.me">Contact</a></div></footer>
+
+      <nav class="legal-doc-nav" id="legal-doc-nav" aria-label="Legal pages">
+        <a href="index.html" data-legal-page="home">Home</a>
+        <a href="privacy.html" data-legal-page="privacy">Privacy</a>
+        <a href="terms.html" data-legal-page="terms" aria-current="page"
+          >Terms</a
+        >
+        <a href="delete-account.html" data-legal-page="delete"
+          >Delete account</a
+        >
+      </nav>
+
+      <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
+      <div class="lang-block" data-lang="en">
+        <header>
+          <p class="app-name">FoodTrace</p>
+          <h1>Terms of Service</h1>
+          <p class="meta">
+            Effective Date: May 20, 2026 &nbsp;·&nbsp; Contact:
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+          </p>
+        </header>
+        <nav class="breadcrumb">
+          <a href="index.html">Legal</a> › Terms of Service
+        </nav>
+        <p
+          style="
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+          "
+        >
+          Please read these Terms of Service carefully before using FoodTrace.
+          By downloading or using the app, you agree to be bound by these terms.
+          If you do not agree, do not use the app.
+        </p>
+        <section>
+          <h2>1. Acceptance of Terms</h2>
+          <p>
+            These Terms of Service ("Terms") govern your use of FoodTrace ("the
+            App"), operated by Jaded Tinker ("we", "us", "our"). By accessing or
+            using the App, you agree to these Terms and our
+            <a href="privacy.html">Privacy Policy</a>. These Terms constitute a
+            legally binding agreement between you and Jaded Tinker.
+          </p>
+        </section>
+        <section>
+          <h2>2. Eligibility</h2>
+          <p>
+            You must be at least 13 years old to use this App. By using the App,
+            you represent and warrant that you meet this age requirement. If you
+            are under 18, you represent that a parent or legal guardian has
+            reviewed and agreed to these Terms on your behalf.
+          </p>
+        </section>
+        <section>
+          <h2>3. App Description and Medical Disclaimer</h2>
+          <p>
+            FoodTrace is a personal nutrition and ingredient tracking tool
+            designed to help you log meals, track ingredients, and monitor
+            self-reported wellness indicators.
+          </p>
+          <div class="disclaimer">
+            <span class="disclaimer-title">IMPORTANT MEDICAL DISCLAIMER</span>
+            <p>
+              FoodTrace is NOT a medical device and does NOT provide medical
+              advice, diagnosis, or treatment. The nutrition data, calorie
+              estimates, and wellness insights provided are for informational
+              and personal tracking purposes only. Always consult a qualified
+              healthcare professional before making decisions about your diet,
+              health, or treatment. Do not disregard professional medical advice
+              or delay seeking it because of something you read in this App.
+            </p>
+          </div>
+          <p>
+            Nutritional data provided by USDA FoodData Central, Open Food Facts,
+            and AI services (Cerebras AI, Mistral AI) may not be accurate for
+            your specific products or preparation methods. Always verify
+            nutritional information independently when accuracy is critical.
+          </p>
+        </section>
+        <section>
+          <h2>4. Account and Cloud Sync</h2>
+          <p>
+            Cloud sync is an optional feature. When you create an account, you
+            are responsible for maintaining the confidentiality of your login
+            credentials. You are responsible for all activity that occurs under
+            your account. You may sign in using email/password, Google Sign-In,
+            or Facebook Sign-In.
+          </p>
+          <p>
+            Notify us immediately at
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> if
+            you suspect unauthorized access to your account.
+          </p>
+        </section>
+        <section>
+          <h2>5. Subscriptions and In-App Purchases</h2>
+          <p>
+            FoodTrace offers a premium subscription ("FoodTrace Premium") that
+            removes advertisements and unlocks additional features.
+            Subscriptions are managed through the respective app store (Apple
+            App Store or Google Play) and processed by RevenueCat Inc.
+          </p>
+          <p>
+            Subscription terms, pricing, and billing cycles are displayed at the
+            point of purchase. Subscriptions automatically renew unless
+            cancelled at least 24 hours before the end of the current billing
+            period through your platform's account settings. We do not control
+            and are not responsible for the billing and payment processing of
+            the app stores.
+          </p>
+          <p>
+            Refunds are subject to the refund policies of Apple App Store or
+            Google Play, as applicable.
+          </p>
+        </section>
+        <section>
+          <h2>6. Acceptable Use</h2>
+          <p>You agree not to:</p>
+          <ul>
+            <li>Use the App for any unlawful purpose</li>
+            <li>
+              Attempt to reverse-engineer, decompile, or extract source code
+              from the App
+            </li>
+            <li>
+              Use automated means to scrape, crawl, or extract data from the App
+            </li>
+            <li>
+              Interfere with the App's infrastructure or security features
+            </li>
+            <li>
+              Use the App to spread false health or nutritional information
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>7. Third-Party Services</h2>
+          <p>
+            The App integrates third-party services including Supabase,
+            RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook
+            Sign-In), Cerebras AI, Mistral AI, OpenAI (photo meal logging), USDA
+            FoodData Central, and Open Food Facts. Your use of these services is
+            subject to their respective terms and privacy policies. We are not
+            responsible for the practices of third-party service providers.
+          </p>
+        </section>
+        <section>
+          <h2>8. Intellectual Property</h2>
+          <p>
+            All content, features, and functionality of FoodTrace — including
+            the software, text, graphics, logos, and designs — are owned by
+            Jaded Tinker and are protected by copyright, trademark, and other
+            intellectual property laws. You are granted a limited,
+            non-exclusive, non-transferable, revocable license to use the App
+            for personal, non-commercial purposes in accordance with these
+            Terms.
+          </p>
+          <p>
+            Your data (the ingredient entries, health records, and other content
+            you enter) remains your own. You grant us a limited license to
+            process and store it solely to provide the App's functionality.
+          </p>
+        </section>
+        <section>
+          <h2>9. Disclaimers and Limitation of Liability</h2>
+          <p>
+            THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF
+            ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+            WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+            NON-INFRINGEMENT.
+          </p>
+          <p>
+            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, JADED TINKER
+            SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+            CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF DATA, LOSS OF
+            PROFITS, OR HARM TO HEALTH ARISING FROM YOUR USE OF OR INABILITY TO
+            USE THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH
+            DAMAGES.
+          </p>
+          <p>
+            Our total liability to you for any claim arising under these Terms
+            shall not exceed the amount you paid us in the 12 months preceding
+            the claim, or €50 / $50, whichever is greater.
+          </p>
+        </section>
+        <section>
+          <h2>10. Indemnification</h2>
+          <p>
+            You agree to indemnify and hold harmless Jaded Tinker from any
+            claims, damages, losses, and expenses (including reasonable legal
+            fees) arising from your use of the App, violation of these Terms, or
+            infringement of any third-party rights.
+          </p>
+        </section>
+        <section>
+          <h2>11. Termination</h2>
+          <p>
+            We may suspend or terminate your access to the App at any time, with
+            or without cause, and with or without notice. You may stop using the
+            App at any time by uninstalling it. If cloud sync is enabled, you
+            may request deletion of your account data by contacting
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
+          <p>
+            Sections 3, 8, 9, 10, and 13 survive termination of these Terms.
+          </p>
+        </section>
+        <section>
+          <h2>12. Changes to Terms</h2>
+          <p>
+            We may update these Terms from time to time. We will notify you of
+            material changes by updating the Effective Date above and, where
+            feasible, by in-app notification. Continued use of the App after
+            changes constitutes your acceptance of the updated Terms.
+          </p>
+        </section>
+        <section>
+          <h2>13. Governing Law and Dispute Resolution</h2>
+          <p>
+            These Terms are governed by the laws of the jurisdiction in which
+            Jaded Tinker is registered, without regard to conflict of law
+            principles. For EU consumers, mandatory consumer protection rights
+            under your local law are not affected by these Terms.
+          </p>
+          <p>
+            Any disputes shall first be attempted to be resolved informally by
+            contacting
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. If
+            informal resolution fails, disputes shall be subject to the
+            exclusive jurisdiction of the courts of Jaded Tinker's registered
+            jurisdiction, except where applicable law requires otherwise.
+          </p>
+        </section>
+        <section>
+          <h2>14. Contact</h2>
+          <p>Questions about these Terms? Contact us at:</p>
+          <p>
+            <strong
+              >Jaded Tinker —
+              <a href="mailto:jadedtinker@proton.me"
+                >jadedtinker@proton.me</a
+              ></strong
+            >
+          </p>
+        </section>
+        <footer>
+          <p>© 2026 Jaded Tinker. All rights reserved.</p>
+          <div class="footer-links">
+            <a href="index.html">Legal Home</a
+            ><a href="privacy.html">Privacy Policy</a
+            ><a href="mailto:jadedtinker@proton.me">Contact</a>
+          </div>
+        </footer>
+      </div>
+
+      <!-- ═══════════════════════════ POLISH ═══════════════════════════ -->
+      <div class="lang-block" data-lang="pl" hidden>
+        <header>
+          <p class="app-name">FoodTrace</p>
+          <h1>Warunki Korzystania z Usługi</h1>
+          <p class="meta">
+            Data wejścia w życie: 20 maja 2026 &nbsp;·&nbsp; Kontakt:
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+          </p>
+        </header>
+        <nav class="breadcrumb">
+          <a href="index.html?lang=pl">Dokumenty prawne</a> › Warunki
+          Korzystania
+        </nav>
+        <p
+          style="
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+          "
+        >
+          Przed rozpoczęciem korzystania z aplikacji FoodTrace prosimy o uważne
+          przeczytanie niniejszych Warunków Korzystania. Pobierając aplikację
+          lub korzystając z niej, zgadzasz się na przestrzeganie tych warunków.
+          Jeśli nie wyrażasz zgody, nie używaj aplikacji.
+        </p>
+        <section>
+          <h2>1. Akceptacja Warunków</h2>
+          <p>
+            Niniejsze Warunki Korzystania z Usługi („Warunki") regulują
+            korzystanie z aplikacji FoodTrace („Aplikacja"), obsługiwanej przez
+            Jaded Tinker („my", „nas", „nasz"). Uzyskując dostęp do Aplikacji
+            lub korzystając z niej, wyrażasz zgodę na niniejsze Warunki i naszą
+            <a href="privacy.html?lang=pl">Politykę Prywatności</a>. Niniejsze
+            Warunki stanowią prawnie wiążącą umowę pomiędzy Tobą a Jaded Tinker.
+          </p>
+        </section>
+        <section>
+          <h2>2. Wymagania Wiekowe</h2>
+          <p>
+            Musisz mieć co najmniej 13 lat, aby korzystać z tej Aplikacji.
+            Korzystając z Aplikacji, oświadczasz i gwarantujesz, że spełniasz
+            ten wymóg wiekowy. Jeśli masz mniej niż 18 lat, oświadczasz, że
+            rodzic lub opiekun prawny zapoznał się z niniejszymi Warunkami i
+            wyraził na nie zgodę w Twoim imieniu.
+          </p>
+        </section>
+        <section>
+          <h2>3. Opis Aplikacji i Zastrzeżenie Medyczne</h2>
+          <p>
+            FoodTrace to narzędzie do osobistego śledzenia żywienia i
+            składników, zaprojektowane, aby pomóc Ci rejestrować posiłki,
+            śledzić składniki i monitorować samodzielnie zgłaszane wskaźniki
+            zdrowia.
+          </p>
+          <div class="disclaimer">
+            <span class="disclaimer-title">WAŻNE ZASTRZEŻENIE MEDYCZNE</span>
+            <p>
+              FoodTrace NIE jest urządzeniem medycznym i NIE dostarcza porad
+              medycznych, diagnoz ani leczenia. Dane żywieniowe, szacunki
+              kalorii i wskazówki dotyczące zdrowia są przeznaczone wyłącznie do
+              celów informacyjnych i osobistego śledzenia. Zawsze konsultuj się
+              z wykwalifikowanym pracownikiem służby zdrowia przed podjęciem
+              decyzji dotyczących diety, zdrowia lub leczenia. Nie lekceważ
+              profesjonalnych porad medycznych ani nie opóźniaj ich zasięgania z
+              powodu czegoś, co przeczytałeś w tej Aplikacji.
+            </p>
+          </div>
+          <p>
+            Dane żywieniowe dostarczone przez USDA FoodData Central, Open Food
+            Facts oraz usługi AI (Cerebras AI, Mistral AI) mogą nie być dokładne
+            dla Twoich konkretnych produktów lub metod przyrządzania. Zawsze
+            weryfikuj informacje żywieniowe niezależnie, gdy dokładność jest
+            kluczowa.
+          </p>
+        </section>
+        <section>
+          <h2>4. Konto i Synchronizacja z Chmurą</h2>
+          <p>
+            Synchronizacja z chmurą jest opcjonalną funkcją. Tworząc konto,
+            jesteś odpowiedzialny za zachowanie poufności danych logowania.
+            Ponosisz odpowiedzialność za wszelką aktywność prowadzoną na Twoim
+            koncie. Możesz logować się za pomocą adresu e-mail/hasła, Google
+            Sign-In lub Facebook Sign-In.
+          </p>
+          <p>
+            Niezwłocznie powiadom nas pod adresem
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>,
+            jeśli podejrzewasz nieautoryzowany dostęp do swojego konta.
+          </p>
+        </section>
+        <section>
+          <h2>5. Subskrypcje i Zakupy w Aplikacji</h2>
+          <p>
+            FoodTrace oferuje subskrypcję premium („FoodTrace Premium"), która
+            usuwa reklamy i odblokowuje dodatkowe funkcje. Subskrypcje są
+            zarządzane przez odpowiedni sklep z aplikacjami (Apple App Store lub
+            Google Play) i przetwarzane przez RevenueCat Inc.
+          </p>
+          <p>
+            Warunki subskrypcji, ceny i cykle rozliczeniowe są wyświetlane w
+            momencie zakupu. Subskrypcje automatycznie odnawiane są, chyba że
+            zostaną anulowane co najmniej 24 godziny przed końcem bieżącego
+            okresu rozliczeniowego za pośrednictwem ustawień konta na
+            platformie. Nie kontrolujemy i nie ponosimy odpowiedzialności za
+            rozliczenia i przetwarzanie płatności przez sklepy z aplikacjami.
+          </p>
+          <p>
+            Zwroty podlegają politykom zwrotów Apple App Store lub Google Play,
+            zależnie od przypadku.
+          </p>
+        </section>
+        <section>
+          <h2>6. Dopuszczalne Użytkowanie</h2>
+          <p>Zgadzasz się nie:</p>
+          <ul>
+            <li>Używać Aplikacji w jakimkolwiek niezgodnym z prawem celu</li>
+            <li>
+              Próbować odtwarzać kod źródłowy, dekompilować ani wydobywać kodu
+              źródłowego z Aplikacji
+            </li>
+            <li>
+              Używać zautomatyzowanych środków do scrapowania, przeszukiwania
+              ani wyodrębniania danych z Aplikacji
+            </li>
+            <li>
+              Zakłócać infrastruktury ani funkcji bezpieczeństwa Aplikacji
+            </li>
+            <li>
+              Używać Aplikacji do szerzenia fałszywych informacji zdrowotnych
+              lub żywieniowych
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>7. Usługi Podmiotów Trzecich</h2>
+          <p>
+            Aplikacja integruje usługi podmiotów trzecich, w tym Supabase,
+            RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook
+            Sign-In), Cerebras AI, Mistral AI, OpenAI (rejestrowanie posiłków ze
+            zdjęć), USDA FoodData Central i Open Food Facts. Korzystanie z tych
+            usług podlega ich własnym warunkom i politykom prywatności. Nie
+            ponosimy odpowiedzialności za praktyki zewnętrznych dostawców usług.
+          </p>
+        </section>
+        <section>
+          <h2>8. Własność Intelektualna</h2>
+          <p>
+            Cała zawartość, funkcje i funkcjonalności FoodTrace — w tym
+            oprogramowanie, teksty, grafiki, logotypy i projekty — są własnością
+            Jaded Tinker i są chronione prawem autorskim, znakami towarowymi i
+            innymi przepisami dotyczącymi własności intelektualnej. Udzielamy Ci
+            ograniczonej, niewyłącznej, nieprzenoszalnej, odwołalnej licencji na
+            korzystanie z Aplikacji do celów osobistych, niekomercyjnych zgodnie
+            z niniejszymi Warunkami.
+          </p>
+          <p>
+            Twoje dane (wpisy dotyczące składników, dokumentacja zdrowotna i
+            inne wprowadzane treści) pozostają Twoją własnością. Udzielasz nam
+            ograniczonej licencji na ich przetwarzanie i przechowywanie
+            wyłącznie w celu zapewnienia funkcjonalności Aplikacji.
+          </p>
+        </section>
+        <section>
+          <h2>
+            9. Wyłączenie Odpowiedzialności i Ograniczenie Odpowiedzialności
+          </h2>
+          <p>
+            APLIKACJA JEST UDOSTĘPNIANA „TAK JAK JEST" I „W MIARĘ DOSTĘPNOŚCI"
+            BEZ ŻADNYCH GWARANCJI, WYRAŹNYCH ANI DOROZUMIANYCH, W TYM M.IN.
+            GWARANCJI PRZYDATNOŚCI HANDLOWEJ, PRZYDATNOŚCI DO OKREŚLONEGO CELU I
+            NIENARUSZANIA PRAW.
+          </p>
+          <p>
+            W MAKSYMALNYM ZAKRESIE DOZWOLONYM PRZEZ OBOWIĄZUJĄCE PRAWO JADED
+            TINKER NIE PONOSI ODPOWIEDZIALNOŚCI ZA ŻADNE POŚREDNIE, PRZYPADKOWE,
+            SPECJALNE, WYNIKOWE ANI KARNE SZKODY, W TYM UTRATĘ DANYCH, UTRATĘ
+            ZYSKÓW ANI SZKODY ZDROWOTNE WYNIKAJĄCE Z KORZYSTANIA Z APLIKACJI LUB
+            NIEMOŻNOŚCI KORZYSTANIA Z NIEJ, NAWET JEŚLI ZOSTALIŚMY POINFORMOWANI
+            O MOŻLIWOŚCI WYSTĄPIENIA TAKICH SZKÓD.
+          </p>
+          <p>
+            Nasza łączna odpowiedzialność wobec Ciebie za jakiekolwiek
+            roszczenie wynikające z niniejszych Warunków nie przekroczy kwoty
+            zapłaconej przez Ciebie w ciągu 12 miesięcy poprzedzających
+            roszczenie lub 50 EUR / 50 USD, w zależności od tego, która kwota
+            jest wyższa.
+          </p>
+        </section>
+        <section>
+          <h2>10. Odszkodowanie</h2>
+          <p>
+            Zgadzasz się zabezpieczyć i chronić Jaded Tinker przed wszelkimi
+            roszczeniami, szkodami, stratami i wydatkami (w tym uzasadnionymi
+            kosztami prawnymi) wynikającymi z korzystania z Aplikacji,
+            naruszenia niniejszych Warunków lub naruszenia praw osób trzecich.
+          </p>
+        </section>
+        <section>
+          <h2>11. Rozwiązanie Umowy</h2>
+          <p>
+            Możemy zawiesić lub zakończyć Twój dostęp do Aplikacji w dowolnym
+            czasie, z lub bez przyczyny, z lub bez powiadomienia. Możesz w
+            każdej chwili zaprzestać korzystania z Aplikacji, odinstalowując ją.
+            Jeśli synchronizacja z chmurą jest włączona, możesz zażądać
+            usunięcia danych konta, kontaktując się pod adresem
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
+          <p>
+            Sekcje 3, 8, 9, 10 i 13 pozostają w mocy po rozwiązaniu niniejszych
+            Warunków.
+          </p>
+        </section>
+        <section>
+          <h2>12. Zmiany Warunków</h2>
+          <p>
+            Możemy od czasu do czasu aktualizować niniejsze Warunki. O istotnych
+            zmianach poinformujemy Cię, aktualizując powyższą datę wejścia w
+            życie i, w miarę możliwości, poprzez powiadomienie w Aplikacji.
+            Dalsze korzystanie z Aplikacji po wprowadzeniu zmian oznacza
+            akceptację zaktualizowanych Warunków.
+          </p>
+        </section>
+        <section>
+          <h2>13. Prawo Właściwe i Rozstrzyganie Sporów</h2>
+          <p>
+            Niniejsze Warunki podlegają prawu jurysdykcji, w której
+            zarejestrowany jest Jaded Tinker, bez względu na normy kolizyjne. W
+            przypadku konsumentów z UE obowiązkowe prawa ochrony konsumentów
+            wynikające z lokalnego prawa nie są ograniczone przez niniejsze
+            Warunki.
+          </p>
+          <p>
+            Wszelkie spory będą najpierw próbowane rozwiązać polubownie poprzez
+            kontakt pod adresem
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. W
+            przypadku niepowodzenia polubownego rozwiązania, spory będą podlegać
+            wyłącznej jurysdykcji sądów zarejestrowanej jurysdykcji Jaded
+            Tinker, chyba że obowiązujące prawo stanowi inaczej.
+          </p>
+        </section>
+        <section>
+          <h2>14. Kontakt</h2>
+          <p>Masz pytania dotyczące tych Warunków? Skontaktuj się z nami:</p>
+          <p>
+            <strong
+              >Jaded Tinker —
+              <a href="mailto:jadedtinker@proton.me"
+                >jadedtinker@proton.me</a
+              ></strong
+            >
+          </p>
+        </section>
+        <footer>
+          <p>© 2026 Jaded Tinker. Wszelkie prawa zastrzeżone.</p>
+          <div class="footer-links">
+            <a href="index.html?lang=pl">Dokumenty prawne</a
+            ><a href="privacy.html?lang=pl">Polityka prywatności</a
+            ><a href="mailto:jadedtinker@proton.me">Kontakt</a>
+          </div>
+        </footer>
+      </div>
+
+      <!-- ═══════════════════════════ GERMAN ═══════════════════════════ -->
+      <div class="lang-block" data-lang="de" hidden>
+        <header>
+          <p class="app-name">FoodTrace</p>
+          <h1>Nutzungsbedingungen</h1>
+          <p class="meta">
+            Datum des Inkrafttretens: 20. Mai 2026 &nbsp;·&nbsp; Kontakt:
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+          </p>
+        </header>
+        <nav class="breadcrumb">
+          <a href="index.html?lang=de">Rechtliches</a> › Nutzungsbedingungen
+        </nav>
+        <p
+          style="
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+          "
+        >
+          Bitte lesen Sie diese Nutzungsbedingungen sorgfältig durch, bevor Sie
+          FoodTrace verwenden. Indem Sie die App herunterladen oder verwenden,
+          erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht
+          zustimmen, verwenden Sie die App nicht.
+        </p>
+        <section>
+          <h2>1. Annahme der Bedingungen</h2>
+          <p>
+            Diese Nutzungsbedingungen („Bedingungen") regeln Ihre Nutzung von
+            FoodTrace („die App"), betrieben von Jaded Tinker („wir", „uns",
+            „unser"). Durch den Zugriff auf oder die Nutzung der App stimmen Sie
+            diesen Bedingungen und unserer
+            <a href="privacy.html?lang=de">Datenschutzerklärung</a> zu. Diese
+            Bedingungen stellen eine rechtsverbindliche Vereinbarung zwischen
+            Ihnen und Jaded Tinker dar.
+          </p>
+        </section>
+        <section>
+          <h2>2. Berechtigung</h2>
+          <p>
+            Sie müssen mindestens 13 Jahre alt sein, um diese App zu nutzen.
+            Durch die Nutzung der App erklären und garantieren Sie, dass Sie
+            diese Altersanforderung erfüllen. Wenn Sie unter 18 Jahre alt sind,
+            erklären Sie, dass ein Elternteil oder gesetzlicher Vormund diese
+            Bedingungen in Ihrem Namen gelesen und ihnen zugestimmt hat.
+          </p>
+        </section>
+        <section>
+          <h2>3. App-Beschreibung und Medizinischer Haftungsausschluss</h2>
+          <p>
+            FoodTrace ist ein persönliches Ernährungs- und
+            Zutaten-Tracking-Tool, das Ihnen helfen soll, Mahlzeiten zu
+            protokollieren, Zutaten zu verfolgen und selbst gemeldete
+            Gesundheitsindikatoren zu überwachen.
+          </p>
+          <div class="disclaimer">
+            <span class="disclaimer-title"
+              >WICHTIGER MEDIZINISCHER HAFTUNGSAUSSCHLUSS</span
+            >
+            <p>
+              FoodTrace ist KEIN Medizinprodukt und erteilt KEINE medizinischen
+              Ratschläge, Diagnosen oder Behandlungen. Die bereitgestellten
+              Ernährungsdaten, Kalorienabschätzungen und Gesundheitserkenntnisse
+              dienen ausschließlich zu Informations- und persönlichen
+              Verfolgungszwecken. Konsultieren Sie immer einen qualifizierten
+              Gesundheitsexperten, bevor Sie Entscheidungen über Ihre Ernährung,
+              Gesundheit oder Behandlung treffen. Ignorieren Sie keine
+              professionellen medizinischen Ratschläge und verzögern Sie nicht
+              das Aufsuchen von Hilfe aufgrund von etwas, das Sie in dieser App
+              gelesen haben.
+            </p>
+          </div>
+          <p>
+            Ernährungsdaten von USDA FoodData Central, Open Food Facts und
+            KI-Diensten (Cerebras AI, Mistral AI) sind möglicherweise nicht für
+            Ihre spezifischen Produkte oder Zubereitungsmethoden genau.
+            Überprüfen Sie Ernährungsinformationen immer unabhängig, wenn
+            Genauigkeit entscheidend ist.
+          </p>
+        </section>
+        <section>
+          <h2>4. Konto und Cloud-Synchronisierung</h2>
+          <p>
+            Die Cloud-Synchronisierung ist eine optionale Funktion. Wenn Sie ein
+            Konto erstellen, sind Sie für die Vertraulichkeit Ihrer Anmeldedaten
+            verantwortlich. Sie sind für alle Aktivitäten verantwortlich, die
+            unter Ihrem Konto stattfinden. Sie können sich per E-Mail/Passwort,
+            Google Sign-In oder Facebook Sign-In anmelden.
+          </p>
+          <p>
+            Benachrichtigen Sie uns umgehend unter
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>,
+            wenn Sie einen unbefugten Zugriff auf Ihr Konto vermuten.
+          </p>
+        </section>
+        <section>
+          <h2>5. Abonnements und In-App-Käufe</h2>
+          <p>
+            FoodTrace bietet ein Premium-Abonnement („FoodTrace Premium"), das
+            Werbung entfernt und zusätzliche Funktionen freischaltet.
+            Abonnements werden über den jeweiligen App-Store (Apple App Store
+            oder Google Play) verwaltet und von RevenueCat Inc. verarbeitet.
+          </p>
+          <p>
+            Abonnementbedingungen, Preise und Abrechnungszyklen werden zum
+            Zeitpunkt des Kaufs angezeigt. Abonnements verlängern sich
+            automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des
+            aktuellen Abrechnungszeitraums über die Kontoeinstellungen Ihrer
+            Plattform gekündigt werden. Wir kontrollieren die Abrechnung und
+            Zahlungsabwicklung der App-Stores nicht und sind dafür nicht
+            verantwortlich.
+          </p>
+          <p>
+            Rückerstattungen unterliegen den Rückerstattungsrichtlinien des
+            Apple App Store oder Google Play, je nach Anwendbarkeit.
+          </p>
+        </section>
+        <section>
+          <h2>6. Zulässige Nutzung</h2>
+          <p>Sie verpflichten sich, Folgendes zu unterlassen:</p>
+          <ul>
+            <li>Die App für rechtswidrige Zwecke zu nutzen</li>
+            <li>
+              Den Quellcode der App zu rekonstruieren, zu dekompilieren oder zu
+              extrahieren
+            </li>
+            <li>
+              Automatisierte Mittel zum Scrapen, Durchsuchen oder Extrahieren
+              von Daten aus der App zu verwenden
+            </li>
+            <li>
+              Die Infrastruktur oder Sicherheitsfunktionen der App zu
+              beeinträchtigen
+            </li>
+            <li>
+              Die App zur Verbreitung falscher Gesundheits- oder
+              Ernährungsinformationen zu nutzen
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>7. Dienste von Drittanbietern</h2>
+          <p>
+            Die App integriert Dienste von Drittanbietern, darunter Supabase,
+            RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook
+            Sign-In), Cerebras AI, Mistral AI, OpenAI
+            (Foto-Mahlzeitenprotokollierung), USDA FoodData Central und Open
+            Food Facts. Ihre Nutzung dieser Dienste unterliegt deren jeweiligen
+            Nutzungsbedingungen und Datenschutzrichtlinien. Wir sind nicht für
+            die Praktiken von Drittanbieter-Diensteanbietern verantwortlich.
+          </p>
+        </section>
+        <section>
+          <h2>8. Geistiges Eigentum</h2>
+          <p>
+            Alle Inhalte, Funktionen und Funktionalitäten von FoodTrace —
+            einschließlich Software, Texte, Grafiken, Logos und Designs — sind
+            Eigentum von Jaded Tinker und durch Urheberrecht, Markenrecht und
+            andere Gesetze zum Schutz geistigen Eigentums geschützt. Ihnen wird
+            eine beschränkte, nicht exklusive, nicht übertragbare, widerrufliche
+            Lizenz zur persönlichen, nicht kommerziellen Nutzung der App gemäß
+            diesen Bedingungen gewährt.
+          </p>
+          <p>
+            Ihre Daten (die Zutateinträge, Gesundheitsprotokolle und andere von
+            Ihnen eingegebene Inhalte) bleiben Ihr Eigentum. Sie gewähren uns
+            eine beschränkte Lizenz zur Verarbeitung und Speicherung dieser
+            Daten ausschließlich zur Bereitstellung der App-Funktionalität.
+          </p>
+        </section>
+        <section>
+          <h2>9. Haftungsausschlüsse und Haftungsbeschränkung</h2>
+          <p>
+            DIE APP WIRD „WIE BESEHEN" UND „WIE VERFÜGBAR" OHNE AUSDRÜCKLICHE
+            ODER STILLSCHWEIGENDE GARANTIEN JEGLICHER ART BEREITGESTELLT,
+            EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF GARANTIEN DER
+            MARKTGÄNGIGKEIT, EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND
+            NICHTVERLETZUNG VON RECHTEN.
+          </p>
+          <p>
+            IM MAXIMAL GESETZLICH ZULÄSSIGEN UMFANG HAFTET JADED TINKER NICHT
+            FÜR INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER
+            STRAFSCHADENERSATZANSPRÜCHE, EINSCHLIESSLICH DATENVERLUST,
+            GEWINNVERLUST ODER GESUNDHEITSSCHÄDEN, DIE AUS IHRER NUTZUNG ODER
+            UNFÄHIGKEIT ZUR NUTZUNG DER APP ENTSTEHEN, AUCH WENN WIR AUF DIE
+            MÖGLICHKEIT SOLCHER SCHÄDEN HINGEWIESEN WURDEN.
+          </p>
+          <p>
+            Unsere Gesamthaftung Ihnen gegenüber für Ansprüche aus diesen
+            Bedingungen übersteigt nicht den Betrag, den Sie uns in den 12
+            Monaten vor dem Anspruch gezahlt haben, oder 50 € / 50 $, je
+            nachdem, welcher Betrag höher ist.
+          </p>
+        </section>
+        <section>
+          <h2>10. Schadloshaltung</h2>
+          <p>
+            Sie stimmen zu, Jaded Tinker von allen Ansprüchen, Schäden,
+            Verlusten und Aufwendungen (einschließlich angemessener
+            Anwaltskosten) freizustellen und schadlos zu halten, die aus Ihrer
+            Nutzung der App, einem Verstoß gegen diese Bedingungen oder einer
+            Verletzung von Rechten Dritter entstehen.
+          </p>
+        </section>
+        <section>
+          <h2>11. Kündigung</h2>
+          <p>
+            Wir können Ihren Zugriff auf die App jederzeit, mit oder ohne Grund
+            und mit oder ohne Vorankündigung, aussetzen oder beenden. Sie können
+            die App jederzeit durch Deinstallation nicht mehr nutzen. Wenn die
+            Cloud-Synchronisierung aktiviert ist, können Sie die Löschung Ihrer
+            Kontodaten beantragen, indem Sie
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+            kontaktieren.
+          </p>
+          <p>
+            Die Abschnitte 3, 8, 9, 10 und 13 gelten nach Beendigung dieser
+            Bedingungen fort.
+          </p>
+        </section>
+        <section>
+          <h2>12. Änderungen der Bedingungen</h2>
+          <p>
+            Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Wir
+            werden Sie über wesentliche Änderungen informieren, indem wir das
+            oben genannte Datum des Inkrafttretens aktualisieren und, soweit
+            möglich, durch eine In-App-Benachrichtigung. Die weitere Nutzung der
+            App nach Änderungen gilt als Akzeptanz der aktualisierten
+            Bedingungen.
+          </p>
+        </section>
+        <section>
+          <h2>13. Anwendbares Recht und Streitbeilegung</h2>
+          <p>
+            Diese Bedingungen unterliegen dem Recht der Gerichtsbarkeit, in der
+            Jaded Tinker registriert ist, ohne Berücksichtigung von
+            Kollisionsnormen. Für EU-Verbraucher werden zwingende
+            Verbraucherschutzrechte nach Ihrem lokalen Recht durch diese
+            Bedingungen nicht berührt.
+          </p>
+          <p>
+            Streitigkeiten sollen zunächst informell beigelegt werden, indem
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+            kontaktiert wird. Wenn eine informelle Beilegung scheitert,
+            unterliegen Streitigkeiten der ausschließlichen Gerichtsbarkeit der
+            Gerichte der registrierten Gerichtsbarkeit von Jaded Tinker, soweit
+            das anwendbare Recht nicht anderes vorschreibt.
+          </p>
+        </section>
+        <section>
+          <h2>14. Kontakt</h2>
+          <p>Fragen zu diesen Bedingungen? Kontaktieren Sie uns:</p>
+          <p>
+            <strong
+              >Jaded Tinker —
+              <a href="mailto:jadedtinker@proton.me"
+                >jadedtinker@proton.me</a
+              ></strong
+            >
+          </p>
+        </section>
+        <footer>
+          <p>© 2026 Jaded Tinker. Alle Rechte vorbehalten.</p>
+          <div class="footer-links">
+            <a href="index.html?lang=de">Rechtliches</a
+            ><a href="privacy.html?lang=de">Datenschutzerklärung</a
+            ><a href="mailto:jadedtinker@proton.me">Kontakt</a>
+          </div>
+        </footer>
+      </div>
+
+      <!-- ═══════════════════════════ FRENCH ═══════════════════════════ -->
+      <div class="lang-block" data-lang="fr" hidden>
+        <header>
+          <p class="app-name">FoodTrace</p>
+          <h1>Conditions d'Utilisation</h1>
+          <p class="meta">
+            Date d'entrée en vigueur : 20 mai 2026 &nbsp;·&nbsp; Contact :
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+          </p>
+        </header>
+        <nav class="breadcrumb">
+          <a href="index.html?lang=fr">Documents légaux</a> › Conditions
+          d'Utilisation
+        </nav>
+        <p
+          style="
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+          "
+        >
+          Veuillez lire attentivement ces Conditions d'Utilisation avant
+          d'utiliser FoodTrace. En téléchargeant ou en utilisant l'application,
+          vous acceptez d'être lié par ces conditions. Si vous n'acceptez pas,
+          n'utilisez pas l'application.
+        </p>
+        <section>
+          <h2>1. Acceptation des Conditions</h2>
+          <p>
+            Les présentes Conditions d'Utilisation (« Conditions ») régissent
+            votre utilisation d'FoodTrace (« l'Application »), exploitée par
+            Jaded Tinker (« nous », « notre »). En accédant ou en utilisant
+            l'Application, vous acceptez ces Conditions et notre
+            <a href="privacy.html?lang=fr">Politique de Confidentialité</a>. Ces
+            Conditions constituent un accord juridiquement contraignant entre
+            vous et Jaded Tinker.
+          </p>
+        </section>
+        <section>
+          <h2>2. Éligibilité</h2>
+          <p>
+            Vous devez avoir au moins 13 ans pour utiliser cette Application. En
+            utilisant l'Application, vous déclarez et garantissez que vous
+            remplissez cette condition d'âge. Si vous avez moins de 18 ans, vous
+            déclarez qu'un parent ou tuteur légal a lu et accepté ces Conditions
+            en votre nom.
+          </p>
+        </section>
+        <section>
+          <h2>3. Description de l'Application et Avertissement Médical</h2>
+          <p>
+            FoodTrace est un outil personnel de suivi nutritionnel et des
+            ingrédients conçu pour vous aider à consigner vos repas, suivre vos
+            ingrédients et surveiller vos indicateurs de bien-être déclarés.
+          </p>
+          <div class="disclaimer">
+            <span class="disclaimer-title"
+              >AVERTISSEMENT MÉDICAL IMPORTANT</span
+            >
+            <p>
+              FoodTrace N'EST PAS un dispositif médical et ne fournit PAS de
+              conseils médicaux, de diagnostic ou de traitement. Les données
+              nutritionnelles, les estimations de calories et les informations
+              sur le bien-être fournies sont destinées uniquement à des fins
+              d'information et de suivi personnel. Consultez toujours un
+              professionnel de santé qualifié avant de prendre des décisions
+              concernant votre alimentation, votre santé ou votre traitement. Ne
+              négligez pas les conseils médicaux professionnels et ne tardez pas
+              à les consulter en raison de quelque chose que vous avez lu dans
+              cette Application.
+            </p>
+          </div>
+          <p>
+            Les données nutritionnelles fournies par USDA FoodData Central, Open
+            Food Facts et les services IA (Cerebras AI, Mistral AI) peuvent ne
+            pas être exactes pour vos produits spécifiques ou méthodes de
+            préparation. Vérifiez toujours les informations nutritionnelles
+            indépendamment lorsque l'exactitude est critique.
+          </p>
+        </section>
+        <section>
+          <h2>4. Compte et Synchronisation Cloud</h2>
+          <p>
+            La synchronisation cloud est une fonctionnalité optionnelle. Lorsque
+            vous créez un compte, vous êtes responsable de la confidentialité de
+            vos identifiants de connexion. Vous êtes responsable de toute
+            activité qui se déroule sous votre compte. Vous pouvez vous
+            connecter avec e-mail/mot de passe, Google Sign-In ou Facebook
+            Sign-In.
+          </p>
+          <p>
+            Notifiez-nous immédiatement à
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> si
+            vous suspectez un accès non autorisé à votre compte.
+          </p>
+        </section>
+        <section>
+          <h2>5. Abonnements et Achats Intégrés</h2>
+          <p>
+            FoodTrace propose un abonnement premium (« FoodTrace Premium ») qui
+            supprime les publicités et débloque des fonctionnalités
+            supplémentaires. Les abonnements sont gérés via la boutique
+            d'applications respective (Apple App Store ou Google Play) et
+            traités par RevenueCat Inc.
+          </p>
+          <p>
+            Les conditions d'abonnement, les tarifs et les cycles de facturation
+            sont affichés au moment de l'achat. Les abonnements se renouvellent
+            automatiquement sauf annulation au moins 24 heures avant la fin de
+            la période de facturation en cours via les paramètres du compte de
+            votre plateforme. Nous ne contrôlons pas et ne sommes pas
+            responsables de la facturation et du traitement des paiements des
+            boutiques d'applications.
+          </p>
+          <p>
+            Les remboursements sont soumis aux politiques de remboursement de
+            l'Apple App Store ou de Google Play, selon le cas.
+          </p>
+        </section>
+        <section>
+          <h2>6. Utilisation Acceptable</h2>
+          <p>Vous vous engagez à ne pas :</p>
+          <ul>
+            <li>Utiliser l'Application à des fins illicites</li>
+            <li>
+              Tenter de rétro-ingénierie, de décompilation ou d'extraction du
+              code source de l'Application
+            </li>
+            <li>
+              Utiliser des moyens automatisés pour extraire, explorer ou
+              récupérer des données de l'Application
+            </li>
+            <li>
+              Interférer avec l'infrastructure ou les fonctionnalités de
+              sécurité de l'Application
+            </li>
+            <li>
+              Utiliser l'Application pour diffuser de fausses informations sur
+              la santé ou la nutrition
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>7. Services Tiers</h2>
+          <p>
+            L'Application intègre des services tiers, notamment Supabase,
+            RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook
+            Sign-In), Cerebras AI, Mistral AI, OpenAI (journalisation des repas
+            par photo), USDA FoodData Central et Open Food Facts. Votre
+            utilisation de ces services est soumise à leurs conditions et
+            politiques de confidentialité respectives. Nous ne sommes pas
+            responsables des pratiques des fournisseurs de services tiers.
+          </p>
+        </section>
+        <section>
+          <h2>8. Propriété Intellectuelle</h2>
+          <p>
+            Tous les contenus, fonctionnalités et fonctions d'FoodTrace — y
+            compris le logiciel, les textes, les graphiques, les logos et les
+            designs — sont la propriété de Jaded Tinker et sont protégés par le
+            droit d'auteur, les marques commerciales et d'autres lois sur la
+            propriété intellectuelle. Une licence limitée, non exclusive, non
+            transférable et révocable vous est accordée pour utiliser
+            l'Application à des fins personnelles et non commerciales
+            conformément aux présentes Conditions.
+          </p>
+          <p>
+            Vos données (les entrées d'ingrédients, les dossiers de santé et
+            autres contenus que vous saisissez) vous appartiennent. Vous nous
+            accordez une licence limitée pour les traiter et les stocker
+            uniquement pour fournir les fonctionnalités de l'Application.
+          </p>
+        </section>
+        <section>
+          <h2>9. Exclusions de Garantie et Limitation de Responsabilité</h2>
+          <p>
+            L'APPLICATION EST FOURNIE « EN L'ÉTAT » ET « TELLE QUE DISPONIBLE »
+            SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS
+            SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À
+            UN USAGE PARTICULIER ET DE NON-CONTREFAÇON.
+          </p>
+          <p>
+            DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, JADED TINKER NE
+            SERA PAS RESPONSABLE DES DOMMAGES INDIRECTS, ACCESSOIRES, SPÉCIAUX,
+            CONSÉCUTIFS OU PUNITIFS, Y COMPRIS LA PERTE DE DONNÉES, LA PERTE DE
+            PROFITS OU LES ATTEINTES À LA SANTÉ RÉSULTANT DE VOTRE UTILISATION
+            OU DE L'IMPOSSIBILITÉ D'UTILISER L'APPLICATION, MÊME SI NOUS AVONS
+            ÉTÉ INFORMÉS DE LA POSSIBILITÉ DE TELS DOMMAGES.
+          </p>
+          <p>
+            Notre responsabilité totale envers vous pour toute réclamation
+            découlant des présentes Conditions ne dépassera pas le montant que
+            vous nous avez versé au cours des 12 mois précédant la réclamation,
+            ou 50 € / 50 $, selon le montant le plus élevé.
+          </p>
+        </section>
+        <section>
+          <h2>10. Indemnisation</h2>
+          <p>
+            Vous acceptez d'indemniser et de dégager Jaded Tinker de toute
+            responsabilité pour toute réclamation, dommage, perte et dépense (y
+            compris les honoraires d'avocat raisonnables) découlant de votre
+            utilisation de l'Application, d'une violation des présentes
+            Conditions ou d'une violation des droits de tiers.
+          </p>
+        </section>
+        <section>
+          <h2>11. Résiliation</h2>
+          <p>
+            Nous pouvons suspendre ou mettre fin à votre accès à l'Application à
+            tout moment, avec ou sans motif, et avec ou sans préavis. Vous
+            pouvez cesser d'utiliser l'Application à tout moment en la
+            désinstallant. Si la synchronisation cloud est activée, vous pouvez
+            demander la suppression de vos données de compte en contactant
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
+          <p>
+            Les sections 3, 8, 9, 10 et 13 survivent à la résiliation des
+            présentes Conditions.
+          </p>
+        </section>
+        <section>
+          <h2>12. Modifications des Conditions</h2>
+          <p>
+            Nous pouvons mettre à jour ces Conditions de temps à autre. Nous
+            vous informerons des modifications importantes en mettant à jour la
+            date d'entrée en vigueur ci-dessus et, dans la mesure du possible,
+            par notification dans l'Application. L'utilisation continue de
+            l'Application après les modifications constitue votre acceptation
+            des Conditions mises à jour.
+          </p>
+        </section>
+        <section>
+          <h2>13. Droit Applicable et Résolution des Litiges</h2>
+          <p>
+            Les présentes Conditions sont régies par le droit de la juridiction
+            dans laquelle Jaded Tinker est enregistré, sans tenir compte des
+            principes de conflit de lois. Pour les consommateurs de l'UE, les
+            droits de protection des consommateurs obligatoires en vertu de
+            votre loi locale ne sont pas affectés par ces Conditions.
+          </p>
+          <p>
+            Tout litige fera d'abord l'objet d'une tentative de résolution
+            informelle en contactant
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. En
+            cas d'échec de la résolution informelle, les litiges seront soumis à
+            la juridiction exclusive des tribunaux de la juridiction enregistrée
+            de Jaded Tinker, sauf disposition contraire du droit applicable.
+          </p>
+        </section>
+        <section>
+          <h2>14. Nous Contacter</h2>
+          <p>Des questions sur ces Conditions ? Contactez-nous :</p>
+          <p>
+            <strong
+              >Jaded Tinker —
+              <a href="mailto:jadedtinker@proton.me"
+                >jadedtinker@proton.me</a
+              ></strong
+            >
+          </p>
+        </section>
+        <footer>
+          <p>© 2026 Jaded Tinker. Tous droits réservés.</p>
+          <div class="footer-links">
+            <a href="index.html?lang=fr">Documents légaux</a
+            ><a href="privacy.html?lang=fr">Politique de confidentialité</a
+            ><a href="mailto:jadedtinker@proton.me">Contact</a>
+          </div>
+        </footer>
+      </div>
+
+      <!-- ═══════════════════════════ SPANISH ═══════════════════════════ -->
+      <div class="lang-block" data-lang="es" hidden>
+        <header>
+          <p class="app-name">FoodTrace</p>
+          <h1>Términos de Servicio</h1>
+          <p class="meta">
+            Fecha de entrada en vigor: 20 de mayo de 2026 &nbsp;·&nbsp;
+            Contacto:
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+          </p>
+        </header>
+        <nav class="breadcrumb">
+          <a href="index.html?lang=es">Documentos legales</a> › Términos de
+          Servicio
+        </nav>
+        <p
+          style="
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+          "
+        >
+          Lea detenidamente estos Términos de Servicio antes de usar FoodTrace.
+          Al descargar o usar la aplicación, acepta estar sujeto a estos
+          términos. Si no está de acuerdo, no use la aplicación.
+        </p>
+        <section>
+          <h2>1. Aceptación de los Términos</h2>
+          <p>
+            Estos Términos de Servicio («Términos») rigen su uso de FoodTrace
+            («la Aplicación»), operada por Jaded Tinker («nosotros», «nos»,
+            «nuestro»). Al acceder o usar la Aplicación, acepta estos Términos y
+            nuestra <a href="privacy.html?lang=es">Política de Privacidad</a>.
+            Estos Términos constituyen un acuerdo legalmente vinculante entre
+            usted y Jaded Tinker.
+          </p>
+        </section>
+        <section>
+          <h2>2. Elegibilidad</h2>
+          <p>
+            Debe tener al menos 13 años para usar esta Aplicación. Al usar la
+            Aplicación, declara y garantiza que cumple este requisito de edad.
+            Si tiene menos de 18 años, declara que un padre o tutor legal ha
+            leído y aceptado estos Términos en su nombre.
+          </p>
+        </section>
+        <section>
+          <h2>3. Descripción de la Aplicación y Aviso Médico</h2>
+          <p>
+            FoodTrace es una herramienta personal de seguimiento nutricional e
+            ingredientes diseñada para ayudarle a registrar comidas, rastrear
+            ingredientes y monitorear indicadores de bienestar autodeclarados.
+          </p>
+          <div class="disclaimer">
+            <span class="disclaimer-title">AVISO MÉDICO IMPORTANTE</span>
+            <p>
+              FoodTrace NO es un dispositivo médico y NO proporciona consejos
+              médicos, diagnósticos ni tratamientos. Los datos nutricionales,
+              las estimaciones de calorías y los conocimientos de bienestar
+              proporcionados son únicamente para fines informativos y de
+              seguimiento personal. Consulte siempre a un profesional sanitario
+              cualificado antes de tomar decisiones sobre su dieta, salud o
+              tratamiento. No ignore los consejos médicos profesionales ni
+              demore su búsqueda debido a algo que haya leído en esta
+              Aplicación.
+            </p>
+          </div>
+          <p>
+            Los datos nutricionales proporcionados por USDA FoodData Central,
+            Open Food Facts y los servicios de IA (Cerebras AI, Mistral AI)
+            pueden no ser precisos para sus productos específicos o métodos de
+            preparación. Verifique siempre la información nutricional de forma
+            independiente cuando la precisión sea crítica.
+          </p>
+        </section>
+        <section>
+          <h2>4. Cuenta y Sincronización en la Nube</h2>
+          <p>
+            La sincronización en la nube es una función opcional. Cuando crea
+            una cuenta, es responsable de mantener la confidencialidad de sus
+            credenciales de inicio de sesión. Es responsable de toda la
+            actividad que ocurra bajo su cuenta. Puede iniciar sesión con correo
+            electrónico/contraseña, Google Sign-In o Facebook Sign-In.
+          </p>
+          <p>
+            Notifíquenos de inmediato en
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> si
+            sospecha acceso no autorizado a su cuenta.
+          </p>
+        </section>
+        <section>
+          <h2>5. Suscripciones y Compras dentro de la Aplicación</h2>
+          <p>
+            FoodTrace ofrece una suscripción premium («FoodTrace Premium») que
+            elimina los anuncios y desbloquea funciones adicionales. Las
+            suscripciones se gestionan a través de la tienda de aplicaciones
+            respectiva (Apple App Store o Google Play) y son procesadas por
+            RevenueCat Inc.
+          </p>
+          <p>
+            Los términos de suscripción, los precios y los ciclos de facturación
+            se muestran en el momento de la compra. Las suscripciones se
+            renuevan automáticamente a menos que se cancelen al menos 24 horas
+            antes del final del período de facturación actual a través de la
+            configuración de cuenta de su plataforma. No controlamos ni somos
+            responsables de la facturación y el procesamiento de pagos de las
+            tiendas de aplicaciones.
+          </p>
+          <p>
+            Los reembolsos están sujetos a las políticas de reembolso de Apple
+            App Store o Google Play, según corresponda.
+          </p>
+        </section>
+        <section>
+          <h2>6. Uso Aceptable</h2>
+          <p>Acepta no:</p>
+          <ul>
+            <li>Usar la Aplicación para ningún fin ilícito</li>
+            <li>
+              Intentar realizar ingeniería inversa, descompilar o extraer el
+              código fuente de la Aplicación
+            </li>
+            <li>
+              Usar medios automatizados para extraer, rastrear o recuperar datos
+              de la Aplicación
+            </li>
+            <li>
+              Interferir con la infraestructura o las funciones de seguridad de
+              la Aplicación
+            </li>
+            <li>
+              Usar la Aplicación para difundir información falsa sobre salud o
+              nutrición
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>7. Servicios de Terceros</h2>
+          <p>
+            La Aplicación integra servicios de terceros que incluyen Supabase,
+            RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook
+            Sign-In), Cerebras AI, Mistral AI, OpenAI (registro fotográfico de
+            comidas), USDA FoodData Central y Open Food Facts. Su uso de estos
+            servicios está sujeto a sus respectivos términos y políticas de
+            privacidad. No somos responsables de las prácticas de los
+            proveedores de servicios de terceros.
+          </p>
+        </section>
+        <section>
+          <h2>8. Propiedad Intelectual</h2>
+          <p>
+            Todo el contenido, las funciones y la funcionalidad de FoodTrace —
+            incluyendo el software, textos, gráficos, logotipos y diseños — son
+            propiedad de Jaded Tinker y están protegidos por derechos de autor,
+            marcas registradas y otras leyes de propiedad intelectual. Se le
+            otorga una licencia limitada, no exclusiva, no transferible y
+            revocable para usar la Aplicación con fines personales y no
+            comerciales de acuerdo con estos Términos.
+          </p>
+          <p>
+            Sus datos (las entradas de ingredientes, los registros de salud y
+            otros contenidos que ingresa) siguen siendo suyos. Nos otorga una
+            licencia limitada para procesarlos y almacenarlos únicamente para
+            proporcionar la funcionalidad de la Aplicación.
+          </p>
+        </section>
+        <section>
+          <h2>
+            9. Descargos de Responsabilidad y Limitación de Responsabilidad
+          </h2>
+          <p>
+            LA APLICACIÓN SE PROPORCIONA «TAL CUAL» Y «SEGÚN DISPONIBILIDAD» SIN
+            GARANTÍAS DE NINGÚN TIPO, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO
+            LIMITADO A LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN
+            PROPÓSITO PARTICULAR Y NO INFRACCIÓN.
+          </p>
+          <p>
+            EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, JADED TINKER NO
+            SERÁ RESPONSABLE DE NINGÚN DAÑO INDIRECTO, INCIDENTAL, ESPECIAL,
+            CONSECUENTE O PUNITIVO, INCLUYENDO PÉRDIDA DE DATOS, PÉRDIDA DE
+            BENEFICIOS O DAÑOS A LA SALUD QUE SURJAN DE SU USO O IMPOSIBILIDAD
+            DE USO DE LA APLICACIÓN, INCLUSO SI HEMOS SIDO ADVERTIDOS DE LA
+            POSIBILIDAD DE DICHOS DAÑOS.
+          </p>
+          <p>
+            Nuestra responsabilidad total hacia usted por cualquier reclamación
+            derivada de estos Términos no excederá el importe que nos haya
+            pagado en los 12 meses anteriores a la reclamación, o 50 € / 50 $,
+            lo que sea mayor.
+          </p>
+        </section>
+        <section>
+          <h2>10. Indemnización</h2>
+          <p>
+            Acepta indemnizar y eximir de responsabilidad a Jaded Tinker de
+            todas las reclamaciones, daños, pérdidas y gastos (incluyendo
+            honorarios legales razonables) que surjan de su uso de la
+            Aplicación, violación de estos Términos o infracción de los derechos
+            de terceros.
+          </p>
+        </section>
+        <section>
+          <h2>11. Terminación</h2>
+          <p>
+            Podemos suspender o terminar su acceso a la Aplicación en cualquier
+            momento, con o sin causa, y con o sin previo aviso. Puede dejar de
+            usar la Aplicación en cualquier momento desinstalándola. Si la
+            sincronización en la nube está activada, puede solicitar la
+            eliminación de los datos de su cuenta contactando a
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
+          <p>
+            Las secciones 3, 8, 9, 10 y 13 sobreviven a la terminación de estos
+            Términos.
+          </p>
+        </section>
+        <section>
+          <h2>12. Cambios en los Términos</h2>
+          <p>
+            Podemos actualizar estos Términos de vez en cuando. Le notificaremos
+            los cambios materiales actualizando la Fecha de entrada en vigor
+            anterior y, cuando sea posible, mediante notificación en la
+            Aplicación. El uso continuado de la Aplicación después de los
+            cambios constituye su aceptación de los Términos actualizados.
+          </p>
+        </section>
+        <section>
+          <h2>13. Ley Aplicable y Resolución de Disputas</h2>
+          <p>
+            Estos Términos se rigen por las leyes de la jurisdicción en la que
+            está registrado Jaded Tinker, sin tener en cuenta los principios de
+            conflicto de leyes. Para los consumidores de la UE, los derechos de
+            protección al consumidor obligatorios bajo su ley local no se ven
+            afectados por estos Términos.
+          </p>
+          <p>
+            Cualquier disputa se intentará resolver primero de manera informal
+            contactando a
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. Si
+            la resolución informal fracasa, las disputas estarán sujetas a la
+            jurisdicción exclusiva de los tribunales de la jurisdicción
+            registrada de Jaded Tinker, excepto donde la ley aplicable requiera
+            lo contrario.
+          </p>
+        </section>
+        <section>
+          <h2>14. Contacto</h2>
+          <p>¿Preguntas sobre estos Términos? Contáctenos:</p>
+          <p>
+            <strong
+              >Jaded Tinker —
+              <a href="mailto:jadedtinker@proton.me"
+                >jadedtinker@proton.me</a
+              ></strong
+            >
+          </p>
+        </section>
+        <footer>
+          <p>© 2026 Jaded Tinker. Todos los derechos reservados.</p>
+          <div class="footer-links">
+            <a href="index.html?lang=es">Documentos legales</a
+            ><a href="privacy.html?lang=es">Política de privacidad</a
+            ><a href="mailto:jadedtinker@proton.me">Contacto</a>
+          </div>
+        </footer>
+      </div>
     </div>
 
-    <!-- ═══════════════════════════ POLISH ═══════════════════════════ -->
-    <div class="lang-block" data-lang="pl" hidden>
-      <header>
-        <p class="app-name">FoodTrace</p>
-        <h1>Warunki Korzystania z Usługi</h1>
-        <p class="meta">Data wejścia w życie: 20 maja 2026 &nbsp;·&nbsp; Kontakt: <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></p>
-      </header>
-      <nav class="breadcrumb"><a href="index.html?lang=pl">Dokumenty prawne</a> › Warunki Korzystania</nav>
-      <p style="font-size:0.9375rem;color:var(--text-muted);margin-bottom:1.5rem;">Przed rozpoczęciem korzystania z aplikacji FoodTrace prosimy o uważne przeczytanie niniejszych Warunków Korzystania. Pobierając aplikację lub korzystając z niej, zgadzasz się na przestrzeganie tych warunków. Jeśli nie wyrażasz zgody, nie używaj aplikacji.</p>
-      <section><h2>1. Akceptacja Warunków</h2><p>Niniejsze Warunki Korzystania z Usługi („Warunki") regulują korzystanie z aplikacji FoodTrace („Aplikacja"), obsługiwanej przez Jaded Tinker („my", „nas", „nasz"). Uzyskując dostęp do Aplikacji lub korzystając z niej, wyrażasz zgodę na niniejsze Warunki i naszą <a href="privacy.html?lang=pl">Politykę Prywatności</a>. Niniejsze Warunki stanowią prawnie wiążącą umowę pomiędzy Tobą a Jaded Tinker.</p></section>
-      <section><h2>2. Wymagania Wiekowe</h2><p>Musisz mieć co najmniej 13 lat, aby korzystać z tej Aplikacji. Korzystając z Aplikacji, oświadczasz i gwarantujesz, że spełniasz ten wymóg wiekowy. Jeśli masz mniej niż 18 lat, oświadczasz, że rodzic lub opiekun prawny zapoznał się z niniejszymi Warunkami i wyraził na nie zgodę w Twoim imieniu.</p></section>
-      <section><h2>3. Opis Aplikacji i Zastrzeżenie Medyczne</h2>
-        <p>FoodTrace to narzędzie do osobistego śledzenia żywienia i składników, zaprojektowane, aby pomóc Ci rejestrować posiłki, śledzić składniki i monitorować samodzielnie zgłaszane wskaźniki zdrowia.</p>
-        <div class="disclaimer"><span class="disclaimer-title">WAŻNE ZASTRZEŻENIE MEDYCZNE</span><p>FoodTrace NIE jest urządzeniem medycznym i NIE dostarcza porad medycznych, diagnoz ani leczenia. Dane żywieniowe, szacunki kalorii i wskazówki dotyczące zdrowia są przeznaczone wyłącznie do celów informacyjnych i osobistego śledzenia. Zawsze konsultuj się z wykwalifikowanym pracownikiem służby zdrowia przed podjęciem decyzji dotyczących diety, zdrowia lub leczenia. Nie lekceważ profesjonalnych porad medycznych ani nie opóźniaj ich zasięgania z powodu czegoś, co przeczytałeś w tej Aplikacji.</p></div>
-        <p>Dane żywieniowe dostarczone przez USDA FoodData Central, Open Food Facts oraz usługi AI (Cerebras AI, Mistral AI) mogą nie być dokładne dla Twoich konkretnych produktów lub metod przyrządzania. Zawsze weryfikuj informacje żywieniowe niezależnie, gdy dokładność jest kluczowa.</p>
-      </section>
-      <section><h2>4. Konto i Synchronizacja z Chmurą</h2><p>Synchronizacja z chmurą jest opcjonalną funkcją. Tworząc konto, jesteś odpowiedzialny za zachowanie poufności danych logowania. Ponosisz odpowiedzialność za wszelką aktywność prowadzoną na Twoim koncie. Możesz logować się za pomocą adresu e-mail/hasła, Google Sign-In lub Facebook Sign-In.</p><p>Niezwłocznie powiadom nas pod adresem <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>, jeśli podejrzewasz nieautoryzowany dostęp do swojego konta.</p></section>
-      <section><h2>5. Subskrypcje i Zakupy w Aplikacji</h2><p>FoodTrace oferuje subskrypcję premium („FoodTrace Premium"), która usuwa reklamy i odblokowuje dodatkowe funkcje. Subskrypcje są zarządzane przez odpowiedni sklep z aplikacjami (Apple App Store lub Google Play) i przetwarzane przez RevenueCat Inc.</p><p>Warunki subskrypcji, ceny i cykle rozliczeniowe są wyświetlane w momencie zakupu. Subskrypcje automatycznie odnawiane są, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu rozliczeniowego za pośrednictwem ustawień konta na platformie. Nie kontrolujemy i nie ponosimy odpowiedzialności za rozliczenia i przetwarzanie płatności przez sklepy z aplikacjami.</p><p>Zwroty podlegają politykom zwrotów Apple App Store lub Google Play, zależnie od przypadku.</p></section>
-      <section><h2>6. Dopuszczalne Użytkowanie</h2><p>Zgadzasz się nie:</p><ul><li>Używać Aplikacji w jakimkolwiek niezgodnym z prawem celu</li><li>Próbować odtwarzać kod źródłowy, dekompilować ani wydobywać kodu źródłowego z Aplikacji</li><li>Używać zautomatyzowanych środków do scrapowania, przeszukiwania ani wyodrębniania danych z Aplikacji</li><li>Zakłócać infrastruktury ani funkcji bezpieczeństwa Aplikacji</li><li>Używać Aplikacji do szerzenia fałszywych informacji zdrowotnych lub żywieniowych</li></ul></section>
-      <section><h2>7. Usługi Podmiotów Trzecich</h2><p>Aplikacja integruje usługi podmiotów trzecich, w tym Supabase, RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook Sign-In), Cerebras AI, Mistral AI, OpenAI (rejestrowanie posiłków ze zdjęć), USDA FoodData Central i Open Food Facts. Korzystanie z tych usług podlega ich własnym warunkom i politykom prywatności. Nie ponosimy odpowiedzialności za praktyki zewnętrznych dostawców usług.</p></section>
-      <section><h2>8. Własność Intelektualna</h2><p>Cała zawartość, funkcje i funkcjonalności FoodTrace — w tym oprogramowanie, teksty, grafiki, logotypy i projekty — są własnością Jaded Tinker i są chronione prawem autorskim, znakami towarowymi i innymi przepisami dotyczącymi własności intelektualnej. Udzielamy Ci ograniczonej, niewyłącznej, nieprzenoszalnej, odwołalnej licencji na korzystanie z Aplikacji do celów osobistych, niekomercyjnych zgodnie z niniejszymi Warunkami.</p><p>Twoje dane (wpisy dotyczące składników, dokumentacja zdrowotna i inne wprowadzane treści) pozostają Twoją własnością. Udzielasz nam ograniczonej licencji na ich przetwarzanie i przechowywanie wyłącznie w celu zapewnienia funkcjonalności Aplikacji.</p></section>
-      <section><h2>9. Wyłączenie Odpowiedzialności i Ograniczenie Odpowiedzialności</h2><p>APLIKACJA JEST UDOSTĘPNIANA „TAK JAK JEST" I „W MIARĘ DOSTĘPNOŚCI" BEZ ŻADNYCH GWARANCJI, WYRAŹNYCH ANI DOROZUMIANYCH, W TYM M.IN. GWARANCJI PRZYDATNOŚCI HANDLOWEJ, PRZYDATNOŚCI DO OKREŚLONEGO CELU I NIENARUSZANIA PRAW.</p><p>W MAKSYMALNYM ZAKRESIE DOZWOLONYM PRZEZ OBOWIĄZUJĄCE PRAWO JADED TINKER NIE PONOSI ODPOWIEDZIALNOŚCI ZA ŻADNE POŚREDNIE, PRZYPADKOWE, SPECJALNE, WYNIKOWE ANI KARNE SZKODY, W TYM UTRATĘ DANYCH, UTRATĘ ZYSKÓW ANI SZKODY ZDROWOTNE WYNIKAJĄCE Z KORZYSTANIA Z APLIKACJI LUB NIEMOŻNOŚCI KORZYSTANIA Z NIEJ, NAWET JEŚLI ZOSTALIŚMY POINFORMOWANI O MOŻLIWOŚCI WYSTĄPIENIA TAKICH SZKÓD.</p><p>Nasza łączna odpowiedzialność wobec Ciebie za jakiekolwiek roszczenie wynikające z niniejszych Warunków nie przekroczy kwoty zapłaconej przez Ciebie w ciągu 12 miesięcy poprzedzających roszczenie lub 50 EUR / 50 USD, w zależności od tego, która kwota jest wyższa.</p></section>
-      <section><h2>10. Odszkodowanie</h2><p>Zgadzasz się zabezpieczyć i chronić Jaded Tinker przed wszelkimi roszczeniami, szkodami, stratami i wydatkami (w tym uzasadnionymi kosztami prawnymi) wynikającymi z korzystania z Aplikacji, naruszenia niniejszych Warunków lub naruszenia praw osób trzecich.</p></section>
-      <section><h2>11. Rozwiązanie Umowy</h2><p>Możemy zawiesić lub zakończyć Twój dostęp do Aplikacji w dowolnym czasie, z lub bez przyczyny, z lub bez powiadomienia. Możesz w każdej chwili zaprzestać korzystania z Aplikacji, odinstalowując ją. Jeśli synchronizacja z chmurą jest włączona, możesz zażądać usunięcia danych konta, kontaktując się pod adresem <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.</p><p>Sekcje 3, 8, 9, 10 i 13 pozostają w mocy po rozwiązaniu niniejszych Warunków.</p></section>
-      <section><h2>12. Zmiany Warunków</h2><p>Możemy od czasu do czasu aktualizować niniejsze Warunki. O istotnych zmianach poinformujemy Cię, aktualizując powyższą datę wejścia w życie i, w miarę możliwości, poprzez powiadomienie w Aplikacji. Dalsze korzystanie z Aplikacji po wprowadzeniu zmian oznacza akceptację zaktualizowanych Warunków.</p></section>
-      <section><h2>13. Prawo Właściwe i Rozstrzyganie Sporów</h2><p>Niniejsze Warunki podlegają prawu jurysdykcji, w której zarejestrowany jest Jaded Tinker, bez względu na normy kolizyjne. W przypadku konsumentów z UE obowiązkowe prawa ochrony konsumentów wynikające z lokalnego prawa nie są ograniczone przez niniejsze Warunki.</p><p>Wszelkie spory będą najpierw próbowane rozwiązać polubownie poprzez kontakt pod adresem <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. W przypadku niepowodzenia polubownego rozwiązania, spory będą podlegać wyłącznej jurysdykcji sądów zarejestrowanej jurysdykcji Jaded Tinker, chyba że obowiązujące prawo stanowi inaczej.</p></section>
-      <section><h2>14. Kontakt</h2><p>Masz pytania dotyczące tych Warunków? Skontaktuj się z nami:</p><p><strong>Jaded Tinker — <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></strong></p></section>
-      <footer><p>© 2026 Jaded Tinker. Wszelkie prawa zastrzeżone.</p><div class="footer-links"><a href="index.html?lang=pl">Dokumenty prawne</a><a href="privacy.html?lang=pl">Polityka prywatności</a><a href="mailto:jadedtinker@proton.me">Kontakt</a></div></footer>
-    </div>
-
-    <!-- ═══════════════════════════ GERMAN ═══════════════════════════ -->
-    <div class="lang-block" data-lang="de" hidden>
-      <header>
-        <p class="app-name">FoodTrace</p>
-        <h1>Nutzungsbedingungen</h1>
-        <p class="meta">Datum des Inkrafttretens: 20. Mai 2026 &nbsp;·&nbsp; Kontakt: <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></p>
-      </header>
-      <nav class="breadcrumb"><a href="index.html?lang=de">Rechtliches</a> › Nutzungsbedingungen</nav>
-      <p style="font-size:0.9375rem;color:var(--text-muted);margin-bottom:1.5rem;">Bitte lesen Sie diese Nutzungsbedingungen sorgfältig durch, bevor Sie FoodTrace verwenden. Indem Sie die App herunterladen oder verwenden, erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht zustimmen, verwenden Sie die App nicht.</p>
-      <section><h2>1. Annahme der Bedingungen</h2><p>Diese Nutzungsbedingungen („Bedingungen") regeln Ihre Nutzung von FoodTrace („die App"), betrieben von Jaded Tinker („wir", „uns", „unser"). Durch den Zugriff auf oder die Nutzung der App stimmen Sie diesen Bedingungen und unserer <a href="privacy.html?lang=de">Datenschutzerklärung</a> zu. Diese Bedingungen stellen eine rechtsverbindliche Vereinbarung zwischen Ihnen und Jaded Tinker dar.</p></section>
-      <section><h2>2. Berechtigung</h2><p>Sie müssen mindestens 13 Jahre alt sein, um diese App zu nutzen. Durch die Nutzung der App erklären und garantieren Sie, dass Sie diese Altersanforderung erfüllen. Wenn Sie unter 18 Jahre alt sind, erklären Sie, dass ein Elternteil oder gesetzlicher Vormund diese Bedingungen in Ihrem Namen gelesen und ihnen zugestimmt hat.</p></section>
-      <section><h2>3. App-Beschreibung und Medizinischer Haftungsausschluss</h2>
-        <p>FoodTrace ist ein persönliches Ernährungs- und Zutaten-Tracking-Tool, das Ihnen helfen soll, Mahlzeiten zu protokollieren, Zutaten zu verfolgen und selbst gemeldete Gesundheitsindikatoren zu überwachen.</p>
-        <div class="disclaimer"><span class="disclaimer-title">WICHTIGER MEDIZINISCHER HAFTUNGSAUSSCHLUSS</span><p>FoodTrace ist KEIN Medizinprodukt und erteilt KEINE medizinischen Ratschläge, Diagnosen oder Behandlungen. Die bereitgestellten Ernährungsdaten, Kalorienabschätzungen und Gesundheitserkenntnisse dienen ausschließlich zu Informations- und persönlichen Verfolgungszwecken. Konsultieren Sie immer einen qualifizierten Gesundheitsexperten, bevor Sie Entscheidungen über Ihre Ernährung, Gesundheit oder Behandlung treffen. Ignorieren Sie keine professionellen medizinischen Ratschläge und verzögern Sie nicht das Aufsuchen von Hilfe aufgrund von etwas, das Sie in dieser App gelesen haben.</p></div>
-        <p>Ernährungsdaten von USDA FoodData Central, Open Food Facts und KI-Diensten (Cerebras AI, Mistral AI) sind möglicherweise nicht für Ihre spezifischen Produkte oder Zubereitungsmethoden genau. Überprüfen Sie Ernährungsinformationen immer unabhängig, wenn Genauigkeit entscheidend ist.</p>
-      </section>
-      <section><h2>4. Konto und Cloud-Synchronisierung</h2><p>Die Cloud-Synchronisierung ist eine optionale Funktion. Wenn Sie ein Konto erstellen, sind Sie für die Vertraulichkeit Ihrer Anmeldedaten verantwortlich. Sie sind für alle Aktivitäten verantwortlich, die unter Ihrem Konto stattfinden. Sie können sich per E-Mail/Passwort, Google Sign-In oder Facebook Sign-In anmelden.</p><p>Benachrichtigen Sie uns umgehend unter <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>, wenn Sie einen unbefugten Zugriff auf Ihr Konto vermuten.</p></section>
-      <section><h2>5. Abonnements und In-App-Käufe</h2><p>FoodTrace bietet ein Premium-Abonnement („FoodTrace Premium"), das Werbung entfernt und zusätzliche Funktionen freischaltet. Abonnements werden über den jeweiligen App-Store (Apple App Store oder Google Play) verwaltet und von RevenueCat Inc. verarbeitet.</p><p>Abonnementbedingungen, Preise und Abrechnungszyklen werden zum Zeitpunkt des Kaufs angezeigt. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Abrechnungszeitraums über die Kontoeinstellungen Ihrer Plattform gekündigt werden. Wir kontrollieren die Abrechnung und Zahlungsabwicklung der App-Stores nicht und sind dafür nicht verantwortlich.</p><p>Rückerstattungen unterliegen den Rückerstattungsrichtlinien des Apple App Store oder Google Play, je nach Anwendbarkeit.</p></section>
-      <section><h2>6. Zulässige Nutzung</h2><p>Sie verpflichten sich, Folgendes zu unterlassen:</p><ul><li>Die App für rechtswidrige Zwecke zu nutzen</li><li>Den Quellcode der App zu rekonstruieren, zu dekompilieren oder zu extrahieren</li><li>Automatisierte Mittel zum Scrapen, Durchsuchen oder Extrahieren von Daten aus der App zu verwenden</li><li>Die Infrastruktur oder Sicherheitsfunktionen der App zu beeinträchtigen</li><li>Die App zur Verbreitung falscher Gesundheits- oder Ernährungsinformationen zu nutzen</li></ul></section>
-      <section><h2>7. Dienste von Drittanbietern</h2><p>Die App integriert Dienste von Drittanbietern, darunter Supabase, RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook Sign-In), Cerebras AI, Mistral AI, OpenAI (Foto-Mahlzeitenprotokollierung), USDA FoodData Central und Open Food Facts. Ihre Nutzung dieser Dienste unterliegt deren jeweiligen Nutzungsbedingungen und Datenschutzrichtlinien. Wir sind nicht für die Praktiken von Drittanbieter-Diensteanbietern verantwortlich.</p></section>
-      <section><h2>8. Geistiges Eigentum</h2><p>Alle Inhalte, Funktionen und Funktionalitäten von FoodTrace — einschließlich Software, Texte, Grafiken, Logos und Designs — sind Eigentum von Jaded Tinker und durch Urheberrecht, Markenrecht und andere Gesetze zum Schutz geistigen Eigentums geschützt. Ihnen wird eine beschränkte, nicht exklusive, nicht übertragbare, widerrufliche Lizenz zur persönlichen, nicht kommerziellen Nutzung der App gemäß diesen Bedingungen gewährt.</p><p>Ihre Daten (die Zutateinträge, Gesundheitsprotokolle und andere von Ihnen eingegebene Inhalte) bleiben Ihr Eigentum. Sie gewähren uns eine beschränkte Lizenz zur Verarbeitung und Speicherung dieser Daten ausschließlich zur Bereitstellung der App-Funktionalität.</p></section>
-      <section><h2>9. Haftungsausschlüsse und Haftungsbeschränkung</h2><p>DIE APP WIRD „WIE BESEHEN" UND „WIE VERFÜGBAR" OHNE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GARANTIEN JEGLICHER ART BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF GARANTIEN DER MARKTGÄNGIGKEIT, EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND NICHTVERLETZUNG VON RECHTEN.</p><p>IM MAXIMAL GESETZLICH ZULÄSSIGEN UMFANG HAFTET JADED TINKER NICHT FÜR INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER STRAFSCHADENERSATZANSPRÜCHE, EINSCHLIESSLICH DATENVERLUST, GEWINNVERLUST ODER GESUNDHEITSSCHÄDEN, DIE AUS IHRER NUTZUNG ODER UNFÄHIGKEIT ZUR NUTZUNG DER APP ENTSTEHEN, AUCH WENN WIR AUF DIE MÖGLICHKEIT SOLCHER SCHÄDEN HINGEWIESEN WURDEN.</p><p>Unsere Gesamthaftung Ihnen gegenüber für Ansprüche aus diesen Bedingungen übersteigt nicht den Betrag, den Sie uns in den 12 Monaten vor dem Anspruch gezahlt haben, oder 50 € / 50 $, je nachdem, welcher Betrag höher ist.</p></section>
-      <section><h2>10. Schadloshaltung</h2><p>Sie stimmen zu, Jaded Tinker von allen Ansprüchen, Schäden, Verlusten und Aufwendungen (einschließlich angemessener Anwaltskosten) freizustellen und schadlos zu halten, die aus Ihrer Nutzung der App, einem Verstoß gegen diese Bedingungen oder einer Verletzung von Rechten Dritter entstehen.</p></section>
-      <section><h2>11. Kündigung</h2><p>Wir können Ihren Zugriff auf die App jederzeit, mit oder ohne Grund und mit oder ohne Vorankündigung, aussetzen oder beenden. Sie können die App jederzeit durch Deinstallation nicht mehr nutzen. Wenn die Cloud-Synchronisierung aktiviert ist, können Sie die Löschung Ihrer Kontodaten beantragen, indem Sie <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> kontaktieren.</p><p>Die Abschnitte 3, 8, 9, 10 und 13 gelten nach Beendigung dieser Bedingungen fort.</p></section>
-      <section><h2>12. Änderungen der Bedingungen</h2><p>Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Wir werden Sie über wesentliche Änderungen informieren, indem wir das oben genannte Datum des Inkrafttretens aktualisieren und, soweit möglich, durch eine In-App-Benachrichtigung. Die weitere Nutzung der App nach Änderungen gilt als Akzeptanz der aktualisierten Bedingungen.</p></section>
-      <section><h2>13. Anwendbares Recht und Streitbeilegung</h2><p>Diese Bedingungen unterliegen dem Recht der Gerichtsbarkeit, in der Jaded Tinker registriert ist, ohne Berücksichtigung von Kollisionsnormen. Für EU-Verbraucher werden zwingende Verbraucherschutzrechte nach Ihrem lokalen Recht durch diese Bedingungen nicht berührt.</p><p>Streitigkeiten sollen zunächst informell beigelegt werden, indem <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> kontaktiert wird. Wenn eine informelle Beilegung scheitert, unterliegen Streitigkeiten der ausschließlichen Gerichtsbarkeit der Gerichte der registrierten Gerichtsbarkeit von Jaded Tinker, soweit das anwendbare Recht nicht anderes vorschreibt.</p></section>
-      <section><h2>14. Kontakt</h2><p>Fragen zu diesen Bedingungen? Kontaktieren Sie uns:</p><p><strong>Jaded Tinker — <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></strong></p></section>
-      <footer><p>© 2026 Jaded Tinker. Alle Rechte vorbehalten.</p><div class="footer-links"><a href="index.html?lang=de">Rechtliches</a><a href="privacy.html?lang=de">Datenschutzerklärung</a><a href="mailto:jadedtinker@proton.me">Kontakt</a></div></footer>
-    </div>
-
-    <!-- ═══════════════════════════ FRENCH ═══════════════════════════ -->
-    <div class="lang-block" data-lang="fr" hidden>
-      <header>
-        <p class="app-name">FoodTrace</p>
-        <h1>Conditions d'Utilisation</h1>
-        <p class="meta">Date d'entrée en vigueur : 20 mai 2026 &nbsp;·&nbsp; Contact : <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></p>
-      </header>
-      <nav class="breadcrumb"><a href="index.html?lang=fr">Documents légaux</a> › Conditions d'Utilisation</nav>
-      <p style="font-size:0.9375rem;color:var(--text-muted);margin-bottom:1.5rem;">Veuillez lire attentivement ces Conditions d'Utilisation avant d'utiliser FoodTrace. En téléchargeant ou en utilisant l'application, vous acceptez d'être lié par ces conditions. Si vous n'acceptez pas, n'utilisez pas l'application.</p>
-      <section><h2>1. Acceptation des Conditions</h2><p>Les présentes Conditions d'Utilisation (« Conditions ») régissent votre utilisation d'FoodTrace (« l'Application »), exploitée par Jaded Tinker (« nous », « notre »). En accédant ou en utilisant l'Application, vous acceptez ces Conditions et notre <a href="privacy.html?lang=fr">Politique de Confidentialité</a>. Ces Conditions constituent un accord juridiquement contraignant entre vous et Jaded Tinker.</p></section>
-      <section><h2>2. Éligibilité</h2><p>Vous devez avoir au moins 13 ans pour utiliser cette Application. En utilisant l'Application, vous déclarez et garantissez que vous remplissez cette condition d'âge. Si vous avez moins de 18 ans, vous déclarez qu'un parent ou tuteur légal a lu et accepté ces Conditions en votre nom.</p></section>
-      <section><h2>3. Description de l'Application et Avertissement Médical</h2>
-        <p>FoodTrace est un outil personnel de suivi nutritionnel et des ingrédients conçu pour vous aider à consigner vos repas, suivre vos ingrédients et surveiller vos indicateurs de bien-être déclarés.</p>
-        <div class="disclaimer"><span class="disclaimer-title">AVERTISSEMENT MÉDICAL IMPORTANT</span><p>FoodTrace N'EST PAS un dispositif médical et ne fournit PAS de conseils médicaux, de diagnostic ou de traitement. Les données nutritionnelles, les estimations de calories et les informations sur le bien-être fournies sont destinées uniquement à des fins d'information et de suivi personnel. Consultez toujours un professionnel de santé qualifié avant de prendre des décisions concernant votre alimentation, votre santé ou votre traitement. Ne négligez pas les conseils médicaux professionnels et ne tardez pas à les consulter en raison de quelque chose que vous avez lu dans cette Application.</p></div>
-        <p>Les données nutritionnelles fournies par USDA FoodData Central, Open Food Facts et les services IA (Cerebras AI, Mistral AI) peuvent ne pas être exactes pour vos produits spécifiques ou méthodes de préparation. Vérifiez toujours les informations nutritionnelles indépendamment lorsque l'exactitude est critique.</p>
-      </section>
-      <section><h2>4. Compte et Synchronisation Cloud</h2><p>La synchronisation cloud est une fonctionnalité optionnelle. Lorsque vous créez un compte, vous êtes responsable de la confidentialité de vos identifiants de connexion. Vous êtes responsable de toute activité qui se déroule sous votre compte. Vous pouvez vous connecter avec e-mail/mot de passe, Google Sign-In ou Facebook Sign-In.</p><p>Notifiez-nous immédiatement à <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> si vous suspectez un accès non autorisé à votre compte.</p></section>
-      <section><h2>5. Abonnements et Achats Intégrés</h2><p>FoodTrace propose un abonnement premium (« FoodTrace Premium ») qui supprime les publicités et débloque des fonctionnalités supplémentaires. Les abonnements sont gérés via la boutique d'applications respective (Apple App Store ou Google Play) et traités par RevenueCat Inc.</p><p>Les conditions d'abonnement, les tarifs et les cycles de facturation sont affichés au moment de l'achat. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période de facturation en cours via les paramètres du compte de votre plateforme. Nous ne contrôlons pas et ne sommes pas responsables de la facturation et du traitement des paiements des boutiques d'applications.</p><p>Les remboursements sont soumis aux politiques de remboursement de l'Apple App Store ou de Google Play, selon le cas.</p></section>
-      <section><h2>6. Utilisation Acceptable</h2><p>Vous vous engagez à ne pas :</p><ul><li>Utiliser l'Application à des fins illicites</li><li>Tenter de rétro-ingénierie, de décompilation ou d'extraction du code source de l'Application</li><li>Utiliser des moyens automatisés pour extraire, explorer ou récupérer des données de l'Application</li><li>Interférer avec l'infrastructure ou les fonctionnalités de sécurité de l'Application</li><li>Utiliser l'Application pour diffuser de fausses informations sur la santé ou la nutrition</li></ul></section>
-      <section><h2>7. Services Tiers</h2><p>L'Application intègre des services tiers, notamment Supabase, RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook Sign-In), Cerebras AI, Mistral AI, OpenAI (journalisation des repas par photo), USDA FoodData Central et Open Food Facts. Votre utilisation de ces services est soumise à leurs conditions et politiques de confidentialité respectives. Nous ne sommes pas responsables des pratiques des fournisseurs de services tiers.</p></section>
-      <section><h2>8. Propriété Intellectuelle</h2><p>Tous les contenus, fonctionnalités et fonctions d'FoodTrace — y compris le logiciel, les textes, les graphiques, les logos et les designs — sont la propriété de Jaded Tinker et sont protégés par le droit d'auteur, les marques commerciales et d'autres lois sur la propriété intellectuelle. Une licence limitée, non exclusive, non transférable et révocable vous est accordée pour utiliser l'Application à des fins personnelles et non commerciales conformément aux présentes Conditions.</p><p>Vos données (les entrées d'ingrédients, les dossiers de santé et autres contenus que vous saisissez) vous appartiennent. Vous nous accordez une licence limitée pour les traiter et les stocker uniquement pour fournir les fonctionnalités de l'Application.</p></section>
-      <section><h2>9. Exclusions de Garantie et Limitation de Responsabilité</h2><p>L'APPLICATION EST FOURNIE « EN L'ÉTAT » ET « TELLE QUE DISPONIBLE » SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER ET DE NON-CONTREFAÇON.</p><p>DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, JADED TINKER NE SERA PAS RESPONSABLE DES DOMMAGES INDIRECTS, ACCESSOIRES, SPÉCIAUX, CONSÉCUTIFS OU PUNITIFS, Y COMPRIS LA PERTE DE DONNÉES, LA PERTE DE PROFITS OU LES ATTEINTES À LA SANTÉ RÉSULTANT DE VOTRE UTILISATION OU DE L'IMPOSSIBILITÉ D'UTILISER L'APPLICATION, MÊME SI NOUS AVONS ÉTÉ INFORMÉS DE LA POSSIBILITÉ DE TELS DOMMAGES.</p><p>Notre responsabilité totale envers vous pour toute réclamation découlant des présentes Conditions ne dépassera pas le montant que vous nous avez versé au cours des 12 mois précédant la réclamation, ou 50 € / 50 $, selon le montant le plus élevé.</p></section>
-      <section><h2>10. Indemnisation</h2><p>Vous acceptez d'indemniser et de dégager Jaded Tinker de toute responsabilité pour toute réclamation, dommage, perte et dépense (y compris les honoraires d'avocat raisonnables) découlant de votre utilisation de l'Application, d'une violation des présentes Conditions ou d'une violation des droits de tiers.</p></section>
-      <section><h2>11. Résiliation</h2><p>Nous pouvons suspendre ou mettre fin à votre accès à l'Application à tout moment, avec ou sans motif, et avec ou sans préavis. Vous pouvez cesser d'utiliser l'Application à tout moment en la désinstallant. Si la synchronisation cloud est activée, vous pouvez demander la suppression de vos données de compte en contactant <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.</p><p>Les sections 3, 8, 9, 10 et 13 survivent à la résiliation des présentes Conditions.</p></section>
-      <section><h2>12. Modifications des Conditions</h2><p>Nous pouvons mettre à jour ces Conditions de temps à autre. Nous vous informerons des modifications importantes en mettant à jour la date d'entrée en vigueur ci-dessus et, dans la mesure du possible, par notification dans l'Application. L'utilisation continue de l'Application après les modifications constitue votre acceptation des Conditions mises à jour.</p></section>
-      <section><h2>13. Droit Applicable et Résolution des Litiges</h2><p>Les présentes Conditions sont régies par le droit de la juridiction dans laquelle Jaded Tinker est enregistré, sans tenir compte des principes de conflit de lois. Pour les consommateurs de l'UE, les droits de protection des consommateurs obligatoires en vertu de votre loi locale ne sont pas affectés par ces Conditions.</p><p>Tout litige fera d'abord l'objet d'une tentative de résolution informelle en contactant <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. En cas d'échec de la résolution informelle, les litiges seront soumis à la juridiction exclusive des tribunaux de la juridiction enregistrée de Jaded Tinker, sauf disposition contraire du droit applicable.</p></section>
-      <section><h2>14. Nous Contacter</h2><p>Des questions sur ces Conditions ? Contactez-nous :</p><p><strong>Jaded Tinker — <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></strong></p></section>
-      <footer><p>© 2026 Jaded Tinker. Tous droits réservés.</p><div class="footer-links"><a href="index.html?lang=fr">Documents légaux</a><a href="privacy.html?lang=fr">Politique de confidentialité</a><a href="mailto:jadedtinker@proton.me">Contact</a></div></footer>
-    </div>
-
-    <!-- ═══════════════════════════ SPANISH ═══════════════════════════ -->
-    <div class="lang-block" data-lang="es" hidden>
-      <header>
-        <p class="app-name">FoodTrace</p>
-        <h1>Términos de Servicio</h1>
-        <p class="meta">Fecha de entrada en vigor: 20 de mayo de 2026 &nbsp;·&nbsp; Contacto: <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></p>
-      </header>
-      <nav class="breadcrumb"><a href="index.html?lang=es">Documentos legales</a> › Términos de Servicio</nav>
-      <p style="font-size:0.9375rem;color:var(--text-muted);margin-bottom:1.5rem;">Lea detenidamente estos Términos de Servicio antes de usar FoodTrace. Al descargar o usar la aplicación, acepta estar sujeto a estos términos. Si no está de acuerdo, no use la aplicación.</p>
-      <section><h2>1. Aceptación de los Términos</h2><p>Estos Términos de Servicio («Términos») rigen su uso de FoodTrace («la Aplicación»), operada por Jaded Tinker («nosotros», «nos», «nuestro»). Al acceder o usar la Aplicación, acepta estos Términos y nuestra <a href="privacy.html?lang=es">Política de Privacidad</a>. Estos Términos constituyen un acuerdo legalmente vinculante entre usted y Jaded Tinker.</p></section>
-      <section><h2>2. Elegibilidad</h2><p>Debe tener al menos 13 años para usar esta Aplicación. Al usar la Aplicación, declara y garantiza que cumple este requisito de edad. Si tiene menos de 18 años, declara que un padre o tutor legal ha leído y aceptado estos Términos en su nombre.</p></section>
-      <section><h2>3. Descripción de la Aplicación y Aviso Médico</h2>
-        <p>FoodTrace es una herramienta personal de seguimiento nutricional e ingredientes diseñada para ayudarle a registrar comidas, rastrear ingredientes y monitorear indicadores de bienestar autodeclarados.</p>
-        <div class="disclaimer"><span class="disclaimer-title">AVISO MÉDICO IMPORTANTE</span><p>FoodTrace NO es un dispositivo médico y NO proporciona consejos médicos, diagnósticos ni tratamientos. Los datos nutricionales, las estimaciones de calorías y los conocimientos de bienestar proporcionados son únicamente para fines informativos y de seguimiento personal. Consulte siempre a un profesional sanitario cualificado antes de tomar decisiones sobre su dieta, salud o tratamiento. No ignore los consejos médicos profesionales ni demore su búsqueda debido a algo que haya leído en esta Aplicación.</p></div>
-        <p>Los datos nutricionales proporcionados por USDA FoodData Central, Open Food Facts y los servicios de IA (Cerebras AI, Mistral AI) pueden no ser precisos para sus productos específicos o métodos de preparación. Verifique siempre la información nutricional de forma independiente cuando la precisión sea crítica.</p>
-      </section>
-      <section><h2>4. Cuenta y Sincronización en la Nube</h2><p>La sincronización en la nube es una función opcional. Cuando crea una cuenta, es responsable de mantener la confidencialidad de sus credenciales de inicio de sesión. Es responsable de toda la actividad que ocurra bajo su cuenta. Puede iniciar sesión con correo electrónico/contraseña, Google Sign-In o Facebook Sign-In.</p><p>Notifíquenos de inmediato en <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a> si sospecha acceso no autorizado a su cuenta.</p></section>
-      <section><h2>5. Suscripciones y Compras dentro de la Aplicación</h2><p>FoodTrace ofrece una suscripción premium («FoodTrace Premium») que elimina los anuncios y desbloquea funciones adicionales. Las suscripciones se gestionan a través de la tienda de aplicaciones respectiva (Apple App Store o Google Play) y son procesadas por RevenueCat Inc.</p><p>Los términos de suscripción, los precios y los ciclos de facturación se muestran en el momento de la compra. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del período de facturación actual a través de la configuración de cuenta de su plataforma. No controlamos ni somos responsables de la facturación y el procesamiento de pagos de las tiendas de aplicaciones.</p><p>Los reembolsos están sujetos a las políticas de reembolso de Apple App Store o Google Play, según corresponda.</p></section>
-      <section><h2>6. Uso Aceptable</h2><p>Acepta no:</p><ul><li>Usar la Aplicación para ningún fin ilícito</li><li>Intentar realizar ingeniería inversa, descompilar o extraer el código fuente de la Aplicación</li><li>Usar medios automatizados para extraer, rastrear o recuperar datos de la Aplicación</li><li>Interferir con la infraestructura o las funciones de seguridad de la Aplicación</li><li>Usar la Aplicación para difundir información falsa sobre salud o nutrición</li></ul></section>
-      <section><h2>7. Servicios de Terceros</h2><p>La Aplicación integra servicios de terceros que incluyen Supabase, RevenueCat, Google (Sign-In, AdMob, AdSense), Meta (Facebook Sign-In), Cerebras AI, Mistral AI, OpenAI (registro fotográfico de comidas), USDA FoodData Central y Open Food Facts. Su uso de estos servicios está sujeto a sus respectivos términos y políticas de privacidad. No somos responsables de las prácticas de los proveedores de servicios de terceros.</p></section>
-      <section><h2>8. Propiedad Intelectual</h2><p>Todo el contenido, las funciones y la funcionalidad de FoodTrace — incluyendo el software, textos, gráficos, logotipos y diseños — son propiedad de Jaded Tinker y están protegidos por derechos de autor, marcas registradas y otras leyes de propiedad intelectual. Se le otorga una licencia limitada, no exclusiva, no transferible y revocable para usar la Aplicación con fines personales y no comerciales de acuerdo con estos Términos.</p><p>Sus datos (las entradas de ingredientes, los registros de salud y otros contenidos que ingresa) siguen siendo suyos. Nos otorga una licencia limitada para procesarlos y almacenarlos únicamente para proporcionar la funcionalidad de la Aplicación.</p></section>
-      <section><h2>9. Descargos de Responsabilidad y Limitación de Responsabilidad</h2><p>LA APLICACIÓN SE PROPORCIONA «TAL CUAL» Y «SEGÚN DISPONIBILIDAD» SIN GARANTÍAS DE NINGÚN TIPO, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN.</p><p>EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, JADED TINKER NO SERÁ RESPONSABLE DE NINGÚN DAÑO INDIRECTO, INCIDENTAL, ESPECIAL, CONSECUENTE O PUNITIVO, INCLUYENDO PÉRDIDA DE DATOS, PÉRDIDA DE BENEFICIOS O DAÑOS A LA SALUD QUE SURJAN DE SU USO O IMPOSIBILIDAD DE USO DE LA APLICACIÓN, INCLUSO SI HEMOS SIDO ADVERTIDOS DE LA POSIBILIDAD DE DICHOS DAÑOS.</p><p>Nuestra responsabilidad total hacia usted por cualquier reclamación derivada de estos Términos no excederá el importe que nos haya pagado en los 12 meses anteriores a la reclamación, o 50 € / 50 $, lo que sea mayor.</p></section>
-      <section><h2>10. Indemnización</h2><p>Acepta indemnizar y eximir de responsabilidad a Jaded Tinker de todas las reclamaciones, daños, pérdidas y gastos (incluyendo honorarios legales razonables) que surjan de su uso de la Aplicación, violación de estos Términos o infracción de los derechos de terceros.</p></section>
-      <section><h2>11. Terminación</h2><p>Podemos suspender o terminar su acceso a la Aplicación en cualquier momento, con o sin causa, y con o sin previo aviso. Puede dejar de usar la Aplicación en cualquier momento desinstalándola. Si la sincronización en la nube está activada, puede solicitar la eliminación de los datos de su cuenta contactando a <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.</p><p>Las secciones 3, 8, 9, 10 y 13 sobreviven a la terminación de estos Términos.</p></section>
-      <section><h2>12. Cambios en los Términos</h2><p>Podemos actualizar estos Términos de vez en cuando. Le notificaremos los cambios materiales actualizando la Fecha de entrada en vigor anterior y, cuando sea posible, mediante notificación en la Aplicación. El uso continuado de la Aplicación después de los cambios constituye su aceptación de los Términos actualizados.</p></section>
-      <section><h2>13. Ley Aplicable y Resolución de Disputas</h2><p>Estos Términos se rigen por las leyes de la jurisdicción en la que está registrado Jaded Tinker, sin tener en cuenta los principios de conflicto de leyes. Para los consumidores de la UE, los derechos de protección al consumidor obligatorios bajo su ley local no se ven afectados por estos Términos.</p><p>Cualquier disputa se intentará resolver primero de manera informal contactando a <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>. Si la resolución informal fracasa, las disputas estarán sujetas a la jurisdicción exclusiva de los tribunales de la jurisdicción registrada de Jaded Tinker, excepto donde la ley aplicable requiera lo contrario.</p></section>
-      <section><h2>14. Contacto</h2><p>¿Preguntas sobre estos Términos? Contáctenos:</p><p><strong>Jaded Tinker — <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a></strong></p></section>
-      <footer><p>© 2026 Jaded Tinker. Todos los derechos reservados.</p><div class="footer-links"><a href="index.html?lang=es">Documentos legales</a><a href="privacy.html?lang=es">Política de privacidad</a><a href="mailto:jadedtinker@proton.me">Contacto</a></div></footer>
-    </div>
-
-  </div>
-
-  <script>
-    (function () {
-      var lang = window.SITE_LANG;
-      var blocks = document.querySelectorAll('.lang-block');
-      for (var i = 0; i < blocks.length; i++) {
-        blocks[i].hidden = blocks[i].dataset.lang !== lang;
-      }
-      var links = document.querySelectorAll('#lang-switcher a');
-      for (var j = 0; j < links.length; j++) {
-        var href = links[j].getAttribute('href');
-        if (href === '?lang=' + lang) {
-          links[j].classList.add('active');
+    <script>
+      (function () {
+        var lang = window.SITE_LANG;
+        var blocks = document.querySelectorAll(".lang-block");
+        for (var i = 0; i < blocks.length; i++) {
+          blocks[i].hidden = blocks[i].dataset.lang !== lang;
         }
-      }
-      var labels = {
-        en: { home: 'Home', privacy: 'Privacy', terms: 'Terms', delete: 'Delete account' },
-        pl: { home: 'Start', privacy: 'Prywatność', terms: 'Warunki', delete: 'Usuń konto' },
-        de: { home: 'Start', privacy: 'Datenschutz', terms: 'Bedingungen', delete: 'Konto löschen' },
-        fr: { home: 'Accueil', privacy: 'Confidentialité', terms: 'Conditions', delete: 'Supprimer le compte' },
-        es: { home: 'Inicio', privacy: 'Privacidad', terms: 'Términos', delete: 'Eliminar cuenta' },
-      };
-      var paths = {
-        home: 'index.html',
-        privacy: 'privacy.html',
-        terms: 'terms.html',
-        delete: 'delete-account.html',
-      };
-      var suffix = lang === 'en' ? '' : '?lang=' + lang;
-      var navLinks = document.querySelectorAll('#legal-doc-nav a');
-      for (var k = 0; k < navLinks.length; k++) {
-        var page = navLinks[k].dataset.legalPage;
-        navLinks[k].textContent = labels[lang][page];
-        navLinks[k].href = paths[page] + suffix;
-      }
+        var links = document.querySelectorAll("#lang-switcher a");
+        for (var j = 0; j < links.length; j++) {
+          var href = links[j].getAttribute("href");
+          if (href === "?lang=" + lang) {
+            links[j].classList.add("active");
+          }
+        }
+        var labels = {
+          en: {
+            home: "Home",
+            privacy: "Privacy",
+            terms: "Terms",
+            delete: "Delete account",
+          },
+          pl: {
+            home: "Start",
+            privacy: "Prywatność",
+            terms: "Warunki",
+            delete: "Usuń konto",
+          },
+          de: {
+            home: "Start",
+            privacy: "Datenschutz",
+            terms: "Bedingungen",
+            delete: "Konto löschen",
+          },
+          fr: {
+            home: "Accueil",
+            privacy: "Confidentialité",
+            terms: "Conditions",
+            delete: "Supprimer le compte",
+          },
+          es: {
+            home: "Inicio",
+            privacy: "Privacidad",
+            terms: "Términos",
+            delete: "Eliminar cuenta",
+          },
+        };
+        var paths = {
+          home: "index.html",
+          privacy: "privacy.html",
+          terms: "terms.html",
+          delete: "delete-account.html",
+        };
+        var suffix = lang === "en" ? "" : "?lang=" + lang;
+        var navLinks = document.querySelectorAll("#legal-doc-nav a");
+        for (var k = 0; k < navLinks.length; k++) {
+          var page = navLinks[k].dataset.legalPage;
+          navLinks[k].textContent = labels[lang][page];
+          navLinks[k].href = paths[page] + suffix;
+        }
 
-      var siteNavLabels = {
-        en: { features: 'Features', legal: 'Legal', privacy: 'Privacy', terms: 'Terms', contact: 'Contact' },
-        pl: { features: 'Funkcje', legal: 'Dokumenty', privacy: 'Prywatność', terms: 'Warunki', contact: 'Kontakt' },
-        de: { features: 'Funktionen', legal: 'Rechtliches', privacy: 'Datenschutz', terms: 'Bedingungen', contact: 'Kontakt' },
-        fr: { features: 'Fonctions', legal: 'Légal', privacy: 'Confidentialité', terms: 'Conditions', contact: 'Contact' },
-        es: { features: 'Funciones', legal: 'Legal', privacy: 'Privacidad', terms: 'Términos', contact: 'Contacto' },
-      };
-      var siteNavPaths = {
-        features: { base: 'index.html', hash: '#features' },
-        legal: { base: 'index.html', hash: '#legal' },
-        privacy: { base: 'privacy.html', hash: '' },
-        terms: { base: 'terms.html', hash: '' },
-        contact: { base: 'mailto:jadedtinker@proton.me', hash: '', skipLang: true },
-      };
-      var siteNavLinks = document.querySelectorAll('#site-nav a[data-site-nav]');
-      for (var n = 0; n < siteNavLinks.length; n++) {
-        var key = siteNavLinks[n].dataset.siteNav;
-        siteNavLinks[n].textContent = siteNavLabels[lang][key];
-        var spec = siteNavPaths[key];
-        siteNavLinks[n].href = spec.skipLang ? spec.base : spec.base + suffix + spec.hash;
-      }
+        var siteNavLabels = {
+          en: {
+            features: "Features",
+            legal: "Legal",
+            privacy: "Privacy",
+            terms: "Terms",
+            contact: "Contact",
+          },
+          pl: {
+            features: "Funkcje",
+            legal: "Dokumenty",
+            privacy: "Prywatność",
+            terms: "Warunki",
+            contact: "Kontakt",
+          },
+          de: {
+            features: "Funktionen",
+            legal: "Rechtliches",
+            privacy: "Datenschutz",
+            terms: "Bedingungen",
+            contact: "Kontakt",
+          },
+          fr: {
+            features: "Fonctions",
+            legal: "Légal",
+            privacy: "Confidentialité",
+            terms: "Conditions",
+            contact: "Contact",
+          },
+          es: {
+            features: "Funciones",
+            legal: "Legal",
+            privacy: "Privacidad",
+            terms: "Términos",
+            contact: "Contacto",
+          },
+        };
+        var siteNavPaths = {
+          features: { base: "index.html", hash: "#features" },
+          legal: { base: "index.html", hash: "#legal" },
+          privacy: { base: "privacy.html", hash: "" },
+          terms: { base: "terms.html", hash: "" },
+          contact: {
+            base: "mailto:jadedtinker@proton.me",
+            hash: "",
+            skipLang: true,
+          },
+        };
+        var siteNavLinks = document.querySelectorAll(
+          "#site-nav a[data-site-nav]",
+        );
+        for (var n = 0; n < siteNavLinks.length; n++) {
+          var key = siteNavLinks[n].dataset.siteNav;
+          siteNavLinks[n].textContent = siteNavLabels[lang][key];
+          var spec = siteNavPaths[key];
+          siteNavLinks[n].href = spec.skipLang
+            ? spec.base
+            : spec.base + suffix + spec.hash;
+        }
 
-      var brand = document.getElementById('site-brand');
-      if (brand) {
-        brand.href = 'index.html' + suffix;
-      }
-    }());
-  </script>
-</body>
+        var brand = document.getElementById("site-brand");
+        if (brand) {
+          brand.href = "index.html" + suffix;
+        }
+      })();
+    </script>
+  </body>
 </html>
