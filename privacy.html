@@ -105,6 +105,11 @@
           <span class="sub-heading">a) Account &amp; Identity Data</span>
           <ul>
             <li>Email address (only when cloud sync is enabled)</li>
+            <li>
+              Google account email address, Google account ID, and basic Google
+              profile information provided through Google Sign-In, only if you
+              choose to sign in with Google
+            </li>
             <li>Supabase-assigned user UUID</li>
           </ul>
           <span class="sub-heading"
@@ -206,6 +211,44 @@
             never leaves your device unless you explicitly enable cloud sync in
             Settings.
           </p>
+          <span class="sub-heading">Google user data used for sign-in</span>
+          <p>
+            If you choose Google Sign-In, FoodTrace uses Google OAuth only to
+            authenticate you and connect your FoodTrace cloud sync account to
+            the correct user identity. Through this sign-in flow, FoodTrace may
+            receive your Google account email address, Google account ID, and
+            basic profile information supplied by Google. We use this Google
+            user data to create or access your FoodTrace account, display the
+            signed-in email address in the app, separate your synced data from
+            other users' data, and help you recover or manage your account.
+          </p>
+          <p>
+            FoodTrace does not request access to Google Drive, Gmail, Google
+            Calendar, Google Photos, contacts, or other Google product content.
+            We do not read, download, modify, or delete content from your Google
+            account. We do not use Google user data for advertising, analytics,
+            AI model training, or profiling, and we do not sell Google user
+            data.
+          </p>
+          <p>
+            FoodTrace's use and transfer of information received from Google
+            APIs complies with the Google API Services User Data Policy,
+            including the Limited Use requirements. We transfer Google user data
+            only to Supabase as needed to provide authentication and cloud sync,
+            or if required for security, legal compliance, or a business
+            transfer described in this Policy.
+          </p>
+          <p>
+            Google sign-in data is processed by Supabase, our authentication
+            provider, and stored with your FoodTrace account for as long as the
+            account remains active. If cloud sync is enabled, your FoodTrace app
+            data is stored in Supabase under your Supabase user ID; your Google
+            account ID and email are used only as authentication/account
+            identifiers for that account. You can stop using Google Sign-In by
+            signing out, and you can request deletion of your cloud account and
+            associated Google sign-in identifiers by emailing
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
         </section>
         <section>
           <h2>4. Legal Basis for Processing (GDPR)</h2>
@@ -281,7 +324,18 @@
             <ul>
               <li>
                 <strong>Google Sign-In (OAuth):</strong> If you sign in with
-                Google, we receive your email address and Google account ID.
+                Google, we receive your Google account email address, Google
+                account ID, and basic profile information provided by Google.
+                We use this Google user data only to authenticate you, create or
+                access your FoodTrace account, display your signed-in email
+                address, separate your synced FoodTrace data from other users'
+                data, and support account management. We do not request or
+                access Google Drive, Gmail, Calendar, Photos, contacts, or other
+                Google product content. We do not use Google user data for
+                advertising, analytics, AI model training, or profiling, and we
+                do not sell it. FoodTrace's use and transfer of information
+                received from Google APIs complies with the Google API Services
+                User Data Policy, including the Limited Use requirements.
               </li>
               <li>
                 <strong>Google AdMob / AdSense:</strong> Advertising for
@@ -831,6 +885,11 @@
           <span class="sub-heading">a) Dane konta i tożsamości</span>
           <ul>
             <li>Adres e-mail (tylko przy włączonej synchronizacji z chmurą)</li>
+            <li>
+              Adres e-mail konta Google, identyfikator konta Google oraz
+              podstawowe informacje profilu udostępnione przez Google Sign-In,
+              tylko jeśli wybierzesz logowanie przez Google
+            </li>
             <li>UUID użytkownika przypisany przez Supabase</li>
           </ul>
           <span class="sub-heading"
@@ -944,6 +1003,49 @@
             SQLite. Dane te nigdy nie opuszczają Twojego urządzenia, chyba że
             wyraźnie włączysz synchronizację z chmurą w Ustawieniach.
           </p>
+          <span class="sub-heading">Dane użytkownika Google używane do logowania</span>
+          <p>
+            Jeśli wybierzesz Google Sign-In, FoodTrace używa Google OAuth
+            wyłącznie do uwierzytelnienia Cię i połączenia konta synchronizacji
+            w chmurze FoodTrace z właściwą tożsamością użytkownika. W ramach
+            tego logowania FoodTrace może otrzymać adres e-mail konta Google,
+            identyfikator konta Google oraz podstawowe informacje profilu
+            udostępnione przez Google. Używamy tych danych użytkownika Google,
+            aby utworzyć lub otworzyć Twoje konto FoodTrace, wyświetlić
+            zalogowany adres e-mail w aplikacji, oddzielić Twoje synchronizowane
+            dane od danych innych użytkowników oraz pomóc w odzyskiwaniu lub
+            zarządzaniu kontem.
+          </p>
+          <p>
+            FoodTrace nie prosi o dostęp do Google Drive, Gmaila, Kalendarza
+            Google, Zdjęć Google, kontaktów ani innych treści produktów Google.
+            Nie czytamy, nie pobieramy, nie modyfikujemy ani nie usuwamy treści
+            z Twojego konta Google. Nie używamy danych użytkownika Google do
+            reklam, analityki, trenowania modeli AI ani profilowania i nie
+            sprzedajemy danych użytkownika Google.
+          </p>
+          <p>
+            Korzystanie i przekazywanie przez FoodTrace informacji otrzymanych
+            z interfejsów API Google jest zgodne z Google API Services User Data
+            Policy, w tym z wymaganiami Limited Use. Przekazujemy dane
+            użytkownika Google wyłącznie do Supabase, gdy jest to potrzebne do
+            uwierzytelniania i synchronizacji w chmurze, albo gdy jest to
+            wymagane ze względów bezpieczeństwa, zgodności z prawem lub
+            przeniesienia działalności opisanego w tej Polityce.
+          </p>
+          <p>
+            Dane logowania Google są przetwarzane przez Supabase, naszego
+            dostawcę uwierzytelniania, i przechowywane z Twoim kontem FoodTrace
+            tak długo, jak konto pozostaje aktywne. Jeśli synchronizacja w
+            chmurze jest włączona, dane aplikacji FoodTrace są przechowywane w
+            Supabase pod Twoim identyfikatorem użytkownika Supabase;
+            identyfikator konta Google i adres e-mail są używane tylko jako
+            identyfikatory uwierzytelniania/konta. Możesz przestać używać
+            Google Sign-In, wylogowując się, oraz możesz poprosić o usunięcie
+            konta w chmurze i powiązanych identyfikatorów logowania Google,
+            pisząc na adres
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
         </section>
         <section>
           <h2>4. Podstawa Prawna Przetwarzania (RODO)</h2>
@@ -1029,8 +1131,20 @@
             <ul>
               <li>
                 <strong>Logowanie Google (OAuth):</strong> Jeśli logujesz się
-                przez Google, otrzymujemy Twój adres e-mail i identyfikator
-                konta Google.
+                przez Google, otrzymujemy adres e-mail Twojego konta Google,
+                identyfikator konta Google oraz podstawowe informacje profilu
+                udostępnione przez Google. Używamy tych danych użytkownika
+                Google wyłącznie do uwierzytelniania, utworzenia lub otwarcia
+                konta FoodTrace, wyświetlenia zalogowanego adresu e-mail,
+                oddzielenia Twoich synchronizowanych danych FoodTrace od danych
+                innych użytkowników oraz obsługi zarządzania kontem. Nie prosimy
+                o dostęp do Google Drive, Gmaila, Kalendarza, Zdjęć, kontaktów
+                ani innych treści produktów Google. Nie używamy danych
+                użytkownika Google do reklam, analityki, trenowania modeli AI
+                ani profilowania i nie sprzedajemy ich. Korzystanie i
+                przekazywanie przez FoodTrace informacji otrzymanych z
+                interfejsów API Google jest zgodne z Google API Services User
+                Data Policy, w tym z wymaganiami Limited Use.
               </li>
               <li>
                 <strong>Google AdMob / AdSense:</strong> Reklamy dla
@@ -1600,6 +1714,11 @@
           <span class="sub-heading">a) Konto- und Identitätsdaten</span>
           <ul>
             <li>E-Mail-Adresse (nur bei aktivierter Cloud-Synchronisierung)</li>
+            <li>
+              E-Mail-Adresse des Google-Kontos, Google-Konto-ID und grundlegende
+              Profilinformationen, die über Google Sign-In bereitgestellt
+              werden, nur wenn Sie sich für die Anmeldung mit Google entscheiden
+            </li>
             <li>Von Supabase zugewiesene Benutzer-UUID</li>
           </ul>
           <span class="sub-heading"
@@ -1712,6 +1831,53 @@
             Gerät nur, wenn Sie die Cloud-Synchronisierung in den Einstellungen
             ausdrücklich aktivieren.
           </p>
+          <span class="sub-heading">Für die Anmeldung verwendete Google-Nutzerdaten</span>
+          <p>
+            Wenn Sie Google Sign-In wählen, verwendet FoodTrace Google OAuth
+            ausschließlich, um Sie zu authentifizieren und Ihr FoodTrace-Konto
+            für die Cloud-Synchronisierung mit der richtigen Nutzeridentität zu
+            verbinden. Über diesen Anmeldevorgang kann FoodTrace die
+            E-Mail-Adresse Ihres Google-Kontos, Ihre Google-Konto-ID und
+            grundlegende von Google bereitgestellte Profilinformationen
+            erhalten. Wir verwenden diese Google-Nutzerdaten, um Ihr
+            FoodTrace-Konto zu erstellen oder darauf zuzugreifen, die
+            angemeldete E-Mail-Adresse in der App anzuzeigen, Ihre
+            synchronisierten Daten von den Daten anderer Nutzer zu trennen und
+            Sie bei der Wiederherstellung oder Verwaltung Ihres Kontos zu
+            unterstützen.
+          </p>
+          <p>
+            FoodTrace fordert keinen Zugriff auf Google Drive, Gmail, Google
+            Kalender, Google Fotos, Kontakte oder andere Inhalte von
+            Google-Produkten an. Wir lesen, laden, ändern oder löschen keine
+            Inhalte aus Ihrem Google-Konto. Wir verwenden Google-Nutzerdaten
+            nicht für Werbung, Analysen, KI-Modelltraining oder Profiling und
+            verkaufen Google-Nutzerdaten nicht.
+          </p>
+          <p>
+            Die Nutzung und Übertragung von Informationen, die FoodTrace von
+            Google APIs erhält, entspricht der Google API Services User Data
+            Policy, einschließlich der Limited Use-Anforderungen. Wir übertragen
+            Google-Nutzerdaten nur an Supabase, soweit dies für
+            Authentifizierung und Cloud-Synchronisierung erforderlich ist, oder
+            wenn dies aus Sicherheitsgründen, zur Einhaltung gesetzlicher
+            Pflichten oder im Rahmen einer in dieser Richtlinie beschriebenen
+            Unternehmensübertragung erforderlich ist.
+          </p>
+          <p>
+            Google-Anmeldedaten werden von Supabase, unserem
+            Authentifizierungsanbieter, verarbeitet und zusammen mit Ihrem
+            FoodTrace-Konto gespeichert, solange das Konto aktiv bleibt. Wenn
+            Cloud-Synchronisierung aktiviert ist, werden Ihre FoodTrace-App-Daten
+            in Supabase unter Ihrer Supabase-Benutzer-ID gespeichert; Ihre
+            Google-Konto-ID und E-Mail-Adresse werden nur als Authentifizierungs-
+            beziehungsweise Kontokennungen verwendet. Sie können Google Sign-In
+            beenden, indem Sie sich abmelden, und die Löschung Ihres
+            Cloud-Kontos sowie der zugehörigen Google-Anmeldekennungen per
+            E-Mail an
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>
+            verlangen.
+          </p>
         </section>
         <section>
           <h2>4. Rechtsgrundlagen der Verarbeitung (DSGVO)</h2>
@@ -1798,8 +1964,21 @@
             <ul>
               <li>
                 <strong>Google Sign-In (OAuth):</strong> Wenn Sie sich mit
-                Google anmelden, erhalten wir Ihre E-Mail-Adresse und
-                Google-Konto-ID.
+                Google anmelden, erhalten wir die E-Mail-Adresse Ihres
+                Google-Kontos, Ihre Google-Konto-ID und grundlegende von Google
+                bereitgestellte Profilinformationen. Wir verwenden diese
+                Google-Nutzerdaten ausschließlich zur Authentifizierung, zur
+                Erstellung oder zum Zugriff auf Ihr FoodTrace-Konto, zur Anzeige
+                Ihrer angemeldeten E-Mail-Adresse, zur Trennung Ihrer
+                synchronisierten FoodTrace-Daten von den Daten anderer Nutzer
+                und zur Unterstützung der Kontoverwaltung. Wir fordern keinen
+                Zugriff auf Google Drive, Gmail, Kalender, Fotos, Kontakte oder
+                andere Inhalte von Google-Produkten an. Wir verwenden
+                Google-Nutzerdaten nicht für Werbung, Analysen,
+                KI-Modelltraining oder Profiling und verkaufen sie nicht. Die
+                Nutzung und Übertragung von Informationen, die FoodTrace von
+                Google APIs erhält, entspricht der Google API Services User Data
+                Policy, einschließlich der Limited Use-Anforderungen.
               </li>
               <li>
                 <strong>Google AdMob / AdSense:</strong> Werbung für Nutzer ohne
@@ -2385,6 +2564,11 @@
               Adresse e-mail (uniquement lorsque la synchronisation cloud est
               activée)
             </li>
+            <li>
+              Adresse e-mail du compte Google, identifiant de compte Google et
+              informations de profil de base fournies par Google Sign-In,
+              uniquement si vous choisissez de vous connecter avec Google
+            </li>
             <li>UUID utilisateur attribué par Supabase</li>
           </ul>
           <span class="sub-heading"
@@ -2507,6 +2691,50 @@
             jamais votre appareil, sauf si vous activez explicitement la
             synchronisation cloud dans les Paramètres.
           </p>
+          <span class="sub-heading">Données utilisateur Google utilisées pour la connexion</span>
+          <p>
+            Si vous choisissez Google Sign-In, FoodTrace utilise Google OAuth
+            uniquement pour vous authentifier et associer votre compte de
+            synchronisation cloud FoodTrace à la bonne identité utilisateur. Par
+            ce processus de connexion, FoodTrace peut recevoir l'adresse e-mail
+            de votre compte Google, votre identifiant de compte Google et les
+            informations de profil de base fournies par Google. Nous utilisons
+            ces données utilisateur Google pour créer ou accéder à votre compte
+            FoodTrace, afficher l'adresse e-mail connectée dans l'application,
+            séparer vos données synchronisées de celles des autres utilisateurs
+            et vous aider à récupérer ou gérer votre compte.
+          </p>
+          <p>
+            FoodTrace ne demande pas l'accès à Google Drive, Gmail, Google
+            Agenda, Google Photos, aux contacts ni à d'autres contenus de
+            produits Google. Nous ne lisons, téléchargeons, modifions ni
+            supprimons aucun contenu de votre compte Google. Nous n'utilisons
+            pas les données utilisateur Google pour la publicité, l'analyse, la
+            formation de modèles d'IA ou le profilage, et nous ne vendons pas
+            les données utilisateur Google.
+          </p>
+          <p>
+            L'utilisation et le transfert par FoodTrace des informations reçues
+            des API Google respectent la Google API Services User Data Policy, y
+            compris les exigences Limited Use. Nous transférons les données
+            utilisateur Google uniquement à Supabase lorsque cela est nécessaire
+            pour fournir l'authentification et la synchronisation cloud, ou si
+            cela est requis pour la sécurité, le respect de la loi ou un
+            transfert d'activité décrit dans la présente Politique.
+          </p>
+          <p>
+            Les données de connexion Google sont traitées par Supabase, notre
+            fournisseur d'authentification, et stockées avec votre compte
+            FoodTrace tant que le compte reste actif. Si la synchronisation cloud
+            est activée, vos données d'application FoodTrace sont stockées dans
+            Supabase sous votre identifiant utilisateur Supabase; votre
+            identifiant de compte Google et votre e-mail sont utilisés uniquement
+            comme identifiants d'authentification/de compte. Vous pouvez cesser
+            d'utiliser Google Sign-In en vous déconnectant, et vous pouvez
+            demander la suppression de votre compte cloud et des identifiants de
+            connexion Google associés en envoyant un e-mail à
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
         </section>
         <section>
           <h2>4. Base Légale du Traitement (RGPD)</h2>
@@ -2588,8 +2816,21 @@
             <ul>
               <li>
                 <strong>Google Sign-In (OAuth) :</strong> Si vous vous connectez
-                avec Google, nous recevons votre adresse e-mail et votre
-                identifiant de compte Google.
+                avec Google, nous recevons l'adresse e-mail de votre compte
+                Google, votre identifiant de compte Google et les informations
+                de profil de base fournies par Google. Nous utilisons ces
+                données utilisateur Google uniquement pour vous authentifier,
+                créer ou accéder à votre compte FoodTrace, afficher votre
+                adresse e-mail connectée, séparer vos données FoodTrace
+                synchronisées de celles des autres utilisateurs et prendre en
+                charge la gestion du compte. Nous ne demandons pas l'accès à
+                Google Drive, Gmail, Agenda, Photos, contacts ni à d'autres
+                contenus de produits Google. Nous n'utilisons pas les données
+                utilisateur Google pour la publicité, l'analyse, la formation de
+                modèles d'IA ou le profilage, et nous ne les vendons pas.
+                L'utilisation et le transfert par FoodTrace des informations
+                reçues des API Google respectent la Google API Services User
+                Data Policy, y compris les exigences Limited Use.
               </li>
               <li>
                 <strong>Google AdMob / AdSense :</strong> Publicité pour les
@@ -3178,6 +3419,11 @@
               Dirección de correo electrónico (solo cuando la sincronización en
               la nube está activada)
             </li>
+            <li>
+              Dirección de correo electrónico de la cuenta de Google, ID de
+              cuenta de Google e información básica del perfil proporcionada por
+              Google Sign-In, solo si decide iniciar sesión con Google
+            </li>
             <li>UUID de usuario asignado por Supabase</li>
           </ul>
           <span class="sub-heading"
@@ -3299,6 +3545,50 @@
             menos que active explícitamente la sincronización en la nube en
             Configuración.
           </p>
+          <span class="sub-heading">Datos de usuario de Google usados para iniciar sesión</span>
+          <p>
+            Si decide usar Google Sign-In, FoodTrace utiliza Google OAuth
+            únicamente para autenticarle y conectar su cuenta de sincronización
+            en la nube de FoodTrace con la identidad de usuario correcta. A
+            través de este flujo de inicio de sesión, FoodTrace puede recibir la
+            dirección de correo electrónico de su cuenta de Google, su ID de
+            cuenta de Google e información básica del perfil proporcionada por
+            Google. Usamos estos datos de usuario de Google para crear o acceder
+            a su cuenta de FoodTrace, mostrar la dirección de correo electrónico
+            conectada en la aplicación, separar sus datos sincronizados de los
+            datos de otros usuarios y ayudarle a recuperar o gestionar su
+            cuenta.
+          </p>
+          <p>
+            FoodTrace no solicita acceso a Google Drive, Gmail, Google Calendar,
+            Google Photos, contactos ni otros contenidos de productos de Google.
+            No leemos, descargamos, modificamos ni eliminamos contenido de su
+            cuenta de Google. No usamos los datos de usuario de Google para
+            publicidad, analítica, entrenamiento de modelos de IA ni perfiles, y
+            no vendemos datos de usuario de Google.
+          </p>
+          <p>
+            El uso y la transferencia por parte de FoodTrace de la información
+            recibida de las API de Google cumple con la Google API Services User
+            Data Policy, incluidos los requisitos de Limited Use. Transferimos
+            datos de usuario de Google únicamente a Supabase cuando es necesario
+            para proporcionar autenticación y sincronización en la nube, o si es
+            necesario por seguridad, cumplimiento legal o una transferencia
+            empresarial descrita en esta Política.
+          </p>
+          <p>
+            Los datos de inicio de sesión de Google son procesados por Supabase,
+            nuestro proveedor de autenticación, y se almacenan con su cuenta de
+            FoodTrace mientras la cuenta permanezca activa. Si la sincronización
+            en la nube está activada, sus datos de la aplicación FoodTrace se
+            almacenan en Supabase bajo su ID de usuario de Supabase; su ID de
+            cuenta de Google y correo electrónico se usan solo como
+            identificadores de autenticación/cuenta. Puede dejar de usar Google
+            Sign-In cerrando sesión, y puede solicitar la eliminación de su
+            cuenta en la nube y los identificadores de inicio de sesión de
+            Google asociados enviando un correo electrónico a
+            <a href="mailto:jadedtinker@proton.me">jadedtinker@proton.me</a>.
+          </p>
         </section>
         <section>
           <h2>4. Base Legal del Tratamiento (RGPD)</h2>
@@ -3379,8 +3669,21 @@
             <ul>
               <li>
                 <strong>Google Sign-In (OAuth):</strong> Si inicia sesión con
-                Google, recibimos su dirección de correo electrónico e ID de
-                cuenta de Google.
+                Google, recibimos la dirección de correo electrónico de su
+                cuenta de Google, su ID de cuenta de Google e información básica
+                del perfil proporcionada por Google. Usamos estos datos de
+                usuario de Google únicamente para autenticarle, crear o acceder
+                a su cuenta de FoodTrace, mostrar su dirección de correo
+                electrónico conectada, separar sus datos sincronizados de
+                FoodTrace de los datos de otros usuarios y respaldar la gestión
+                de la cuenta. No solicitamos acceso a Google Drive, Gmail,
+                Calendar, Photos, contactos ni otros contenidos de productos de
+                Google. No usamos datos de usuario de Google para publicidad,
+                analítica, entrenamiento de modelos de IA ni perfiles, y no los
+                vendemos. El uso y la transferencia por parte de FoodTrace de la
+                información recibida de las API de Google cumple con la Google
+                API Services User Data Policy, incluidos los requisitos de
+                Limited Use.
               </li>
               <li>
                 <strong>Google AdMob / AdSense:</strong> Publicidad para
