@@ -184,17 +184,7 @@
             <li>Water goals and macronutrient goals</li>
             <li>Language preference and theme (light/dark) preference</li>
           </ul>
-          <span class="sub-heading"
-            >e) Advertising Data (non-premium users only)</span
-          >
-          <p>
-            If you have not purchased a premium subscription, we serve
-            third-party advertisements via Google AdMob (native app) and Google
-            AdSense (web). These services may collect device identifiers and
-            ad-interaction data under their own privacy policies. See Section 12
-            for details.
-          </p>
-          <span class="sub-heading">f) Local Notification Permission</span>
+          <span class="sub-heading">e) Local Notification Permission</span>
           <p>
             On Android and iOS, the app may request permission to send local
             (on-device) meal reminder notifications. No notification data is
@@ -300,8 +290,11 @@
               <strong>Explicit Consent (Art. 6(1)(a) and Art. 9(2)(a)):</strong>
               Health and special category data — mood, symptoms, body metrics —
               are processed only with your freely given, explicit consent. You
-              may withdraw consent at any time by deleting your data via
-              Settings → Advanced → Clear All Data.
+              may withdraw consent at any time using Settings → Advanced →
+              Clear All Data, which erases every entry on this device and, if
+              cloud sync is enabled, removes the synced copy on your next sync.
+              To delete your account itself, see our
+              <a href="delete-account.html">account deletion instructions</a>.
             </li>
             <li>
               <strong>Contract (Art. 6(1)(b)):</strong> Account data and
@@ -376,11 +369,6 @@
                 received from Google APIs complies with the Google API Services
                 User Data Policy, including the Limited Use requirements.
               </li>
-              <li>
-                <strong>Google AdMob / AdSense:</strong> Advertising for
-                non-premium users. Google may collect device identifiers, IP
-                address, and ad interaction data.
-              </li>
             </ul>
             <span class="provider-policy"
               >Privacy policy:
@@ -393,21 +381,22 @@
             >
           </div>
           <div class="provider">
-            <span class="provider-name"
-              >Meta Platforms Inc. (United States)</span
-            >
+            <span class="provider-name">Sentry (United States)</span>
             <p>
-              Facebook Sign-In (OAuth): If you sign in with Facebook, we receive
-              your email address and Facebook user ID. No health or nutrition
-              data is shared with Meta.
+              Error and crash diagnostics, for both the app itself and our
+              server-side edge functions. When the app or an edge function
+              encounters an error, Sentry receives technical information such
+              as stack traces, error messages, and device or browser type. No
+              health data is included in error reports. Web session replay and
+              console breadcrumb capture are both turned off.
             </p>
             <span class="provider-policy"
               >Privacy policy:
               <a
-                href="https://www.facebook.com/privacy/policy"
+                href="https://sentry.io/privacy/"
                 target="_blank"
                 rel="noopener"
-                >facebook.com/privacy/policy</a
+                >sentry.io/privacy</a
               ></span
             >
           </div>
@@ -416,11 +405,15 @@
             <p>
               Primary AI provider for food nutrition lookup, ingredient
               normalization, portion estimation, dietary insight narratives, and
-              elimination diet verdict summaries. Only the minimum data required
-              is sent: food names or query text for nutrition features;
-              pre-computed pattern summaries (not raw health data) for insight
-              narratives; and aggregated symptom scores for elimination
-              verdicts. No personal data or account information is transmitted.
+              elimination diet verdict summaries. No account identifiers, email
+              address, or name is ever sent. For nutrition lookup and
+              normalization, only food names or query text are sent. For
+              insight narratives, a short derived pattern string is sent — for
+              example "onion → bloating" — summarizing a food-symptom
+              correlation found in your journal; this is not raw health data,
+              but as a food-symptom pattern about one person it is itself a
+              special category inference. For elimination verdicts, aggregated
+              symptom scores are sent.
             </p>
             <span class="provider-policy"
               >Privacy policy:
@@ -438,9 +431,11 @@
             >
             <p>
               Fallback AI provider. Called server-side only when Cerebras AI
-              cannot fulfill a request. The same data minimization applies —
-              only the minimum data required for each feature is sent. No
-              personal or health data is transmitted.
+              cannot fulfill a request. The same data is sent, and the same
+              minimization applies — no account identifiers, email address, or
+              name — but the same derived pattern strings and aggregated
+              symptom scores described above are transmitted for insight and
+              elimination features.
             </p>
             <span class="provider-policy"
               >Privacy policy:
@@ -455,12 +450,18 @@
           <div class="provider">
             <span class="provider-name">OpenAI (United States)</span>
             <p>
-              Photo Meal Logging (premium feature): when you use the camera to
-              identify a meal, a photo is sent to OpenAI's GPT-4o-mini vision
-              model to identify food items. Images are processed server-side and
-              are not stored beyond the single request. Only premium users who
-              actively use this feature have images transmitted to OpenAI. No
-              account data or health history is transmitted alongside images.
+              Used in two ways. First, as the last-resort fallback for every AI
+              feature — nutrition lookup, ingredient normalization, portion
+              estimation, dietary insight narratives, and elimination diet
+              verdict summaries — when both Cerebras AI and Mistral AI cannot
+              fulfill a request; the same data minimization described above for
+              Cerebras and Mistral applies. Second, for Photo Meal Logging
+              (premium feature): when you use the camera to identify a meal, a
+              photo is sent to OpenAI's GPT-4o-mini vision model to identify
+              food items. Images are processed server-side and are not stored
+              beyond the single request. Only premium users who actively use
+              Photo Meal Logging have images transmitted to OpenAI. No account
+              data or health history is transmitted alongside images.
             </p>
             <span class="provider-policy"
               >Privacy policy:
@@ -521,23 +522,26 @@
               <strong>Cerebras AI (primary, United States):</strong> Used for
               food nutrition lookup, ingredient name normalization, portion
               estimation, dietary insight narratives, and elimination diet
-              verdict summaries. Only the minimum data required is sent: food
-              names or query text for nutrition features; pre-computed pattern
-              summaries (not raw health data) for insight narratives; and
-              aggregated symptom scores for elimination verdicts. No personal
-              data or account information is transmitted.
+              verdict summaries. No account identifiers, email address, or name
+              is ever sent. Food names or query text are sent for nutrition
+              features; a short derived pattern string (for example "onion →
+              bloating") is sent for insight narratives; aggregated symptom
+              scores are sent for elimination verdicts.
             </li>
             <li>
               <strong>Mistral AI (fallback, EU-based):</strong> Used only when
-              Cerebras AI cannot fulfill a request. The same data minimization
-              applies.
+              Cerebras AI cannot fulfill a request. The same data is sent, and
+              the same minimization applies.
             </li>
             <li>
-              <strong>OpenAI (photo meal logging, United States):</strong> Used
-              exclusively for the Photo Meal Logging premium feature. A meal
-              photo is sent to GPT-4o-mini vision to identify food ingredients.
-              No account data or health history is transmitted. Images are
-              processed in a single server-side call and not retained.
+              <strong>OpenAI (United States):</strong> Used in two ways. As the
+              last-resort fallback for every AI feature above, when both
+              Cerebras AI and Mistral AI cannot fulfill a request — the same
+              data minimization applies. And exclusively for the Photo Meal
+              Logging premium feature: a meal photo is sent to GPT-4o-mini
+              vision to identify food ingredients. No account data or health
+              history is transmitted alongside images. Images are processed in
+              a single server-side call and not retained.
             </li>
           </ul>
           <p>
@@ -552,7 +556,7 @@
         <section>
           <h2>7. International Data Transfers</h2>
           <p>
-            Some service providers (Supabase, RevenueCat, Google, Meta,
+            Some service providers (Supabase, RevenueCat, Google, Sentry,
             Cerebras, OpenAI) are located in the United States. When we transfer
             personal data outside the EEA, we rely on:
           </p>
@@ -583,10 +587,6 @@
               <strong>Cloud-synced data (Supabase):</strong> Retained while your
               account is active. Request deletion at any time by emailing
               <a href="mailto:contact@jadedtinker.com">contact@jadedtinker.com</a>.
-            </li>
-            <li>
-              <strong>Advertising data:</strong> Managed by Google under their
-              own retention policies.
             </li>
             <li>
               <strong>Purchase records:</strong> Retained by RevenueCat as
@@ -626,8 +626,10 @@
             <li>
               <strong>Withdraw Consent (Art. 7(3)):</strong> Withdraw consent at
               any time without affecting the lawfulness of prior processing.
-              Delete all health data locally via Settings → Advanced → Clear All
-              Data.
+              Settings → Advanced → Clear All Data erases every entry on this
+              device and, if cloud sync is enabled, removes the synced copy on
+              your next sync. This does not delete your account — see
+              <a href="delete-account.html">Delete Account</a> for that.
             </li>
             <li>
               <strong>Lodge a Complaint:</strong> Lodge a complaint with your
@@ -651,8 +653,7 @@
           >
           <ul>
             <li>
-              <strong>Identifiers:</strong> Email address, device identifiers
-              (via advertising SDKs for non-premium users)
+              <strong>Identifiers:</strong> Email address
             </li>
             <li>
               <strong>Health &amp; Medical Information (Sensitive):</strong>
@@ -660,7 +661,7 @@
             </li>
             <li>
               <strong>Internet / Electronic Activity:</strong> App usage
-              patterns, ad interactions
+              patterns
             </li>
             <li>
               <strong>Commercial Information:</strong> Subscription purchase
@@ -678,9 +679,8 @@
             We do not sell personal information to third parties as defined
             under the CCPA (Cal. Civ. Code § 1798.100 et seq.) or similar state
             laws. We do not share personal information for cross-context
-            behavioral advertising except through Google AdMob/AdSense for
-            non-premium users, which you can opt out of by purchasing a premium
-            subscription.
+            behavioral advertising. FoodTrace does not display advertisements
+            of any kind.
           </p>
           <span class="sub-heading"
             >Sensitive Personal Information (CCPA § 1798.121)</span
@@ -708,15 +708,16 @@
             </li>
             <li>
               <strong>Right to Opt-Out of Sale/Sharing:</strong> We do not sell
-              data. To opt out of targeted advertising, purchase a premium
-              subscription or use your device's ad settings.
+              or share your data, and FoodTrace does not display advertising,
+              so there is nothing to opt out of.
             </li>
             <li>
               <strong
                 >Right to Limit Use of Sensitive Personal Information:</strong
               >
               Delete all sensitive data at any time via Settings → Advanced →
-              Clear All Data.
+              Clear All Data, which erases every entry on this device and, if
+              cloud sync is enabled, removes the synced copy on your next sync.
             </li>
             <li>
               <strong>Non-Discrimination:</strong> We will not discriminate
@@ -758,10 +759,8 @@
             California Civil Code § 1798.83 permits California residents to
             request information about personal data disclosed to third parties
             for direct marketing. We do not disclose personal information to
-            third parties for their own direct marketing purposes. Advertising
-            through Google AdMob/AdSense is served to you directly and does not
-            constitute sharing your data with third parties for their
-            independent marketing.
+            third parties for their own direct marketing purposes. FoodTrace
+            does not display any advertising.
           </p>
         </section>
         <section>
@@ -778,15 +777,10 @@
         <section>
           <h2>12. Advertising</h2>
           <p>
-            For users who have not purchased a premium subscription, we display
-            third-party advertisements served by Google AdMob (iOS/Android) and
-            Google AdSense (web). These services may use cookies, device
-            identifiers, and similar technologies to serve personalized ads.
-          </p>
-          <p>
-            You can opt out of personalized advertising through your device
-            settings (iOS: Settings → Privacy → Tracking; Android: Settings →
-            Google → Ads) or by purchasing FoodTrace Premium.
+            FoodTrace does not display third-party advertisements. No
+            advertising SDK is included in the app, for premium or non-premium
+            users alike, and no advertising or ad-interaction data is
+            collected.
           </p>
         </section>
         <section>
@@ -1014,17 +1008,7 @@
             <li>Preferencje językowe i motyw (jasny/ciemny)</li>
           </ul>
           <span class="sub-heading"
-            >e) Dane reklamowe (tylko użytkownicy bez subskrypcji premium)</span
-          >
-          <p>
-            Jeśli nie wykupiłeś subskrypcji premium, wyświetlamy reklamy
-            podmiotów trzecich za pośrednictwem Google AdMob (aplikacja natywna)
-            i Google AdSense (przeglądarka). Usługi te mogą zbierać
-            identyfikatory urządzeń i dane dotyczące interakcji z reklamami
-            zgodnie z własnymi politykami prywatności. Szczegóły w sekcji 12.
-          </p>
-          <span class="sub-heading"
-            >f) Uprawnienie do powiadomień lokalnych</span
+            >e) Uprawnienie do powiadomień lokalnych</span
           >
           <p>
             Na Androidzie i iOS aplikacja może prosić o uprawnienie do wysyłania
@@ -1139,8 +1123,12 @@
               Dane zdrowotne i szczególnej kategorii — nastrój, objawy,
               parametry ciała — są przetwarzane wyłącznie na podstawie Twojej
               swobodnie wyrażonej, wyraźnej zgody. Możesz wycofać zgodę w
-              dowolnym momencie, usuwając dane za pomocą Ustawienia →
-              Zaawansowane → Wyczyść wszystkie dane.
+              dowolnym momencie za pomocą Ustawienia → Zaawansowane → Wyczyść
+              wszystkie dane — funkcja ta usuwa każdy wpis na tym urządzeniu, a
+              jeśli synchronizacja z chmurą jest włączona, usuwa również
+              zsynchronizowaną kopię przy następnej synchronizacji. Aby usunąć
+              samo konto, zobacz nasze
+              <a href="delete-account.html">instrukcje usuwania konta</a>.
             </li>
             <li>
               <strong>Umowa (Art. 6 ust. 1 lit. b):</strong> Dane konta i dane
@@ -1223,12 +1211,6 @@
                 interfejsów API Google jest zgodne z Google API Services User
                 Data Policy, w tym z wymaganiami Limited Use.
               </li>
-              <li>
-                <strong>Google AdMob / AdSense:</strong> Reklamy dla
-                użytkowników bez subskrypcji premium. Google może zbierać
-                identyfikatory urządzeń, adresy IP i dane dotyczące interakcji z
-                reklamami.
-              </li>
             </ul>
             <span class="provider-policy"
               >Polityka prywatności:
@@ -1241,22 +1223,24 @@
             >
           </div>
           <div class="provider">
-            <span class="provider-name"
-              >Meta Platforms Inc. (Stany Zjednoczone)</span
-            >
+            <span class="provider-name">Sentry (Stany Zjednoczone)</span>
             <p>
-              Logowanie przez Facebook (OAuth): Jeśli logujesz się przez
-              Facebook, otrzymujemy Twój adres e-mail i identyfikator
-              użytkownika Facebook. Żadne dane zdrowotne ani żywieniowe nie są
-              udostępniane Meta.
+              Diagnostyka błędów i awarii, zarówno dla samej aplikacji, jak i
+              naszych funkcji serwerowych (edge functions). Gdy aplikacja lub
+              funkcja serwerowa napotka błąd, Sentry otrzymuje informacje
+              techniczne, takie jak ślad stosu (stack trace), komunikat błędu
+              oraz typ urządzenia lub przeglądarki. Żadne dane zdrowotne nie są
+              zawarte w raportach błędów. Nagrywanie sesji w przeglądarce
+              (session replay) oraz przechwytywanie logów konsoli (console
+              breadcrumbs) są wyłączone.
             </p>
             <span class="provider-policy"
               >Polityka prywatności:
               <a
-                href="https://www.facebook.com/privacy/policy"
+                href="https://sentry.io/privacy/"
                 target="_blank"
                 rel="noopener"
-                >facebook.com/privacy/policy</a
+                >sentry.io/privacy</a
               ></span
             >
           </div>
@@ -1266,11 +1250,16 @@
               Główny dostawca AI do wyszukiwania wartości odżywczych,
               normalizacji nazw składników, szacowania porcji, narracyjnych
               podsumowań dietetycznych i podsumowań werdyktów diety
-              eliminacyjnej. Przesyłane są tylko minimalne niezbędne dane: nazwy
-              żywności lub tekst zapytania dla funkcji żywieniowych; wstępnie
-              przetworzone podsumowania wzorców (nie surowe dane zdrowotne) dla
-              narracji; i zagregowane wyniki objawów dla werdyktów eliminacji.
-              Żadne dane osobowe ani informacje o koncie nie są przesyłane.
+              eliminacyjnej. Żadne identyfikatory konta, adres e-mail ani imię
+              nie są nigdy przesyłane. Dla wyszukiwania wartości odżywczych i
+              normalizacji przesyłane są wyłącznie nazwy żywności lub tekst
+              zapytania. Dla narracji przesyłany jest krótki, wyprowadzony ciąg
+              wzorca — na przykład „cebula → wzdęcia" — podsumowujący
+              korelację żywność–objaw wykrytą w Twoim dzienniku; nie jest to
+              surowe dane zdrowotne, ale jako wzorzec żywność–objaw dotyczący
+              jednej osoby stanowi sam w sobie wnioskowanie szczególnej
+              kategorii. Dla werdyktów eliminacji przesyłane są zagregowane
+              wyniki objawów.
             </p>
             <span class="provider-policy"
               >Polityka prywatności:
@@ -1288,10 +1277,11 @@
             >
             <p>
               Zapasowy dostawca AI. Wywoływany po stronie serwera tylko wtedy,
-              gdy Cerebras AI nie może zrealizować żądania. Obowiązuje ta sama
-              minimalizacja danych — przesyłane są tylko minimalne dane wymagane
-              dla każdej funkcji. Żadne dane osobowe ani zdrowotne nie są
-              przesyłane.
+              gdy Cerebras AI nie może zrealizować żądania. Przesyłane są te
+              same dane i obowiązuje ta sama minimalizacja — żadne
+              identyfikatory konta, adres e-mail ani imię — ale te same
+              wyprowadzone ciągi wzorców i zagregowane wyniki objawów opisane
+              powyżej są przesyłane dla funkcji narracji i eliminacji.
             </p>
             <span class="provider-policy"
               >Polityka prywatności:
@@ -1306,14 +1296,20 @@
           <div class="provider">
             <span class="provider-name">OpenAI (Stany Zjednoczone)</span>
             <p>
-              Rejestrowanie posiłków ze zdjęć (funkcja premium): gdy używasz
-              aparatu do identyfikacji posiłku, zdjęcie jest wysyłane do modelu
-              wizyjnego GPT-4o-mini firmy OpenAI w celu rozpoznania produktów
-              spożywczych. Obrazy są przetwarzane po stronie serwera i nie są
-              przechowywane po zakończeniu jednego żądania. Tylko użytkownicy
-              premium aktywnie korzystający z tej funkcji mają przesyłane obrazy
-              do OpenAI. Żadne dane konta ani dane zdrowotne nie są przekazywane
-              wraz ze zdjęciami.
+              Wykorzystywany na dwa sposoby. Po pierwsze, jako ostateczny
+              zapasowy dostawca dla każdej funkcji AI — wyszukiwania wartości
+              odżywczych, normalizacji składników, szacowania porcji, narracji
+              i werdyktów eliminacji — gdy zarówno Cerebras AI, jak i Mistral AI
+              nie mogą zrealizować żądania; obowiązuje ta sama minimalizacja
+              danych opisana powyżej. Po drugie, dla funkcji premium
+              rejestrowania posiłków ze zdjęć: gdy używasz aparatu do
+              identyfikacji posiłku, zdjęcie jest wysyłane do modelu wizyjnego
+              GPT-4o-mini firmy OpenAI w celu rozpoznania produktów spożywczych.
+              Obrazy są przetwarzane po stronie serwera i nie są przechowywane
+              po zakończeniu jednego żądania. Tylko użytkownicy premium
+              aktywnie korzystający z rejestrowania posiłków ze zdjęć mają
+              przesyłane obrazy do OpenAI. Żadne dane konta ani dane zdrowotne
+              nie są przekazywane wraz ze zdjęciami.
             </p>
             <span class="provider-policy"
               >Polityka prywatności:
@@ -1373,28 +1369,29 @@
               <strong>Cerebras AI (główny, Stany Zjednoczone):</strong> Używany
               do wyszukiwania wartości odżywczych, normalizacji nazw składników,
               szacowania porcji, narracyjnych podsumowań dietetycznych i
-              podsumowań werdyktów diety eliminacyjnej. Przesyłane są tylko
-              minimalne niezbędne dane: nazwy żywności lub tekst zapytania dla
-              funkcji żywieniowych; wstępnie przetworzone podsumowania wzorców
-              (nie surowe dane zdrowotne) dla narracji; i zagregowane wyniki
-              objawów dla werdyktów eliminacji. Żadne dane osobowe ani
-              informacje o koncie nie są przesyłane.
+              podsumowań werdyktów diety eliminacyjnej. Żadne identyfikatory
+              konta, adres e-mail ani imię nie są nigdy przesyłane. Dla funkcji
+              żywieniowych przesyłane są nazwy żywności lub tekst zapytania; dla
+              narracji przesyłany jest krótki wyprowadzony ciąg wzorca (np.
+              „cebula → wzdęcia"); dla werdyktów eliminacji przesyłane są
+              zagregowane wyniki objawów.
             </li>
             <li>
               <strong>Mistral AI (zapasowy, z siedzibą w UE):</strong> Używany
-              tylko gdy Cerebras AI nie może obsłużyć żądania. Obowiązuje ta
-              sama minimalizacja danych.
+              tylko gdy Cerebras AI nie może obsłużyć żądania. Przesyłane są te
+              same dane i obowiązuje ta sama minimalizacja.
             </li>
             <li>
-              <strong
-                >OpenAI (rejestrowanie posiłków ze zdjęć, Stany
-                Zjednoczone):</strong
-              >
-              Używany wyłącznie do funkcji premium rejestrowania posiłków ze
-              zdjęć. Zdjęcie posiłku jest wysyłane do GPT-4o-mini w celu
+              <strong>OpenAI (Stany Zjednoczone):</strong> Wykorzystywany na
+              dwa sposoby. Jako ostateczny zapasowy dostawca dla wszystkich
+              powyższych funkcji AI, gdy zarówno Cerebras AI, jak i Mistral AI
+              nie mogą zrealizować żądania — obowiązuje ta sama minimalizacja
+              danych. Oraz wyłącznie do funkcji premium rejestrowania posiłków
+              ze zdjęć: zdjęcie posiłku jest wysyłane do GPT-4o-mini w celu
               identyfikacji składników spożywczych. Żadne dane konta ani
-              historia zdrowotna nie są przesyłane. Obrazy są przetwarzane w
-              jednym wywołaniu po stronie serwera i nie są przechowywane.
+              historia zdrowotna nie są przesyłane wraz ze zdjęciami. Obrazy są
+              przetwarzane w jednym wywołaniu po stronie serwera i nie są
+              przechowywane.
             </li>
           </ul>
           <p>
@@ -1408,8 +1405,8 @@
         <section>
           <h2>7. Międzynarodowe Przekazywanie Danych</h2>
           <p>
-            Niektórzy usługodawcy (Supabase, RevenueCat, Google, Meta, Cerebras,
-            OpenAI) mają siedzibę w Stanach Zjednoczonych. Przy przekazywaniu
+            Niektórzy usługodawcy (Supabase, RevenueCat, Google, Sentry,
+            Cerebras, OpenAI) mają siedzibę w Stanach Zjednoczonych. Przy przekazywaniu
             danych osobowych poza EOG opieramy się na:
           </p>
           <ul>
@@ -1441,10 +1438,6 @@
               Przechowywane przez czas aktywności konta. Możesz w każdej chwili
               zażądać usunięcia danych, wysyłając e-mail na adres
               <a href="mailto:contact@jadedtinker.com">contact@jadedtinker.com</a>.
-            </li>
-            <li>
-              <strong>Dane reklamowe:</strong> Zarządzane przez Google zgodnie z
-              ich własną polityką przechowywania.
             </li>
             <li>
               <strong>Zapisy zakupów:</strong> Przechowywane przez RevenueCat
@@ -1489,8 +1482,11 @@
             <li>
               <strong>Wycofanie zgody (Art. 7 ust. 3):</strong> Wycofanie zgody
               w dowolnym momencie bez wpływu na zgodność z prawem wcześniejszego
-              przetwarzania. Usuń wszystkie dane zdrowotne lokalnie za pomocą
-              Ustawienia → Zaawansowane → Wyczyść wszystkie dane.
+              przetwarzania. Ustawienia → Zaawansowane → Wyczyść wszystkie dane
+              usuwa każdy wpis na tym urządzeniu, a jeśli synchronizacja z
+              chmurą jest włączona, usuwa również zsynchronizowaną kopię przy
+              następnej synchronizacji. Nie usuwa to Twojego konta — zobacz
+              <a href="delete-account.html">Usuń konto</a>.
             </li>
             <li>
               <strong>Złożenie skargi:</strong> Złożenie skargi do lokalnego
@@ -1515,8 +1511,7 @@
           <span class="sub-heading">Kategorie zbieranych danych osobowych</span>
           <ul>
             <li>
-              <strong>Identyfikatory:</strong> Adres e-mail, identyfikatory
-              urządzeń (przez SDK reklamowe dla użytkowników bez premium)
+              <strong>Identyfikatory:</strong> Adres e-mail
             </li>
             <li>
               <strong>Dane zdrowotne i medyczne (wrażliwe):</strong> Parametry
@@ -1525,7 +1520,7 @@
             </li>
             <li>
               <strong>Aktywność w internecie / elektroniczna:</strong> Wzorce
-              użytkowania aplikacji, interakcje z reklamami
+              użytkowania aplikacji
             </li>
             <li>
               <strong>Informacje handlowe:</strong> Zapisy zakupów subskrypcji
@@ -1543,9 +1538,7 @@
             Nie sprzedajemy danych osobowych podmiotom trzecim w rozumieniu CCPA
             (Cal. Civ. Code § 1798.100 et seq.) ani podobnych przepisów
             stanowych. Nie udostępniamy danych osobowych do celów reklamy
-            behawioralnej z wyjątkiem Google AdMob/AdSense dla użytkowników bez
-            subskrypcji premium, z czego możesz zrezygnować, wykupując
-            subskrypcję premium.
+            behawioralnej. FoodTrace nie wyświetla żadnych reklam.
           </p>
           <span class="sub-heading"
             >Wrażliwe dane osobowe (CCPA § 1798.121)</span
@@ -1573,9 +1566,8 @@
             </li>
             <li>
               <strong>Prawo do rezygnacji ze sprzedaży/udostępniania:</strong>
-              Nie sprzedajemy danych. Aby zrezygnować z reklam ukierunkowanych,
-              wykup subskrypcję premium lub użyj ustawień reklamowych
-              urządzenia.
+              Nie sprzedajemy ani nie udostępniamy danych, a FoodTrace nie
+              wyświetla reklam, więc nie ma z czego rezygnować.
             </li>
             <li>
               <strong
@@ -1583,7 +1575,10 @@
                 osobowych:</strong
               >
               Usuń wszystkie wrażliwe dane w dowolnym momencie za pomocą
-              Ustawienia → Zaawansowane → Wyczyść wszystkie dane.
+              Ustawienia → Zaawansowane → Wyczyść wszystkie dane — funkcja ta
+              usuwa każdy wpis na tym urządzeniu, a jeśli synchronizacja z
+              chmurą jest włączona, usuwa również zsynchronizowaną kopię przy
+              następnej synchronizacji.
             </li>
             <li>
               <strong>Zakaz dyskryminacji:</strong> Nie będziemy dyskryminować
@@ -1626,10 +1621,7 @@
             Kalifornii do wnioskowania o informacje dotyczące danych osobowych
             ujawnionych stronom trzecim w celach bezpośredniego marketingu. Nie
             ujawniamy danych osobowych stronom trzecim w ich własnych celach
-            marketingu bezpośredniego. Reklamy za pośrednictwem Google
-            AdMob/AdSense są wyświetlane bezpośrednio Tobie i nie stanowią
-            udostępniania Twoich danych stronom trzecim na ich własne potrzeby
-            marketingowe.
+            marketingu bezpośredniego. FoodTrace nie wyświetla żadnych reklam.
           </p>
         </section>
         <section>
@@ -1646,17 +1638,10 @@
         <section>
           <h2>12. Reklamy</h2>
           <p>
-            Dla użytkowników, którzy nie wykupili subskrypcji premium,
-            wyświetlamy reklamy podmiotów trzecich za pośrednictwem Google AdMob
-            (iOS/Android) i Google AdSense (przeglądarka). Usługi te mogą używać
-            plików cookie, identyfikatorów urządzeń i podobnych technologii do
-            wyświetlania spersonalizowanych reklam.
-          </p>
-          <p>
-            Możesz zrezygnować z reklam spersonalizowanych w ustawieniach
-            urządzenia (iOS: Ustawienia → Prywatność → Śledzenie; Android:
-            Ustawienia → Google → Reklamy) lub wykupując subskrypcję FoodTrace
-            Premium.
+            FoodTrace nie wyświetla reklam podmiotów trzecich. Aplikacja nie
+            zawiera żadnego SDK reklamowego, zarówno dla użytkowników premium,
+            jak i bez subskrypcji premium, i nie gromadzi żadnych danych
+            reklamowych ani danych o interakcjach z reklamami.
           </p>
         </section>
         <section>
@@ -1879,17 +1864,7 @@
             <li>Sprachpräferenz und Theme (hell/dunkel)</li>
           </ul>
           <span class="sub-heading"
-            >e) Werbedaten (nur Nutzer ohne Premium-Abonnement)</span
-          >
-          <p>
-            Wenn Sie kein Premium-Abonnement erworben haben, schalten wir
-            Werbung von Drittanbietern über Google AdMob (native App) und Google
-            AdSense (Web). Diese Dienste können Gerätekennungen und
-            Interaktionsdaten gemäß ihren eigenen Datenschutzrichtlinien
-            erheben. Siehe Abschnitt 12 für Details.
-          </p>
-          <span class="sub-heading"
-            >f) Lokale Benachrichtigungsberechtigung</span
+            >e) Lokale Benachrichtigungsberechtigung</span
           >
           <p>
             Auf Android und iOS kann die App um die Berechtigung bitten, lokale
@@ -2006,9 +1981,13 @@
               Gesundheits- und besondere Kategorien von Daten — Stimmung,
               Symptome, Körperwerte — werden ausschließlich auf Grundlage Ihrer
               frei gegebenen, ausdrücklichen Einwilligung verarbeitet. Sie
-              können Ihre Einwilligung jederzeit widerrufen, indem Sie Ihre
-              Daten über Einstellungen → Erweitert → Alle Daten löschen
-              entfernen.
+              können Ihre Einwilligung jederzeit widerrufen über Einstellungen
+              → Erweitert → Alle Daten löschen — dies löscht jeden Eintrag auf
+              diesem Gerät und entfernt, falls die Cloud-Synchronisierung
+              aktiviert ist, bei der nächsten Synchronisierung auch die
+              synchronisierte Kopie. Um Ihr Konto selbst zu löschen, siehe
+              unsere
+              <a href="delete-account.html">Anleitung zum Löschen des Kontos</a>.
             </li>
             <li>
               <strong>Vertrag (Art. 6 Abs. 1 lit. b):</strong> Kontodaten und
@@ -2092,11 +2071,6 @@
                 Google APIs erhält, entspricht der Google API Services User Data
                 Policy, einschließlich der Limited Use-Anforderungen.
               </li>
-              <li>
-                <strong>Google AdMob / AdSense:</strong> Werbung für Nutzer ohne
-                Premium-Abonnement. Google kann Gerätekennungen, IP-Adressen und
-                Interaktionsdaten erheben.
-              </li>
             </ul>
             <span class="provider-policy"
               >Datenschutzrichtlinie:
@@ -2109,21 +2083,23 @@
             >
           </div>
           <div class="provider">
-            <span class="provider-name"
-              >Meta Platforms Inc. (Vereinigte Staaten)</span
-            >
+            <span class="provider-name">Sentry (Vereinigte Staaten)</span>
             <p>
-              Facebook Sign-In (OAuth): Wenn Sie sich mit Facebook anmelden,
-              erhalten wir Ihre E-Mail-Adresse und Facebook-Benutzer-ID. Keine
-              Gesundheits- oder Ernährungsdaten werden an Meta weitergegeben.
+              Fehler- und Absturzdiagnose, sowohl für die App selbst als auch
+              für unsere serverseitigen Edge-Funktionen. Wenn die App oder eine
+              Edge-Funktion auf einen Fehler stößt, erhält Sentry technische
+              Informationen wie Stack-Traces, Fehlermeldungen und den Geräte-
+              oder Browsertyp. Keine Gesundheitsdaten sind in Fehlerberichten
+              enthalten. Web-Session-Replay und die Erfassung von
+              Konsolen-Breadcrumbs sind beide deaktiviert.
             </p>
             <span class="provider-policy"
               >Datenschutzrichtlinie:
               <a
-                href="https://www.facebook.com/privacy/policy"
+                href="https://sentry.io/privacy/"
                 target="_blank"
                 rel="noopener"
-                >facebook.com/privacy/policy</a
+                >sentry.io/privacy</a
               ></span
             >
           </div>
@@ -2134,13 +2110,18 @@
             <p>
               Primärer KI-Anbieter für Nährwertsuche, Zutatennormalisierung,
               Portionsschätzung, Ernährungserkenntnisse und
-              Beurteilungszusammenfassungen der Eliminationsdiät. Es werden nur
-              die minimal erforderlichen Daten gesendet: Lebensmittelnamen oder
-              Anfragetext für Ernährungsfunktionen; vorberechnete
-              Musterzusammenfassungen (keine rohen Gesundheitsdaten) für
-              Erkenntnisnarrative; und aggregierte Symptomwerte für
-              Eliminationsbeurteilungen. Keine personenbezogenen Daten oder
-              Kontoinformationen werden übermittelt.
+              Beurteilungszusammenfassungen der Eliminationsdiät. Es werden
+              niemals Kontokennungen, E-Mail-Adresse oder Name gesendet. Für
+              Nährwertsuche und Normalisierung werden nur Lebensmittelnamen
+              oder Anfragetext gesendet. Für Erkenntnisnarrative wird ein
+              kurzer, abgeleiteter Musterstring gesendet — zum Beispiel
+              „Zwiebel → Blähungen" —, der eine in Ihrem Tagebuch erkannte
+              Korrelation zwischen Lebensmittel und Symptom zusammenfasst; dies
+              sind keine rohen Gesundheitsdaten, aber als
+              Lebensmittel-Symptom-Muster einer einzelnen Person handelt es
+              sich selbst um einen Rückschluss besonderer Kategorie. Für
+              Eliminationsbeurteilungen werden aggregierte Symptomwerte
+              gesendet.
             </p>
             <span class="provider-policy"
               >Datenschutzrichtlinie:
@@ -2158,10 +2139,12 @@
             >
             <p>
               Ersatz-KI-Anbieter. Wird serverseitig nur aufgerufen, wenn
-              Cerebras AI eine Anfrage nicht erfüllen kann. Dieselbe
-              Datenminimierung gilt — es werden nur die minimal erforderlichen
-              Daten für jede Funktion gesendet. Keine personenbezogenen oder
-              gesundheitsbezogenen Daten werden übermittelt.
+              Cerebras AI eine Anfrage nicht erfüllen kann. Es werden dieselben
+              Daten gesendet, und dieselbe Minimierung gilt — keine
+              Kontokennungen, E-Mail-Adresse oder Name — aber dieselben oben
+              beschriebenen abgeleiteten Musterstrings und aggregierten
+              Symptomwerte werden für Erkenntnis- und Eliminationsfunktionen
+              übermittelt.
             </p>
             <span class="provider-policy"
               >Datenschutzrichtlinie:
@@ -2176,14 +2159,21 @@
           <div class="provider">
             <span class="provider-name">OpenAI (Vereinigte Staaten)</span>
             <p>
-              Foto-Mahlzeitenprotokollierung (Premium-Funktion): Wenn Sie die
+              Wird auf zwei Arten verwendet. Erstens als letzter Ausweg
+              (Fallback) für jede KI-Funktion — Nährwertsuche,
+              Zutatennormalisierung, Portionsschätzung, Erkenntnisnarrative und
+              Beurteilungszusammenfassungen der Eliminationsdiät —, wenn weder
+              Cerebras AI noch Mistral AI eine Anfrage erfüllen können; dieselbe
+              oben beschriebene Datenminimierung gilt. Zweitens für die
+              Premium-Funktion Foto-Mahlzeitenprotokollierung: Wenn Sie die
               Kamera zur Identifizierung einer Mahlzeit verwenden, wird ein Foto
               an das GPT-4o-mini-Bilderkennungsmodell von OpenAI gesendet, um
               Lebensmittel zu identifizieren. Bilder werden serverseitig
               verarbeitet und nicht über die einzelne Anfrage hinaus
-              gespeichert. Nur Premium-Nutzer, die diese Funktion aktiv nutzen,
-              haben Bilder, die an OpenAI übertragen werden. Es werden keine
-              Konto- oder Gesundheitsdaten zusammen mit Bildern übermittelt.
+              gespeichert. Nur Premium-Nutzer, die die
+              Foto-Mahlzeitenprotokollierung aktiv nutzen, haben Bilder, die an
+              OpenAI übertragen werden. Es werden keine Konto- oder
+              Gesundheitsdaten zusammen mit Bildern übermittelt.
             </p>
             <span class="provider-policy"
               >Datenschutzrichtlinie:
@@ -2247,30 +2237,29 @@
               <strong>Cerebras AI (primär, Vereinigte Staaten):</strong> Wird
               für Nährwertsuche, Zutatennormalisierung, Portionsschätzung,
               Ernährungserkenntnisse und Beurteilungszusammenfassungen der
-              Eliminationsdiät verwendet. Es werden nur die minimal
-              erforderlichen Daten gesendet: Lebensmittelnamen oder Anfragetext
-              für Ernährungsfunktionen; vorberechnete Musterzusammenfassungen
-              (keine rohen Gesundheitsdaten) für Erkenntnisnarrative; und
-              aggregierte Symptomwerte für Eliminationsbeurteilungen. Keine
-              personenbezogenen Daten oder Kontoinformationen werden
-              übermittelt.
+              Eliminationsdiät verwendet. Es werden niemals Kontokennungen,
+              E-Mail-Adresse oder Name gesendet. Für Ernährungsfunktionen werden
+              Lebensmittelnamen oder Anfragetext gesendet; für
+              Erkenntnisnarrative ein kurzer abgeleiteter Musterstring (z. B.
+              „Zwiebel → Blähungen"); für Eliminationsbeurteilungen aggregierte
+              Symptomwerte.
             </li>
             <li>
               <strong>Mistral AI (Fallback, EU-basiert):</strong> Wird nur
-              verwendet, wenn Cerebras AI eine Anfrage nicht erfüllen kann.
-              Dieselbe Datenminimierung gilt.
+              verwendet, wenn Cerebras AI eine Anfrage nicht erfüllen kann. Es
+              werden dieselben Daten gesendet, und dieselbe Minimierung gilt.
             </li>
             <li>
-              <strong
-                >OpenAI (Foto-Mahlzeitenprotokollierung, Vereinigte
-                Staaten):</strong
-              >
-              Wird ausschließlich für die Premium-Funktion
-              Foto-Mahlzeitenprotokollierung verwendet. Ein Mahlzeitenfoto wird
-              zur Identifizierung von Lebensmittelzutaten an GPT-4o-mini-Vision
+              <strong>OpenAI (Vereinigte Staaten):</strong> Wird auf zwei Arten
+              verwendet. Als letzter Ausweg (Fallback) für alle oben genannten
+              KI-Funktionen, wenn weder Cerebras AI noch Mistral AI eine
+              Anfrage erfüllen können — dieselbe Datenminimierung gilt. Und
+              ausschließlich für die Premium-Funktion
+              Foto-Mahlzeitenprotokollierung: Ein Mahlzeitenfoto wird zur
+              Identifizierung von Lebensmittelzutaten an GPT-4o-mini-Vision
               gesendet. Es werden keine Kontodaten oder Gesundheitsgeschichte
-              übermittelt. Bilder werden in einem einzigen serverseitigen Aufruf
-              verarbeitet und nicht gespeichert.
+              zusammen mit Bildern übermittelt. Bilder werden in einem
+              einzigen serverseitigen Aufruf verarbeitet und nicht gespeichert.
             </li>
           </ul>
           <p>
@@ -2285,8 +2274,8 @@
         <section>
           <h2>7. Internationale Datenübermittlungen</h2>
           <p>
-            Einige Dienstanbieter (Supabase, RevenueCat, Google, Meta, Cerebras,
-            OpenAI) haben ihren Sitz in den Vereinigten Staaten. Bei der
+            Einige Dienstanbieter (Supabase, RevenueCat, Google, Sentry,
+            Cerebras, OpenAI) haben ihren Sitz in den Vereinigten Staaten. Bei der
             Übermittlung personenbezogener Daten außerhalb des EWR stützen wir
             uns auf:
           </p>
@@ -2320,10 +2309,6 @@
               Löschung beantragen, indem Sie eine E-Mail an
               <a href="mailto:contact@jadedtinker.com">contact@jadedtinker.com</a>
               senden.
-            </li>
-            <li>
-              <strong>Werbedaten:</strong> Werden von Google gemäß deren eigenen
-              Aufbewahrungsrichtlinien verwaltet.
             </li>
             <li>
               <strong>Kaufaufzeichnungen:</strong> Werden von RevenueCat wie für
@@ -2364,8 +2349,12 @@
             <li>
               <strong>Widerruf der Einwilligung (Art. 7 Abs. 3):</strong>
               Einwilligung jederzeit widerrufen, ohne die Rechtmäßigkeit der
-              vorherigen Verarbeitung zu beeinträchtigen. Alle Gesundheitsdaten
-              lokal löschen über Einstellungen → Erweitert → Alle Daten löschen.
+              vorherigen Verarbeitung zu beeinträchtigen. Einstellungen →
+              Erweitert → Alle Daten löschen löscht jeden Eintrag auf diesem
+              Gerät und entfernt, falls die Cloud-Synchronisierung aktiviert
+              ist, bei der nächsten Synchronisierung auch die synchronisierte
+              Kopie. Dies löscht nicht Ihr Konto — siehe
+              <a href="delete-account.html">Konto löschen</a>.
             </li>
             <li>
               <strong>Beschwerde einreichen:</strong> Beschwerde bei Ihrer
@@ -2390,8 +2379,7 @@
           >
           <ul>
             <li>
-              <strong>Identifikatoren:</strong> E-Mail-Adresse, Gerätekennungen
-              (über Werbe-SDKs für Nicht-Premium-Nutzer)
+              <strong>Identifikatoren:</strong> E-Mail-Adresse
             </li>
             <li>
               <strong>Gesundheits- und medizinische Daten (sensibel):</strong>
@@ -2400,7 +2388,7 @@
             </li>
             <li>
               <strong>Internet-/elektronische Aktivität:</strong>
-              App-Nutzungsmuster, Werbeinteraktionen
+              App-Nutzungsmuster
             </li>
             <li>
               <strong>Kaufdaten:</strong> Abonnementkaufaufzeichnungen (über
@@ -2418,9 +2406,8 @@
             Wir verkaufen keine personenbezogenen Daten an Dritte im Sinne des
             CCPA (Cal. Civ. Code § 1798.100 et seq.) oder ähnlicher staatlicher
             Gesetze. Wir teilen keine personenbezogenen Daten für
-            kontextübergreifende Verhaltenswerbung, außer über Google
-            AdMob/AdSense für Nicht-Premium-Nutzer, was Sie durch den Kauf eines
-            Premium-Abonnements ablehnen können.
+            kontextübergreifende Verhaltenswerbung. FoodTrace zeigt keinerlei
+            Werbung an.
           </p>
           <span class="sub-heading"
             >Sensible personenbezogene Daten (CCPA § 1798.121)</span
@@ -2449,16 +2436,18 @@
             </li>
             <li>
               <strong>Widerspruchsrecht gegen Verkauf/Weitergabe:</strong> Wir
-              verkaufen keine Daten. Um gezielte Werbung abzulehnen, erwerben
-              Sie ein Premium-Abonnement oder nutzen Sie die Werbeeinstellungen
-              Ihres Geräts.
+              verkaufen oder teilen keine Daten, und FoodTrace zeigt keine
+              Werbung an, sodass es nichts abzulehnen gibt.
             </li>
             <li>
               <strong
                 >Recht auf Einschränkung der Nutzung sensibler Daten:</strong
               >
               Alle sensiblen Daten jederzeit löschen über Einstellungen →
-              Erweitert → Alle Daten löschen.
+              Erweitert → Alle Daten löschen — dies löscht jeden Eintrag auf
+              diesem Gerät und entfernt, falls die Cloud-Synchronisierung
+              aktiviert ist, bei der nächsten Synchronisierung auch die
+              synchronisierte Kopie.
             </li>
             <li>
               <strong>Nichtdiskriminierung:</strong> Wir werden Sie für die
@@ -2504,9 +2493,7 @@
             Kaliforniens, Informationen über persönliche Daten anzufordern, die
             zu Direktmarketingzwecken an Dritte weitergegeben wurden. Wir geben
             keine persönlichen Daten für das eigene Direktmarketing Dritter
-            weiter. Werbung über Google AdMob/AdSense wird Ihnen direkt
-            angezeigt und stellt keine Weitergabe Ihrer Daten für das
-            unabhängige Marketing Dritter dar.
+            weiter. FoodTrace zeigt keinerlei Werbung an.
           </p>
         </section>
         <section>
@@ -2523,17 +2510,10 @@
         <section>
           <h2>12. Werbung</h2>
           <p>
-            Für Nutzer, die kein Premium-Abonnement erworben haben, zeigen wir
-            Werbung von Drittanbietern über Google AdMob (iOS/Android) und
-            Google AdSense (Web). Diese Dienste können Cookies, Gerätekennungen
-            und ähnliche Technologien zur Schaltung personalisierter Werbung
-            nutzen.
-          </p>
-          <p>
-            Sie können personalisierte Werbung über Ihre Geräteeinstellungen
-            ablehnen (iOS: Einstellungen → Datenschutz → Tracking; Android:
-            Einstellungen → Google → Anzeigen) oder durch den Erwerb von
-            FoodTrace Premium.
+            FoodTrace zeigt keine Werbung von Drittanbietern an. Die App
+            enthält kein Werbe-SDK, weder für Premium- noch für
+            Nicht-Premium-Nutzer, und es werden keine Werbe- oder
+            Interaktionsdaten erhoben.
           </p>
         </section>
         <section>
@@ -2771,19 +2751,7 @@
             <li>Préférence de langue et thème (clair/sombre)</li>
           </ul>
           <span class="sub-heading"
-            >e) Données publicitaires (utilisateurs sans abonnement premium
-            uniquement)</span
-          >
-          <p>
-            Si vous n'avez pas souscrit d'abonnement premium, nous diffusons des
-            publicités de tiers via Google AdMob (application native) et Google
-            AdSense (web). Ces services peuvent collecter des identifiants
-            d'appareils et des données d'interaction publicitaire conformément à
-            leurs propres politiques de confidentialité. Voir la section 12 pour
-            les détails.
-          </p>
-          <span class="sub-heading"
-            >f) Autorisation de notifications locales</span
+            >e) Autorisation de notifications locales</span
           >
           <p>
             Sur Android et iOS, l'application peut demander la permission
@@ -2904,8 +2872,15 @@
               Les données de santé et catégories particulières — humeur,
               symptômes, métriques corporelles — ne sont traitées qu'avec votre
               consentement libre et explicite. Vous pouvez retirer votre
-              consentement à tout moment en supprimant vos données via
-              Paramètres → Avancé → Effacer toutes les données.
+              consentement à tout moment via Paramètres → Avancé → Effacer
+              toutes les données — cette action efface chaque entrée sur cet
+              appareil et, si la synchronisation cloud est activée, supprime
+              également la copie synchronisée lors de la prochaine
+              synchronisation. Pour supprimer votre compte lui-même, consultez
+              nos
+              <a href="delete-account.html"
+                >instructions de suppression de compte</a
+              >.
             </li>
             <li>
               <strong>Contrat (Art. 6(1)(b)) :</strong> Les données de compte et
@@ -2986,12 +2961,6 @@
                 reçues des API Google respectent la Google API Services User
                 Data Policy, y compris les exigences Limited Use.
               </li>
-              <li>
-                <strong>Google AdMob / AdSense :</strong> Publicité pour les
-                utilisateurs sans abonnement premium. Google peut collecter des
-                identifiants d'appareils, des adresses IP et des données
-                d'interaction publicitaire.
-              </li>
             </ul>
             <span class="provider-policy"
               >Politique de confidentialité :
@@ -3004,20 +2973,25 @@
             >
           </div>
           <div class="provider">
-            <span class="provider-name">Meta Platforms Inc. (États-Unis)</span>
+            <span class="provider-name">Sentry (États-Unis)</span>
             <p>
-              Connexion Facebook (OAuth) : Si vous vous connectez avec Facebook,
-              nous recevons votre adresse e-mail et votre identifiant
-              utilisateur Facebook. Aucune donnée de santé ou nutritionnelle
-              n'est partagée avec Meta.
+              Diagnostic des erreurs et des plantages, à la fois pour
+              l'application elle-même et pour nos fonctions serveur (edge
+              functions). Lorsque l'application ou une fonction serveur
+              rencontre une erreur, Sentry reçoit des informations techniques
+              telles que la pile d'appels (stack trace), le message d'erreur et
+              le type d'appareil ou de navigateur. Aucune donnée de santé n'est
+              incluse dans les rapports d'erreur. La relecture de session web
+              (session replay) et la capture des traces de console (console
+              breadcrumbs) sont toutes deux désactivées.
             </p>
             <span class="provider-policy"
               >Politique de confidentialité :
               <a
-                href="https://www.facebook.com/privacy/policy"
+                href="https://sentry.io/privacy/"
                 target="_blank"
                 rel="noopener"
-                >facebook.com/privacy/policy</a
+                >sentry.io/privacy</a
               ></span
             >
           </div>
@@ -3027,12 +3001,17 @@
               Fournisseur d'IA principal pour la recherche nutritionnelle, la
               normalisation des noms d'ingrédients, l'estimation des portions,
               les récits d'aperçus diététiques et les résumés de verdict de
-              régime d'élimination. Seules les données minimales nécessaires
-              sont envoyées : noms d'aliments ou texte de requête pour les
-              fonctions nutritionnelles ; résumés de tendances pré-calculés (pas
-              de données de santé brutes) pour les récits ; et scores de
-              symptômes agrégés pour les verdicts d'élimination. Aucune donnée
-              personnelle ni information de compte n'est transmise.
+              régime d'élimination. Aucun identifiant de compte, adresse e-mail
+              ou nom n'est jamais envoyé. Pour la recherche nutritionnelle et la
+              normalisation, seuls les noms d'aliments ou le texte de requête
+              sont envoyés. Pour les récits, une courte chaîne de motif dérivée
+              est envoyée — par exemple « oignon → ballonnements » — résumant
+              une corrélation aliment-symptôme détectée dans votre journal ; il
+              ne s'agit pas de données de santé brutes, mais en tant que motif
+              aliment-symptôme concernant une seule personne, il constitue en
+              lui-même une inférence de catégorie particulière. Pour les
+              verdicts d'élimination, des scores de symptômes agrégés sont
+              envoyés.
             </p>
             <span class="provider-policy"
               >Politique de confidentialité :
@@ -3050,10 +3029,12 @@
             >
             <p>
               Fournisseur d'IA de secours. Appelé côté serveur uniquement
-              lorsque Cerebras AI ne peut pas satisfaire une requête. La même
-              minimisation des données s'applique — seules les données minimales
-              nécessaires pour chaque fonctionnalité sont envoyées. Aucune
-              donnée personnelle ou de santé n'est transmise.
+              lorsque Cerebras AI ne peut pas satisfaire une requête. Les mêmes
+              données sont envoyées, et la même minimisation s'applique —
+              aucun identifiant de compte, adresse e-mail ou nom — mais les
+              mêmes chaînes de motif dérivées et scores de symptômes agrégés
+              décrits ci-dessus sont transmis pour les fonctions de récit et
+              d'élimination.
             </p>
             <span class="provider-policy"
               >Politique de confidentialité :
@@ -3068,14 +3049,21 @@
           <div class="provider">
             <span class="provider-name">OpenAI (États-Unis)</span>
             <p>
-              Journalisation des repas par photo (fonctionnalité premium) :
-              lorsque vous utilisez l'appareil photo pour identifier un repas,
-              une photo est envoyée au modèle de vision GPT-4o-mini d'OpenAI
-              pour identifier les aliments. Les images sont traitées côté
-              serveur et ne sont pas conservées au-delà de la requête unique.
-              Seuls les utilisateurs premium qui utilisent activement cette
-              fonctionnalité ont des images transmises à OpenAI. Aucune donnée
-              de compte ou de santé n'est transmise avec les images.
+              Utilisé de deux façons. D'abord, comme solution de secours
+              ultime pour chaque fonctionnalité IA — recherche nutritionnelle,
+              normalisation des ingrédients, estimation des portions, récits
+              d'aperçus diététiques et résumés de verdict de régime
+              d'élimination — lorsque ni Cerebras AI ni Mistral AI ne peuvent
+              satisfaire une requête ; la même minimisation des données décrite
+              ci-dessus s'applique. Ensuite, pour la fonctionnalité premium
+              Journalisation des repas par photo : lorsque vous utilisez
+              l'appareil photo pour identifier un repas, une photo est envoyée
+              au modèle de vision GPT-4o-mini d'OpenAI pour identifier les
+              aliments. Les images sont traitées côté serveur et ne sont pas
+              conservées au-delà de la requête unique. Seuls les utilisateurs
+              premium qui utilisent activement la Journalisation des repas par
+              photo ont des images transmises à OpenAI. Aucune donnée de compte
+              ou de santé n'est transmise avec les images.
             </p>
             <span class="provider-policy"
               >Politique de confidentialité :
@@ -3141,29 +3129,29 @@
               pour la recherche nutritionnelle, la normalisation des noms
               d'ingrédients, l'estimation des portions, les récits d'aperçus
               diététiques et les résumés de verdict de régime d'élimination.
-              Seules les données minimales nécessaires sont envoyées : noms
-              d'aliments ou texte de requête pour les fonctions nutritionnelles
-              ; résumés de tendances pré-calculés (pas de données de santé
-              brutes) pour les récits ; et scores de symptômes agrégés pour les
-              verdicts d'élimination. Aucune donnée personnelle ni information
-              de compte n'est transmise.
+              Aucun identifiant de compte, adresse e-mail ou nom n'est jamais
+              envoyé. Les noms d'aliments ou le texte de requête sont envoyés
+              pour les fonctions nutritionnelles ; une courte chaîne de motif
+              dérivée (par ex. « oignon → ballonnements ») pour les récits ; des
+              scores de symptômes agrégés pour les verdicts d'élimination.
             </li>
             <li>
               <strong>Mistral AI (secours, basé en UE) :</strong> Utilisé
               uniquement lorsque Cerebras AI ne peut pas satisfaire une requête.
-              La même minimisation des données s'applique.
+              Les mêmes données sont envoyées, et la même minimisation
+              s'applique.
             </li>
             <li>
-              <strong
-                >OpenAI (journalisation des repas par photo, États-Unis)
-                :</strong
-              >
-              Utilisé exclusivement pour la fonctionnalité premium
-              Journalisation des repas par photo. Une photo de repas est envoyée
-              à GPT-4o-mini vision pour identifier les ingrédients alimentaires.
-              Aucune donnée de compte ou historique de santé n'est transmis. Les
-              images sont traitées dans un seul appel côté serveur et ne sont
-              pas conservées.
+              <strong>OpenAI (États-Unis) :</strong> Utilisé de deux façons.
+              Comme solution de secours ultime pour toutes les fonctionnalités
+              IA ci-dessus, lorsque ni Cerebras AI ni Mistral AI ne peuvent
+              satisfaire une requête — la même minimisation des données
+              s'applique. Et exclusivement pour la fonctionnalité premium
+              Journalisation des repas par photo : une photo de repas est
+              envoyée à GPT-4o-mini vision pour identifier les ingrédients
+              alimentaires. Aucune donnée de compte ou historique de santé
+              n'est transmis avec les images. Les images sont traitées dans un
+              seul appel côté serveur et ne sont pas conservées.
             </li>
           </ul>
           <p>
@@ -3178,8 +3166,8 @@
         <section>
           <h2>7. Transferts Internationaux de Données</h2>
           <p>
-            Certains prestataires (Supabase, RevenueCat, Google, Meta, Cerebras,
-            OpenAI) sont situés aux États-Unis. Lorsque nous transférons des
+            Certains prestataires (Supabase, RevenueCat, Google, Sentry,
+            Cerebras, OpenAI) sont situés aux États-Unis. Lorsque nous transférons des
             données personnelles hors de l'EEE, nous nous appuyons sur :
           </p>
           <ul>
@@ -3211,10 +3199,6 @@
               Conservées tant que votre compte est actif. Demandez la
               suppression à tout moment en envoyant un e-mail à
               <a href="mailto:contact@jadedtinker.com">contact@jadedtinker.com</a>.
-            </li>
-            <li>
-              <strong>Données publicitaires :</strong> Gérées par Google
-              conformément à leurs propres politiques de conservation.
             </li>
             <li>
               <strong>Enregistrements d'achats :</strong> Conservés par
@@ -3255,8 +3239,12 @@
             <li>
               <strong>Retrait du consentement (Art. 7(3)) :</strong> Retirer
               votre consentement à tout moment sans affecter la licéité du
-              traitement antérieur. Supprimez toutes les données de santé
-              localement via Paramètres → Avancé → Effacer toutes les données.
+              traitement antérieur. Paramètres → Avancé → Effacer toutes les
+              données efface chaque entrée sur cet appareil et, si la
+              synchronisation cloud est activée, supprime également la copie
+              synchronisée lors de la prochaine synchronisation. Cela ne
+              supprime pas votre compte — voir
+              <a href="delete-account.html">Supprimer le compte</a>.
             </li>
             <li>
               <strong>Déposer une plainte :</strong> Déposer une plainte auprès
@@ -3284,9 +3272,7 @@
           >
           <ul>
             <li>
-              <strong>Identifiants :</strong> Adresse e-mail, identifiants
-              d'appareils (via les SDK publicitaires pour les utilisateurs non
-              premium)
+              <strong>Identifiants :</strong> Adresse e-mail
             </li>
             <li>
               <strong>Données de santé et médicales (sensibles) :</strong>
@@ -3295,7 +3281,7 @@
             </li>
             <li>
               <strong>Activité Internet / électronique :</strong> Modèles
-              d'utilisation de l'application, interactions publicitaires
+              d'utilisation de l'application
             </li>
             <li>
               <strong>Informations commerciales :</strong> Enregistrements
@@ -3313,9 +3299,8 @@
             Nous ne vendons pas d'informations personnelles à des tiers au sens
             du CCPA (Cal. Civ. Code § 1798.100 et seq.) ou de lois d'État
             similaires. Nous ne partageons pas d'informations personnelles pour
-            la publicité comportementale croisée, sauf via Google AdMob/AdSense
-            pour les utilisateurs non premium, dont vous pouvez vous désinscrire
-            en souscrivant un abonnement premium.
+            la publicité comportementale croisée. FoodTrace n'affiche aucune
+            publicité.
           </p>
           <span class="sub-heading"
             >Informations personnelles sensibles (CCPA § 1798.121)</span
@@ -3344,10 +3329,9 @@
               d'informations personnelles inexactes.
             </li>
             <li>
-              <strong>Droit de refus de vente/partage :</strong> Nous ne vendons
-              pas de données. Pour refuser la publicité ciblée, souscrivez un
-              abonnement premium ou utilisez les paramètres publicitaires de
-              votre appareil.
+              <strong>Droit de refus de vente/partage :</strong> Nous ne
+              vendons ni ne partageons vos données, et FoodTrace n'affiche
+              aucune publicité — il n'y a donc rien dont se désinscrire.
             </li>
             <li>
               <strong
@@ -3355,7 +3339,10 @@
                 sensibles :</strong
               >
               Supprimez toutes les données sensibles à tout moment via
-              Paramètres → Avancé → Effacer toutes les données.
+              Paramètres → Avancé → Effacer toutes les données — cette action
+              efface chaque entrée sur cet appareil et, si la synchronisation
+              cloud est activée, supprime également la copie synchronisée lors
+              de la prochaine synchronisation.
             </li>
             <li>
               <strong>Non-discrimination :</strong> Nous ne vous discriminerons
@@ -3399,10 +3386,8 @@
             californiens de demander des informations sur les données
             personnelles divulguées à des tiers à des fins de marketing direct.
             Nous ne divulguons pas de données personnelles à des tiers pour
-            leurs propres activités de marketing direct. La publicité via Google
-            AdMob/AdSense vous est diffusée directement et ne constitue pas un
-            partage de vos données avec des tiers à des fins de marketing
-            indépendant.
+            leurs propres activités de marketing direct. FoodTrace n'affiche
+            aucune publicité.
           </p>
         </section>
         <section>
@@ -3419,16 +3404,10 @@
         <section>
           <h2>12. Publicité</h2>
           <p>
-            Pour les utilisateurs n'ayant pas souscrit d'abonnement premium,
-            nous affichons des publicités de tiers via Google AdMob
-            (iOS/Android) et Google AdSense (web). Ces services peuvent utiliser
-            des cookies, des identifiants d'appareils et des technologies
-            similaires pour diffuser des publicités personnalisées.
-          </p>
-          <p>
-            Vous pouvez refuser la publicité personnalisée via les paramètres de
-            votre appareil (iOS : Réglages → Confidentialité → Suivi ; Android :
-            Paramètres → Google → Annonces) ou en souscrivant FoodTrace Premium.
+            FoodTrace n'affiche aucune publicité de tiers. L'application
+            n'intègre aucun SDK publicitaire, que ce soit pour les utilisateurs
+            premium ou non premium, et ne collecte aucune donnée publicitaire
+            ni d'interaction publicitaire.
           </p>
         </section>
         <section>
@@ -3669,18 +3648,7 @@
             <li>Objetivos de hidratación y macronutrientes</li>
             <li>Preferencia de idioma y tema (claro/oscuro)</li>
           </ul>
-          <span class="sub-heading"
-            >e) Datos publicitarios (solo usuarios sin suscripción
-            premium)</span
-          >
-          <p>
-            Si no ha adquirido una suscripción premium, mostramos anuncios de
-            terceros a través de Google AdMob (aplicación nativa) y Google
-            AdSense (web). Estos servicios pueden recopilar identificadores de
-            dispositivo y datos de interacción publicitaria según sus propias
-            políticas de privacidad. Consulte la Sección 12 para más detalles.
-          </p>
-          <span class="sub-heading">f) Permiso de notificaciones locales</span>
+          <span class="sub-heading">e) Permiso de notificaciones locales</span>
           <p>
             En Android e iOS, la aplicación puede solicitar permiso para enviar
             recordatorios locales de comidas (generados en el dispositivo). No
@@ -3798,8 +3766,14 @@
               Los datos de salud y categorías especiales — estado de ánimo,
               síntomas, métricas corporales — se procesan únicamente con su
               consentimiento libre y explícito. Puede retirar su consentimiento
-              en cualquier momento eliminando sus datos a través de
-              Configuración → Avanzado → Borrar todos los datos.
+              en cualquier momento mediante Configuración → Avanzado → Borrar
+              todos los datos, que borra cada entrada en este dispositivo y, si
+              la sincronización en la nube está activada, elimina también la
+              copia sincronizada en la siguiente sincronización. Para eliminar
+              su cuenta, consulte nuestras
+              <a href="delete-account.html"
+                >instrucciones de eliminación de cuenta</a
+              >.
             </li>
             <li>
               <strong>Contrato (Art. 6(1)(b)):</strong> Los datos de cuenta y
@@ -3879,12 +3853,6 @@
                 API Services User Data Policy, incluidos los requisitos de
                 Limited Use.
               </li>
-              <li>
-                <strong>Google AdMob / AdSense:</strong> Publicidad para
-                usuarios sin suscripción premium. Google puede recopilar
-                identificadores de dispositivo, direcciones IP y datos de
-                interacción publicitaria.
-              </li>
             </ul>
             <span class="provider-policy"
               >Política de privacidad:
@@ -3897,22 +3865,25 @@
             >
           </div>
           <div class="provider">
-            <span class="provider-name"
-              >Meta Platforms Inc. (Estados Unidos)</span
-            >
+            <span class="provider-name">Sentry (Estados Unidos)</span>
             <p>
-              Inicio de sesión con Facebook (OAuth): Si inicia sesión con
-              Facebook, recibimos su dirección de correo electrónico e ID de
-              usuario de Facebook. No se comparten datos de salud ni
-              nutricionales con Meta.
+              Diagnóstico de errores y fallos, tanto para la aplicación en sí
+              como para nuestras funciones del lado del servidor (edge
+              functions). Cuando la aplicación o una función del servidor
+              encuentra un error, Sentry recibe información técnica como
+              trazas de pila (stack traces), mensajes de error y el tipo de
+              dispositivo o navegador. Ningún dato de salud se incluye en los
+              informes de errores. La repetición de sesión web (session
+              replay) y la captura de trazas de consola (console breadcrumbs)
+              están ambas desactivadas.
             </p>
             <span class="provider-policy"
               >Política de privacidad:
               <a
-                href="https://www.facebook.com/privacy/policy"
+                href="https://sentry.io/privacy/"
                 target="_blank"
                 rel="noopener"
-                >facebook.com/privacy/policy</a
+                >sentry.io/privacy</a
               ></span
             >
           </div>
@@ -3922,12 +3893,16 @@
               Proveedor principal de IA para búsqueda nutricional, normalización
               de nombres de ingredientes, estimación de porciones, narrativas de
               información dietética y resúmenes de veredicto de dieta de
-              eliminación. Solo se envían los datos mínimos necesarios: nombres
-              de alimentos o texto de consulta para funciones nutricionales;
-              resúmenes de patrones precalculados (no datos de salud sin
-              procesar) para narrativas; y puntuaciones de síntomas agregadas
-              para veredictos de eliminación. No se transmiten datos personales
-              ni información de cuenta.
+              eliminación. Nunca se envían identificadores de cuenta, dirección
+              de correo electrónico ni nombre. Para la búsqueda nutricional y la
+              normalización, solo se envían nombres de alimentos o texto de
+              consulta. Para las narrativas, se envía una breve cadena de patrón
+              derivada — por ejemplo, «cebolla → hinchazón» — que resume una
+              correlación alimento-síntoma detectada en su diario; esto no son
+              datos de salud sin procesar, pero como patrón alimento-síntoma
+              referido a una sola persona constituye en sí mismo una inferencia
+              de categoría especial. Para los veredictos de eliminación, se
+              envían puntuaciones de síntomas agregadas.
             </p>
             <span class="provider-policy"
               >Política de privacidad:
@@ -3945,10 +3920,12 @@
             >
             <p>
               Proveedor de IA de respaldo. Se llama del lado del servidor solo
-              cuando Cerebras AI no puede satisfacer una solicitud. Se aplica la
-              misma minimización de datos — solo se envían los datos mínimos
-              necesarios para cada función. No se transmiten datos personales ni
-              de salud.
+              cuando Cerebras AI no puede satisfacer una solicitud. Se envían
+              los mismos datos, y se aplica la misma minimización — sin
+              identificadores de cuenta, dirección de correo electrónico ni
+              nombre — pero se transmiten las mismas cadenas de patrón
+              derivadas y puntuaciones de síntomas agregadas descritas
+              anteriormente para las funciones de narrativa y eliminación.
             </p>
             <span class="provider-policy"
               >Política de privacidad:
@@ -3963,13 +3940,21 @@
           <div class="provider">
             <span class="provider-name">OpenAI (Estados Unidos)</span>
             <p>
-              Registro fotográfico de comidas (función premium): cuando usa la
-              cámara para identificar una comida, se envía una foto al modelo de
-              visión GPT-4o-mini de OpenAI para identificar los alimentos. Las
+              Se utiliza de dos formas. Primero, como respaldo de último
+              recurso para cada función de IA — búsqueda nutricional,
+              normalización de ingredientes, estimación de porciones,
+              narrativas de información dietética y resúmenes de veredicto de
+              dieta de eliminación — cuando ni Cerebras AI ni Mistral AI pueden
+              satisfacer una solicitud; se aplica la misma minimización de
+              datos descrita anteriormente. Segundo, para la función premium de
+              registro fotográfico de comidas: cuando usa la cámara para
+              identificar una comida, se envía una foto al modelo de visión
+              GPT-4o-mini de OpenAI para identificar los alimentos. Las
               imágenes se procesan en el servidor y no se almacenan más allá de
-              la solicitud única. Solo los usuarios premium que usan activamente
-              esta función tienen imágenes transmitidas a OpenAI. No se
-              transmiten datos de cuenta ni de salud junto con las imágenes.
+              la solicitud única. Solo los usuarios premium que usan
+              activamente el registro fotográfico de comidas tienen imágenes
+              transmitidas a OpenAI. No se transmiten datos de cuenta ni de
+              salud junto con las imágenes.
             </p>
             <span class="provider-policy"
               >Política de privacidad:
@@ -4033,30 +4018,30 @@
               <strong>Cerebras AI (principal, Estados Unidos):</strong>
               Utilizado para búsqueda nutricional, normalización de nombres de
               ingredientes, estimación de porciones, narrativas de información
-              dietética y resúmenes de veredicto de dieta de eliminación. Solo
-              se envían los datos mínimos necesarios: nombres de alimentos o
-              texto de consulta para funciones nutricionales; resúmenes de
-              patrones precalculados (no datos de salud sin procesar) para
-              narrativas; y puntuaciones de síntomas agregadas para veredictos
-              de eliminación. No se transmiten datos personales ni información
-              de cuenta.
+              dietética y resúmenes de veredicto de dieta de eliminación. Nunca
+              se envían identificadores de cuenta, dirección de correo
+              electrónico ni nombre. Para funciones nutricionales se envían
+              nombres de alimentos o texto de consulta; para narrativas, una
+              breve cadena de patrón derivada (p. ej. «cebolla → hinchazón»);
+              para veredictos de eliminación, puntuaciones de síntomas
+              agregadas.
             </li>
             <li>
               <strong>Mistral AI (alternativo, basado en la UE):</strong> Se usa
               únicamente cuando Cerebras AI no puede satisfacer una solicitud.
-              Se aplica la misma minimización de datos.
+              Se envían los mismos datos, y se aplica la misma minimización.
             </li>
             <li>
-              <strong
-                >OpenAI (registro fotográfico de comidas, Estados
-                Unidos):</strong
-              >
-              Se usa exclusivamente para la función premium de registro
-              fotográfico de comidas. Se envía una foto de la comida a
-              GPT-4o-mini vision para identificar los ingredientes alimentarios.
-              No se transmiten datos de cuenta ni historial de salud. Las
-              imágenes se procesan en una única llamada del lado del servidor y
-              no se retienen.
+              <strong>OpenAI (Estados Unidos):</strong> Se utiliza de dos
+              formas. Como respaldo de último recurso para todas las funciones
+              de IA anteriores, cuando ni Cerebras AI ni Mistral AI pueden
+              satisfacer una solicitud — se aplica la misma minimización de
+              datos. Y exclusivamente para la función premium de registro
+              fotográfico de comidas: se envía una foto de la comida a
+              GPT-4o-mini vision para identificar los ingredientes
+              alimentarios. No se transmiten datos de cuenta ni historial de
+              salud junto con las imágenes. Las imágenes se procesan en una
+              única llamada del lado del servidor y no se retienen.
             </li>
           </ul>
           <p>
@@ -4072,7 +4057,7 @@
           <h2>7. Transferencias Internacionales de Datos</h2>
           <p>
             Algunos proveedores de servicios (Supabase, RevenueCat, Google,
-            Meta, Cerebras, OpenAI) están ubicados en los Estados Unidos. Cuando
+            Sentry, Cerebras, OpenAI) están ubicados en los Estados Unidos. Cuando
             transferimos datos personales fuera del EEE, nos basamos en:
           </p>
           <ul>
@@ -4103,10 +4088,6 @@
               Conservados mientras su cuenta esté activa. Solicite la
               eliminación en cualquier momento enviando un correo a
               <a href="mailto:contact@jadedtinker.com">contact@jadedtinker.com</a>.
-            </li>
-            <li>
-              <strong>Datos publicitarios:</strong> Gestionados por Google según
-              sus propias políticas de retención.
             </li>
             <li>
               <strong>Registros de compras:</strong> Conservados por RevenueCat
@@ -4147,8 +4128,12 @@
             <li>
               <strong>Retirada del consentimiento (Art. 7(3)):</strong> Retirar
               el consentimiento en cualquier momento sin afectar la licitud del
-              tratamiento anterior. Elimine todos los datos de salud localmente
-              a través de Configuración → Avanzado → Borrar todos los datos.
+              tratamiento anterior. Configuración → Avanzado → Borrar todos los
+              datos borra cada entrada en este dispositivo y, si la
+              sincronización en la nube está activada, elimina también la copia
+              sincronizada en la siguiente sincronización. Esto no elimina su
+              cuenta — consulte
+              <a href="delete-account.html">Eliminar cuenta</a>.
             </li>
             <li>
               <strong>Presentar una reclamación:</strong> Presentar una
@@ -4176,9 +4161,7 @@
           >
           <ul>
             <li>
-              <strong>Identificadores:</strong> Dirección de correo electrónico,
-              identificadores de dispositivo (a través de SDK publicitarios para
-              usuarios no premium)
+              <strong>Identificadores:</strong> Dirección de correo electrónico
             </li>
             <li>
               <strong>Datos de salud e información médica (sensible):</strong>
@@ -4187,7 +4170,7 @@
             </li>
             <li>
               <strong>Actividad de Internet / electrónica:</strong> Patrones de
-              uso de la aplicación, interacciones publicitarias
+              uso de la aplicación
             </li>
             <li>
               <strong>Información comercial:</strong> Registros de compras de
@@ -4203,9 +4186,8 @@
             No vendemos información personal a terceros según la definición de
             la CCPA (Cal. Civ. Code § 1798.100 et seq.) ni leyes estatales
             similares. No compartimos información personal para publicidad
-            conductual contextual cruzada, excepto a través de Google
-            AdMob/AdSense para usuarios no premium, de lo que puede excluirse
-            adquiriendo una suscripción premium.
+            conductual contextual cruzada. FoodTrace no muestra ningún tipo de
+            publicidad.
           </p>
           <span class="sub-heading"
             >Información personal sensible (CCPA § 1798.121)</span
@@ -4234,9 +4216,8 @@
             </li>
             <li>
               <strong>Derecho a excluirse de venta/compartición:</strong> No
-              vendemos datos. Para excluirse de la publicidad dirigida, adquiera
-              una suscripción premium o use la configuración publicitaria de su
-              dispositivo.
+              vendemos ni compartimos sus datos, y FoodTrace no muestra
+              publicidad, por lo que no hay nada de qué excluirse.
             </li>
             <li>
               <strong
@@ -4244,7 +4225,10 @@
                 sensible:</strong
               >
               Elimine todos los datos sensibles en cualquier momento a través de
-              Configuración → Avanzado → Borrar todos los datos.
+              Configuración → Avanzado → Borrar todos los datos, que borra cada
+              entrada en este dispositivo y, si la sincronización en la nube
+              está activada, elimina también la copia sincronizada en la
+              siguiente sincronización.
             </li>
             <li>
               <strong>No discriminación:</strong> No le discriminaremos por
@@ -4288,9 +4272,7 @@
             residentes de California solicitar información sobre los datos
             personales divulgados a terceros con fines de marketing directo. No
             divulgamos información personal a terceros para sus propios fines de
-            marketing directo. La publicidad a través de Google AdMob/AdSense se
-            le sirve directamente a usted y no constituye compartir sus datos
-            con terceros para su marketing independiente.
+            marketing directo. FoodTrace no muestra ningún tipo de publicidad.
           </p>
         </section>
         <section>
@@ -4307,17 +4289,10 @@
         <section>
           <h2>12. Publicidad</h2>
           <p>
-            Para usuarios que no han adquirido una suscripción premium,
-            mostramos anuncios de terceros a través de Google AdMob
-            (iOS/Android) y Google AdSense (web). Estos servicios pueden usar
-            cookies, identificadores de dispositivo y tecnologías similares para
-            mostrar anuncios personalizados.
-          </p>
-          <p>
-            Puede excluirse de la publicidad personalizada a través de la
-            configuración de su dispositivo (iOS: Configuración → Privacidad →
-            Rastreo; Android: Ajustes → Google → Anuncios) o adquiriendo
-            FoodTrace Premium.
+            FoodTrace no muestra publicidad de terceros. La aplicación no
+            incluye ningún SDK publicitario, tanto para usuarios premium como
+            no premium, y no recopila datos publicitarios ni de interacción
+            con anuncios.
           </p>
         </section>
         <section>
